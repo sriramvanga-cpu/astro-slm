@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.DS_Store
+.claude/
+logs/
+models/
+data/corpus/
+data/raw/
+# only the shipped adapter goes in
+adapters/*
+!adapters/astro-v2c-s3/
+adapters/astro-v2c-s3/0*_adapters.safetensors

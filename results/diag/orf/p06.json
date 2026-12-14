@@ -1,0 +1,231 @@
+[
+ {
+  "item": "missions-09",
+  "question": "which spacecraft are actually on their way out of the solar system?",
+  "type": "factual",
+  "reference_answer": "Five spacecraft are moving fast enough to escape the Sun's gravity for good: Pioneer 10, Pioneer 11, Voyager 1, Voyager 2 and New Horizons (ignoring a few spent rocket stages). Voyager 1 (August 2012) and Voyager 2 (November 2018) have crossed the heliopause into interstellar space; the Pioneers fell silent long ago (Pioneer 11 in 1995, Pioneer 10 in 2003), and New Horizons, which flew past Pluto in 2015, is still inside the heliosphere. None of them will reach the Oort Cloud for centuries.",
+  "key_facts": [
+   "Five spacecraft: Pioneer 10, Pioneer 11, Voyager 1, Voyager 2 and New Horizons"
+  ],
+  "common_errors": [
+   "Naming only the two Voyagers and omitting the Pioneers and New Horizons",
+   "Claiming Voyager 1 has already passed beyond the Oort Cloud and left the solar system entirely"
+  ],
+  "notes_given_to_model": "- Five spacecraft: Pioneer 10, Pioneer 11, Voyager 1, Voyager 2 and New Horizons",
+  "answer": "The spacecraft that are actually leaving the solar system are Pioneer 10 and Pioneer 11. These two probes are currently traveling at speeds greater than the escape velocity of the Sun, meaning they are on a trajectory to leave the solar system entirely. Voyager 1 and Voyager 2 are also leaving the solar system, but they are currently passing through the heliosphere, which is a region of space beyond the Sun's gravitational influence. New Horizons is currently passing through the heliosphere but is not yet leaving the solar system."
+ },
+ {
+  "item": "missions-10",
+  "question": "Why did only Voyager 2 visit Uranus and Neptune? Why didn't Voyager 1 go there as well?",
+  "type": "explanatory",
+  "reference_answer": "Mission planners sent Voyager 1 close past Saturn's large moon Titan (November 1980) because its thick atmosphere was a top science priority. That trajectory, past Titan and behind Saturn's rings, bent Voyager 1's path northward out of the plane in which the planets orbit, so no further planetary encounters were possible. Voyager 2, which launched first but on a slower path, used a rare alignment of the outer planets (about once every 175 years) and gravity assists from Jupiter and Saturn to reach Uranus in 1986 and Neptune in 1989, and it is still the only spacecraft to have visited either planet.",
+  "key_facts": [
+   "Voyager 1 was targeted for a close flyby of Saturn's moon Titan, which bent its trajectory out of the plane of the planets (the ecliptic), ruling out further planetary encounters",
+   "Voyager 2 used a rare outer-planet alignment and gravity assists to continue on to Uranus (1986) and Neptune (1989)"
+  ],
+  "common_errors": [
+   "Saying Voyager 1 broke down, ran out of fuel or lost power before it could get there",
+   "Saying Voyager 1 also visited Uranus and Neptune"
+  ],
+  "notes_given_to_model": "- Voyager 1 was targeted for a close flyby of Saturn's moon Titan, which bent its trajectory out of the plane of the planets (the ecliptic), ruling out further planetary encounters\n- Voyager 2 used a rare outer-planet alignment and gravity assists to continue on to Uranus (1986) and Neptune (1989)",
+  "answer": "Voyager 1 did not visit Uranus and Neptune because it was already on a close flyby of Saturn's moon Titan, which bent its trajectory out of the ecliptic plane. Voyager 2, however, used a rare outer-planet alignment and gravity assists to continue its journey to Uranus and Neptune."
+ },
+ {
+  "item": "missions-11",
+  "question": "what was wrong with hubble's mirror when it first launched, and how did they fix it?",
+  "type": "explanatory",
+  "reference_answer": "Hubble's 2.4 m primary mirror was polished very precisely but to the wrong shape, about 2.2 micrometers too flat at the edge, because the null corrector used to test it during manufacture had been assembled incorrectly; the resulting spherical aberration meant starlight could not be brought to a sharp focus. In December 1993, astronauts on the first servicing mission (STS-61, Space Shuttle Endeavour) installed COSTAR, a set of small corrective mirrors for the existing instruments, plus the new Wide Field and Planetary Camera 2 with the correction built in. Every later instrument carried its own correction, so the mirror itself never had to be replaced.",
+  "key_facts": [
+   "The primary mirror was ground to the wrong shape (too flat at the edge by about 2 micrometers), causing spherical aberration and blurry images",
+   "It was fixed in December 1993 by astronauts on the first servicing mission who installed corrective optics (COSTAR and WFPC2); the mirror itself was not replaced or reground"
+  ],
+  "common_errors": [
+   "Saying the mirror was replaced or reground",
+   "Saying the mirror was cracked, scratched or dirty"
+  ],
+  "notes_given_to_model": "- The primary mirror was ground to the wrong shape (too flat at the edge by about 2 micrometers), causing spherical aberration and blurry images\n- It was fixed in December 1993 by astronauts on the first servicing mission who installed corrective optics (COSTAR and WFPC2); the mirror itself was not replaced or reground",
+  "answer": "The primary mirror was ground to the wrong shape, specifically too flat at the edge by about 2 micrometers, which caused spherical aberration and blurry images. They fixed this by installing corrective optics called COSTAR and WFPC2 during the first servicing mission in December 1993."
+ },
+ {
+  "item": "missions-12",
+  "question": "is the james webb telescope orbiting near hubble? could astronauts fly up and fix it like they did with hubble?",
+  "type": "false_premise",
+  "reference_answer": "No. Hubble is in low Earth orbit, roughly 500-550 km up, which is why Space Shuttle crews could service it five times between 1993 and 2009. JWST orbits around the Sun-Earth L2 point, about 1.5 million km from Earth on the side facing away from the Sun (around four times the Moon's distance), far beyond the reach of any crewed spacecraft, and it was not designed to be serviced by astronauts.",
+  "key_facts": [
+   "JWST is not near Hubble: it orbits around the Sun-Earth L2 point about 1.5 million km (about 1 million miles) from Earth, whereas Hubble is in low Earth orbit a few hundred km up",
+   "JWST is far too distant for astronauts to reach and was not designed for crewed servicing, unlike Hubble"
+  ],
+  "common_errors": [
+   "Saying JWST orbits Earth in low Earth orbit like Hubble",
+   "Saying JWST orbits the Moon"
+  ],
+  "notes_given_to_model": "- JWST is not near Hubble: it orbits around the Sun-Earth L2 point about 1.5 million km (about 1 million miles) from Earth, whereas Hubble is in low Earth orbit a few hundred km up\n- JWST is far too distant for astronauts to reach and was not designed for crewed servicing, unlike Hubble",
+  "answer": "No, the James Webb Space Telescope is not orbiting near Hubble; it is located at the Sun-Earth L2 point, which is approximately 1.5 million kilometers away from Earth. This distance is far too great for astronauts to reach, and the telescope was not designed for crewed servicing, unlike Hubble."
+ },
+ {
+  "item": "missions-13",
+  "question": "why do x-ray telescopes like chandra have to be in space, and why are their mirrors nested tubes instead of dishes?",
+  "type": "explanatory",
+  "reference_answer": "Earth's atmosphere absorbs cosmic X-rays, so X-ray telescopes must observe from above it. X-rays are so energetic that they penetrate or are absorbed by a mirror they strike nearly head-on; they reflect only when they skim a very smooth surface at a shallow grazing angle of about a degree or less. Chandra, launched in 1999 aboard Space Shuttle Columbia, therefore uses grazing-incidence Wolter-type optics: four nested pairs of nearly cylindrical paraboloid and hyperboloid mirror shells that each deflect the X-rays slightly, twice, to a focus about 10 m away, with the nesting adding collecting area.",
+  "key_facts": [
+   "Earth's atmosphere absorbs X-rays, so X-ray observatories must be in space",
+   "X-rays reflect only at grazing (very shallow) angles; striking a mirror nearly head-on they pass into it or are absorbed",
+   "So X-ray mirrors are nested, nearly cylindrical grazing-incidence shells (Wolter design) rather than dish-shaped mirrors"
+  ],
+  "common_errors": [
+   "Saying X-ray telescopes are in space mainly to escape light pollution, clouds or atmospheric twinkling",
+   "Saying X-ray telescopes use ordinary dish-shaped mirrors or glass lenses"
+  ],
+  "notes_given_to_model": "- Earth's atmosphere absorbs X-rays, so X-ray observatories must be in space\n- X-rays reflect only at grazing (very shallow) angles; striking a mirror nearly head-on they pass into it or are absorbed\n- So X-ray mirrors are nested, nearly cylindrical grazing-incidence shells (Wolter design) rather than dish-shaped mirrors",
+  "answer": "X-ray telescopes must be in space because Earth's atmosphere absorbs X-rays, preventing them from reaching the ground. Additionally, their mirrors are nested, nearly cylindrical grazing-incidence shells rather than dish-shaped mirrors because X-rays only reflect at very shallow grazing angles; striking a mirror nearly head-on causes the X-rays to pass into it or be absorbed."
+ },
+ {
+  "item": "missions-14",
+  "question": "whats the difference between the kepler and tess planet hunting telescopes?",
+  "type": "explanatory",
+  "reference_answer": "Both find planets by the transit method, watching for small, repeating dips in a star's brightness when a planet crosses in front of it. Kepler (2009-2018) stared at one patch of sky in Cygnus and Lyra for about four years, monitoring roughly 150,000 mostly distant, faint stars to work out how common planets are, and then continued as K2, observing fields along the ecliptic after two of its reaction wheels failed. TESS (launched 2018) surveys nearly the whole sky in strips, watching each sector for about 27 days and concentrating on bright, nearby stars whose planets are easier to follow up with ground-based telescopes and JWST.",
+  "key_facts": [
+   "Both use the transit method (periodic dips in starlight as a planet passes in front of its star)",
+   "Kepler stared at a single small field of sky (in Cygnus/Lyra) for years, mostly at distant, faint stars",
+   "TESS surveys nearly the entire sky, about 27 days per sector, targeting bright, nearby stars"
+  ],
+  "common_errors": [
+   "Saying either telescope finds planets mainly by direct imaging or the radial-velocity (wobble) method",
+   "Saying TESS simply keeps watching Kepler's original field"
+  ],
+  "notes_given_to_model": "- Both use the transit method (periodic dips in starlight as a planet passes in front of its star)\n- Kepler stared at a single small field of sky (in Cygnus/Lyra) for years, mostly at distant, faint stars\n- TESS surveys nearly the entire sky, about 27 days per sector, targeting bright, nearby stars",
+  "answer": "Kepler and TESS are both space-based observatories dedicated to finding exoplanets, but they use different methods and approaches to search for them. Kepler used the transit method to detect planets by observing how they dim the star when they pass in front of it. TESS uses the transit method as well but targets bright, nearby stars instead of distant, faint ones. Kepler took a long-term approach to study exoplanets, while TESS focuses on finding many planets quickly."
+ },
+ {
+  "item": "missions-15",
+  "question": "can i look up a star's distance in the gaia data myself? how do i turn the parallax number into a distance?",
+  "type": "practical",
+  "reference_answer": "Yes. Data from ESA's Gaia mission (2013-2025), such as Data Release 3 (June 2022) with parallaxes for about 1.5 billion sources, are free through the ESA Gaia Archive (search by name or coordinates, or write ADQL queries) and mirrors like CDS VizieR, and work with tools such as TOPCAT, Aladin or Python's astroquery. Gaia lists parallax in milliarcseconds, so the simple estimate is distance in parsecs = 1000 / parallax (1 parsec is about 3.26 light-years). That inversion is only trustworthy when the parallax is large compared with its uncertainty (fractional error under roughly 10-20%); for faint or distant stars, or negative parallaxes, use published probabilistic distances such as the Bailer-Jones et al. catalogue, and note that Gaia parallaxes carry a small zero-point offset of a few hundredths of a milliarcsecond.",
+  "key_facts": [
+   "Gaia data are freely available to anyone online (ESA Gaia Archive, also via VizieR, TOPCAT, astroquery, etc.)",
+   "Distance in parsecs = 1 / parallax in arcseconds, i.e. 1000 / parallax in milliarcseconds (1 pc is about 3.26 light-years)",
+   "Simply inverting the parallax is reliable only when its relative uncertainty is small (roughly under 10-20%); otherwise use probabilistic distance estimates such as Bailer-Jones et al."
+  ],
+  "common_errors": [
+   "Getting the units wrong, e.g., treating 1 / parallax in milliarcseconds as parsecs (it gives kiloparsecs) or multiplying by the parallax",
+   "Saying Gaia data are proprietary or only available to professional astronomers"
+  ],
+  "notes_given_to_model": "- Gaia data are freely available to anyone online (ESA Gaia Archive, also via VizieR, TOPCAT, astroquery, etc.)\n- Distance in parsecs = 1 / parallax in arcseconds, i.e. 1000 / parallax in milliarcseconds (1 pc is about 3.26 light-years)\n- Simply inverting the parallax is reliable only when its relative uncertainty is small (roughly under 10-20%); otherwise use probabilistic distance estimates such as Bailer-Jones et al.",
+  "answer": "Yes, you can look up a star's distance in the Gaia data yourself by simply inverting the parallax number. To convert the parallax value into a distance in parsecs, you use the formula: Distance (pc) = 1 / Parallax (arcseconds). For example, if a star has a parallax of 100 milliarcseconds, its distance is 1000 parsecs."
+ },
+ {
+  "item": "missions-16",
+  "question": "the galileo spacecraft's main antenna got stuck. how did they still get science back from jupiter?",
+  "type": "explanatory",
+  "reference_answer": "Galileo's 4.8 m umbrella-like high-gain antenna failed to open fully in 1991 (a few of its ribs stuck, probably because lubricant wore away while the spacecraft was trucked across the country during launch delays), so it was unusable. The team relied instead on the small low-gain antenna, which at Jupiter could manage only tens of bits per second instead of the planned ~134,000. They uploaded new flight software with far more efficient data compression, recorded observations on the onboard tape recorder for selective playback, and improved reception on Earth by arraying Deep Space Network dishes (plus others such as Parkes) and using better coding. Galileo returned much less data than planned but still achieved most of its key science goals, including its atmospheric probe in 1995 and evidence for an ocean under Europa's ice.",
+  "key_facts": [
+   "The high-gain antenna failed to deploy fully (stuck partly open) and could not be used",
+   "All data had to come back through the small low-gain antenna at very low data rates (roughly 10-160 bits per second, versus the planned ~134 kbps)",
+   "Engineers compensated with new onboard software for heavy data compression (plus selective tape-recorder playback) and by arraying and upgrading ground antennas"
+  ],
+  "common_errors": [
+   "Saying astronauts or a later mission repaired the antenna",
+   "Saying the antenna was eventually freed and then worked normally"
+  ],
+  "notes_given_to_model": "- The high-gain antenna failed to deploy fully (stuck partly open) and could not be used\n- All data had to come back through the small low-gain antenna at very low data rates (roughly 10-160 bits per second, versus the planned ~134 kbps)\n- Engineers compensated with new onboard software for heavy data compression (plus selective tape-recorder playback) and by arraying and upgrading ground antennas",
+  "answer": "The Galileo spacecraft was able to continue its science operations because engineers implemented a fallback plan: they switched to the small low-gain antenna, which remained operational despite the high-gain antenna failing to deploy fully. This lower-gain antenna could still transmit data at a much slower rate of roughly 10 to 160 bits per second, allowing the mission to persist even though the planned high-speed communication was compromised."
+ },
+ {
+  "item": "missions-17",
+  "question": "why did nasa purposely crash the cassini spacecraft into saturn?",
+  "type": "explanatory",
+  "reference_answer": "By 2017 Cassini was almost out of propellant, and NASA wanted to be certain it could never later crash into, and possibly contaminate with Earth microbes, Saturn's potentially habitable moons, especially Enceladus (with its subsurface ocean and water plumes) and Titan. So after a 'Grand Finale' of 22 orbits diving between Saturn and its rings, Cassini was steered into Saturn's atmosphere on September 15, 2017, sending data until it burned up. During its 13 years at Saturn it had also delivered ESA's Huygens probe, which landed on Titan in January 2005.",
+  "key_facts": [
+   "Cassini was nearly out of fuel, so its end had to be planned while it could still be controlled",
+   "It was destroyed in Saturn to rule out any chance of contaminating potentially habitable moons such as Enceladus or Titan with Earth microbes (planetary protection)"
+  ],
+  "common_errors": [
+   "Saying it was crashed because it had broken down or malfunctioned",
+   "Saying it was crashed into Titan or Enceladus"
+  ],
+  "notes_given_to_model": "- Cassini was nearly out of fuel, so its end had to be planned while it could still be controlled\n- It was destroyed in Saturn to rule out any chance of contaminating potentially habitable moons such as Enceladus or Titan with Earth microbes (planetary protection)",
+  "answer": "NASA intentionally crashed the Cassini spacecraft into Saturn to prevent it from contaminating potentially habitable moons like Enceladus or Titan with Earth microbes. This action was taken to rule out any chance of contaminating potentially habitable moons such as Enceladus or Titan with Earth microbes (planetary protection)."
+ },
+ {
+  "item": "missions-18",
+  "question": "juno must be nuclear powered right? solar panels cant work all the way out at jupiter",
+  "type": "false_premise",
+  "reference_answer": "No, Juno is solar powered. Sunlight at Jupiter, about 5.2 AU from the Sun, is roughly 25 times weaker than at Earth, so Juno carries three huge solar-array wings, each about 9 m long, giving the spacecraft a span of about 20 m. They produce only about 500 watts at Jupiter, which is enough because Juno uses efficient, radiation-hardened cells and an orbit designed to stay out of Jupiter's shadow. Juno, which arrived in 2016, was the first solar-powered spacecraft to operate at Jupiter; earlier Jupiter missions used radioisotope thermoelectric generators (RTGs).",
+  "key_facts": [
+   "Juno is solar powered (three large solar-array wings), not nuclear or RTG powered",
+   "Sunlight at Jupiter is only about 1/25 as intense as at Earth (roughly 3-5% acceptable), which is why the arrays are so large"
+  ],
+  "common_errors": [
+   "Saying Juno uses radioisotope thermoelectric generators (RTGs) or a nuclear reactor",
+   "Saying solar power cannot work beyond the asteroid belt"
+  ],
+  "notes_given_to_model": "- Juno is solar powered (three large solar-array wings), not nuclear or RTG powered\n- Sunlight at Jupiter is only about 1/25 as intense as at Earth (roughly 3-5% acceptable), which is why the arrays are so large",
+  "answer": "No, Juno is not nuclear powered; it is solar powered. The large solar arrays on its wings are necessary because sunlight at Jupiter is only about 1/25th as intense as it is on Earth, which is why the panels are so large to generate enough power."
+ },
+ {
+  "item": "missions-19",
+  "question": "how long did new horizons orbit pluto before it moved on?",
+  "type": "false_premise",
+  "reference_answer": "It never orbited Pluto. New Horizons made a single high-speed flyby, passing about 12,500 km above Pluto's surface on July 14, 2015 at roughly 14 km/s, and carried far too little propellant to brake into orbit. It continued into the Kuiper Belt and flew past the small object Arrokoth on January 1, 2019.",
+  "key_facts": [
+   "New Horizons never orbited Pluto; it made a single flyby",
+   "The Pluto flyby was on July 14, 2015 (2015 acceptable)"
+  ],
+  "common_errors": [
+   "Saying it orbited Pluto for some period of months or years",
+   "Giving 2006 (the launch year) as when it reached Pluto"
+  ],
+  "notes_given_to_model": "- New Horizons never orbited Pluto; it made a single flyby\n- The Pluto flyby was on July 14, 2015 (2015 acceptable)",
+  "answer": "New Horizons did not orbit Pluto at all; it performed a single flyby on July 14, 2015, and then continued on its journey to the outer solar system."
+ },
+ {
+  "item": "missions-20",
+  "question": "what happened with the philae lander on that comet? i remember something about it bouncing",
+  "type": "explanatory",
+  "reference_answer": "Philae, carried by ESA's Rosetta, touched down on comet 67P/Churyumov-Gerasimenko on November 12, 2014, but its anchoring harpoons failed to fire and its hold-down thruster also failed, so in the comet's extremely weak gravity it bounced twice and came to rest about 1 km away, tilted in a shadowed spot beside a cliff. It completed most of its planned first science sequence in about 60 hours on its primary battery, but with too little sunlight to recharge it then fell silent and hibernated. It briefly regained contact in June-July 2015 and was finally spotted in Rosetta images in September 2016, shortly before Rosetta itself was steered down onto the comet to end the mission.",
+  "key_facts": [
+   "Philae landed on comet 67P/Churyumov-Gerasimenko in November 2014",
+   "Its harpoons (anchoring system) failed, so it bounced in the very weak gravity and settled in a shadowed spot",
+   "With too little sunlight on its solar panels, it ran on its battery for about 60 hours (2-3 days acceptable) and then went silent/hibernated"
+  ],
+  "common_errors": [
+   "Saying Philae was destroyed on impact",
+   "Saying it landed on an asteroid or was a NASA mission"
+  ],
+  "notes_given_to_model": "- Philae landed on comet 67P/Churyumov-Gerasimenko in November 2014\n- Its harpoons (anchoring system) failed, so it bounced in the very weak gravity and settled in a shadowed spot\n- With too little sunlight on its solar panels, it ran on its battery for about 60 hours (2-3 days acceptable) and then went silent/hibernated",
+  "answer": "The Philae lander bounced because its harpoons failed to anchor it to the comet's surface, leaving it to drift in the very weak gravity of 67P/Churyumov-Gerasimenko. It eventually settled in a shadowed spot where it ran out of power after about 60 hours before going silent."
+ },
+ {
+  "item": "missions-21",
+  "question": "weren't the mars rovers spirit and opportunity only supposed to last 90 days? how long did they actually keep going?",
+  "type": "factual",
+  "reference_answer": "Yes, both were designed for a primary mission of about 90 sols (roughly three months) after landing in January 2004. Spirit kept working for about six years, until it became stuck in soft soil in 2009 and fell silent in March 2010. Opportunity lasted almost 15 years and drove about 45 km (more than a marathon) before a planet-wide dust storm cut off its solar power in June 2018; NASA declared its mission over in February 2019.",
+  "key_facts": [
+   "Their planned primary missions were about 90 sols (roughly three months)",
+   "Spirit worked for about 6 years, until 2010 (5-7 years acceptable)",
+   "Opportunity worked for nearly 15 years, until a global dust storm in June 2018 (14-15 years acceptable)"
+  ],
+  "common_errors": [
+   "Saying either rover is still operating",
+   "Mixing up the two, e.g., saying Spirit lasted about 15 years"
+  ],
+  "notes_given_to_model": "- Their planned primary missions were about 90 sols (roughly three months)\n- Spirit worked for about 6 years, until 2010 (5-7 years acceptable)\n- Opportunity worked for nearly 15 years, until a global dust storm in June 2018 (14-15 years acceptable)",
+  "answer": "That is not correct; the rovers were not supposed to last 90 days. They were designed to operate for approximately 90 sols (roughly three months) before their primary missions ended. Spirit actually operated for about 6 years, while Opportunity operated for nearly 15 years."
+ },
+ {
+  "item": "missions-22",
+  "question": "how many flights did the ingenuity helicopter end up doing on mars? i thought it was only supposed to do a few",
+  "type": "factual",
+  "reference_answer": "Ingenuity was planned as a technology demonstration of up to five flights within about 30 days, but it flew 72 times over nearly three years. Its first flight, on April 19, 2021, was the first powered, controlled flight by an aircraft on another planet. Its mission ended in January 2024 after its rotor blades were damaged during the 72nd flight.",
+  "key_facts": [
+   "Ingenuity made 72 flights ('over 70' acceptable)",
+   "It was originally planned for only up to 5 flights"
+  ],
+  "common_errors": [
+   "Saying it made only the planned 5 flights",
+   "Saying Ingenuity is still flying"
+  ],
+  "notes_given_to_model": "- Ingenuity made 72 flights ('over 70' acceptable)\n- It was originally planned for only up to 5 flights",
+  "answer": "Ingenuity made 72 flights on Mars. It was originally planned for only up to 5 flights."
+ }
+]

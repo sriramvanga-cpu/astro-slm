@@ -1,0 +1,231 @@
+[
+ {
+  "item": "equipment-01",
+  "question": "saw a 60mm telescope at a store that says '600x power!' on the box. that sounds really powerful, is it a good one to get?",
+  "type": "false_premise",
+  "reference_answer": "The 600x claim is marketing, not a sign of quality: a telescope's maximum useful magnification is limited by its aperture to roughly 2x per millimetre (about 50x per inch), so a 60 mm scope tops out around 120x, and at 600x the image would be dim, blurry mush. What really matters is aperture (light-gathering and resolving power), good optics and a steady mount, since magnification can be changed at will just by swapping eyepieces.",
+  "key_facts": [
+   "Useful magnification is limited by aperture to roughly 2x per mm (about 50x per inch), i.e. about 120x for a 60 mm telescope (100-150x acceptable), so 600x is far beyond usable",
+   "Aperture (plus optical quality and a steady mount), not advertised magnification, determines how good a telescope is"
+  ],
+  "common_errors": [
+   "Treating a higher advertised magnification as meaning a better or more powerful telescope",
+   "Saying 600x gives a usable view on a 60 mm telescope"
+  ],
+  "notes_given_to_model": "The 600x claim is marketing, not a sign of quality: a telescope's maximum useful magnification is limited by its aperture to roughly 2x per millimetre (about 50x per inch), so a 60 mm scope tops out around 120x, and at 600x the image would be dim, blurry mush. What really matters is aperture (light-gathering and resolving power), good optics and a steady mount, since magnification can be changed at will just by swapping eyepieces.",
+  "answer": "No, a 60mm telescope with a 600x magnification claim is not a good one to get. The advertised magnification is likely marketing, as a 60mm aperture is limited to roughly 120x maximum useful magnification. At 600x, the image would be dim, blurry, and mushy. A 60mm scope tops out around 120x, and magnification can be changed at will by swapping eyepieces."
+ },
+ {
+  "item": "equipment-02",
+  "question": "My telescope has a 1200mm focal length and came with 25mm and 10mm eyepieces. What magnification does each one give me?",
+  "type": "practical",
+  "reference_answer": "Magnification equals the telescope's focal length divided by the eyepiece's focal length. The 25 mm eyepiece gives 1200 / 25 = 48x and the 10 mm eyepiece gives 1200 / 10 = 120x, so the shorter-focal-length eyepiece gives the higher power.",
+  "key_facts": [
+   "Magnification = telescope focal length / eyepiece focal length",
+   "The 25 mm eyepiece gives 48x",
+   "The 10 mm eyepiece gives 120x"
+  ],
+  "common_errors": [
+   "Saying the 25 mm eyepiece gives more magnification than the 10 mm",
+   "Dividing the eyepiece focal length by the telescope focal length, or multiplying them"
+  ],
+  "notes_given_to_model": "Magnification equals the telescope's focal length divided by the eyepiece's focal length. The 25 mm eyepiece gives 1200 / 25 = 48x and the 10 mm eyepiece gives 1200 / 10 = 120x, so the shorter-focal-length eyepiece gives the higher power.",
+  "answer": "The 25 mm eyepiece gives a magnification of 48x, while the 10 mm eyepiece gives a magnification of 120x."
+ },
+ {
+  "item": "equipment-03",
+  "question": "What do the numbers on binoculars mean, like 10x50? and are those any good for looking at stars?",
+  "type": "factual",
+  "reference_answer": "The first number is the magnification (10 times) and the second is the diameter of each objective (front) lens in millimetres (50 mm), which sets how much light they gather. 10x50s are one of the most popular sizes for astronomy: the big lenses collect plenty of light while the modest magnification gives a wide field that can still be hand-held, although a tripod steadies the view. They show lunar craters, Jupiter's four large moons, star clusters and brighter nebulae and galaxies such as Andromeda.",
+  "key_facts": [
+   "10 is the magnification (objects appear 10 times closer/larger)",
+   "50 is the diameter of each objective (front) lens in millimetres",
+   "Yes, 10x50 binoculars are well suited to stargazing"
+  ],
+  "common_errors": [
+   "Saying the 50 is the field of view, the viewing range, or a second magnification figure"
+  ],
+  "notes_given_to_model": "The first number is the magnification (10 times) and the second is the diameter of each objective (front) lens in millimetres (50 mm), which sets how much light they gather. 10x50s are one of the most popular sizes for astronomy: the big lenses collect plenty of light while the modest magnification gives a wide field that can still be hand-held, although a tripod steadies the view. They show lunar craters, Jupiter's four large moons, star clusters and brighter nebulae and galaxies such as Andromeda.",
+  "answer": "The numbers on binoculars, such as 10x50, represent magnification and aperture. The first number, 10x, indicates the magnification power, while the second number, 50mm, refers to the diameter of the objective lens, which determines the amount of light gathered. These binoculars are excellent for viewing stars because the 50mm aperture allows them to collect enough light to see fainter celestial objects like stars and star clusters."
+ },
+ {
+  "item": "equipment-04",
+  "question": "why does everyone say aperture is the most important thing about a telescope and not magnification?",
+  "type": "explanatory",
+  "reference_answer": "Aperture, the diameter of the main lens or mirror, fixes how much light the telescope collects and how fine a detail it can resolve, whereas magnification is simply set by whichever eyepiece you use and can be changed at will. Light-gathering power scales with the aperture's area (the diameter squared), so a 200 mm telescope collects four times as much light as a 100 mm one and shows much fainter objects. Resolving power also improves in proportion to the diameter, so a larger aperture splits closer double stars and shows finer planetary detail.",
+  "key_facts": [
+   "Light-gathering power scales with aperture area (diameter squared): doubling the diameter collects about 4 times the light",
+   "A larger aperture gives higher resolution (finer detail)",
+   "Magnification is set by the eyepiece and can be changed, so it does not define what a telescope can show"
+  ],
+  "common_errors": [
+   "Saying light gathering scales linearly with diameter (doubling the aperture only doubles the light)"
+  ],
+  "notes_given_to_model": "Aperture, the diameter of the main lens or mirror, fixes how much light the telescope collects and how fine a detail it can resolve, whereas magnification is simply set by whichever eyepiece you use and can be changed at will. Light-gathering power scales with the aperture's area (the diameter squared), so a 200 mm telescope collects four times as much light as a 100 mm one and shows much fainter objects. Resolving power also improves in proportion to the diameter, so a larger aperture splits closer double stars and shows finer planetary detail.",
+  "answer": "Aperture is the most important factor because it directly determines the telescope's light-gathering power and resolving power, which are the fundamental requirements for seeing faint objects and resolving fine details. Magnification is merely a scaling factor that changes the apparent size of the sky but does not add any new information or resolve anything that wasn't already visible."
+ },
+ {
+  "item": "equipment-05",
+  "question": "What does it mean when a telescope is listed as f/5 or f/10? how do you work that out?",
+  "type": "factual",
+  "reference_answer": "The focal ratio (f-number) is the telescope's focal length divided by its aperture: a 200 mm telescope with a 1000 mm focal length is f/5, while a 200 mm telescope with a 2000 mm focal length is f/10. For the same aperture, a low f-number ('fast') scope gives a wider field and lower magnification with a given eyepiece, and shorter exposures for extended objects in photography, while a high f-number ('slow') scope gives a narrower field and higher magnification with the same eyepiece.",
+  "key_facts": [
+   "Focal ratio (f-number) = focal length / aperture diameter",
+   "So an f/5 telescope's focal length is 5 times its aperture and an f/10's is 10 times"
+  ],
+  "common_errors": [
+   "Saying focal ratio is aperture divided by focal length",
+   "Saying the f-number is the telescope's magnification"
+  ],
+  "notes_given_to_model": "The focal ratio (f-number) is the telescope's focal length divided by its aperture: a 200 mm telescope with a 1000 mm focal length is f/5, while a 200 mm telescope with a 2000 mm focal length is f/10. For the same aperture, a low f-number ('fast') scope gives a wider field and lower magnification with a given eyepiece, and shorter exposures for extended objects in photography, while a high f-number ('slow') scope gives a narrower field and higher magnification with the same eyepiece.",
+  "answer": "f/5 or f/10 refers to the focal ratio, which is the ratio of a telescope's focal length to its aperture. To calculate it, you simply divide the focal length by the aperture diameter. For example, a 200 mm telescope with a 1000 mm focal length is f/5, while a 200 mm telescope with a 2000 mm focal length is f/10."
+ },
+ {
+  "item": "equipment-06",
+  "question": "my telescope came with a dark 'SUN' filter that screws onto the eyepiece. is it safe to look at the sun with it if I'm quick?",
+  "type": "false_premise",
+  "reference_answer": "No: eyepiece-mounted sun filters are dangerous and should be thrown away, however briefly you look. They sit near the focus where the telescope concentrates the Sun's light and heat, so they can crack without warning and let focused sunlight into your eye, causing instant and permanent eye damage. Only observe the Sun with a purpose-made solar filter (film or glass from a reputable maker) fitted securely over the front of the telescope, with the finderscope capped or removed, or use a dedicated solar telescope (or, on a refractor only, a purpose-made Herschel wedge).",
+  "key_facts": [
+   "No, screw-in eyepiece sun filters are unsafe and should not be used at all",
+   "They can crack from the concentrated heat, exposing the eye to focused sunlight and causing permanent eye damage or blindness",
+   "Safe solar viewing needs a proper solar filter securely covering the front (objective end) of the telescope, or a dedicated solar telescope (a Herschel wedge on a refractor is also acceptable)"
+  ],
+  "common_errors": [
+   "Saying the eyepiece filter is acceptable for brief looks",
+   "Suggesting sunglasses, smoked glass, exposed film or stacked filters as safe alternatives"
+  ],
+  "notes_given_to_model": "No: eyepiece-mounted sun filters are dangerous and should be thrown away, however briefly you look. They sit near the focus where the telescope concentrates the Sun's light and heat, so they can crack without warning and let focused sunlight into your eye, causing instant and permanent eye damage. Only observe the Sun with a purpose-made solar filter (film or glass from a reputable maker) fitted securely over the front of the telescope, with the finderscope capped or removed, or use a dedicated solar telescope (or, on a refractor only, a purpose-made Herschel wedge).",
+  "answer": "No, it is absolutely not safe to look at the Sun with an eyepiece-mounted filter even if you are quick. These filters concentrate the Sun's light and heat directly into your eye, causing instant and permanent damage. You must use a purpose-made solar filter fitted securely over the front of the telescope or a dedicated solar telescope."
+ },
+ {
+  "item": "equipment-07",
+  "question": "Whats the difference between refractor, reflector and catadioptric telescopes?",
+  "type": "explanatory",
+  "reference_answer": "A refractor gathers and focuses light with a lens at the front of the tube; a reflector uses a curved primary mirror instead (the common Newtonian design sends the light out the side of the tube to the eyepiece via a small flat secondary mirror); and a catadioptric, such as a Schmidt-Cassegrain or Maksutov-Cassegrain, combines mirrors with a corrector lens or plate, folding a long focal length into a short tube. Refractors need little maintenance but cost the most per inch of aperture (and inexpensive achromats show some false colour), reflectors give the most aperture for the money but need occasional collimation, and catadioptrics are compact and portable but take longer to cool down.",
+  "key_facts": [
+   "Refractors use an objective lens to focus light",
+   "Reflectors use a primary mirror to focus light",
+   "Catadioptrics combine mirrors with a corrector lens or plate (e.g. Schmidt-Cassegrain, Maksutov-Cassegrain)"
+  ],
+  "common_errors": [
+   "Saying catadioptrics use only lenses or only mirrors",
+   "Saying reflectors suffer from chromatic aberration (false colour) like achromatic refractors"
+  ],
+  "notes_given_to_model": "A refractor gathers and focuses light with a lens at the front of the tube; a reflector uses a curved primary mirror instead (the common Newtonian design sends the light out the side of the tube to the eyepiece via a small flat secondary mirror); and a catadioptric, such as a Schmidt-Cassegrain or Maksutov-Cassegrain, combines mirrors with a corrector lens or plate, folding a long focal length into a short tube. Refractors need little maintenance but cost the most per inch of aperture (and inexpensive achromats show some false colour), reflectors give the most aperture for the money but need occasional collimation, and catadioptrics are compact and portable but take longer to cool down.",
+  "answer": "Refractors use a lens to gather light, while reflectors use a curved primary mirror instead. Catadioptric telescopes combine mirrors with a corrector lens or plate to fold a long focal length into a short tube. Refractors require little maintenance but cost the most per inch of aperture, whereas reflectors offer the most aperture for the money but need occasional collimation. Catadioptrics are compact and portable but take longer to cool down."
+ },
+ {
+  "item": "equipment-08",
+  "question": "everyone on reddit tells beginners to get a 'dob'. what actually is a dobsonian telescope?",
+  "type": "factual",
+  "reference_answer": "A Dobsonian is a Newtonian reflector telescope on a simple, low-to-the-ground altitude-azimuth 'rocker box' mount that you push by hand up-down and left-right, a design popularised by John Dobson in the 1960s and 1970s. It is recommended to beginners because it gives the most aperture for the money and is quick to set up and intuitive to use. The trade-off is that basic models don't track the sky, so they are excellent for visual observing but not for long-exposure astrophotography.",
+  "key_facts": [
+   "A Dobsonian is a Newtonian reflector (mirror) telescope",
+   "It sits on a simple, hand-moved altitude-azimuth (rocker box) mount",
+   "It is recommended because it gives a lot of aperture for the cost and is simple to use"
+  ],
+  "common_errors": [
+   "Calling a Dobsonian a refractor or a catadioptric",
+   "Saying a Dobsonian uses an equatorial mount"
+  ],
+  "notes_given_to_model": "A Dobsonian is a Newtonian reflector telescope on a simple, low-to-the-ground altitude-azimuth 'rocker box' mount that you push by hand up-down and left-right, a design popularised by John Dobson in the 1960s and 1970s. It is recommended to beginners because it gives the most aperture for the money and is quick to set up and intuitive to use. The trade-off is that basic models don't track the sky, so they are excellent for visual observing but not for long-exposure astrophotography.",
+  "answer": "A Dobsonian is a Newtonian reflector telescope mounted on a simple rocker box mount that you push by hand to adjust the focus. This design is popularized by John Dobson in the 1960s and 1970s because it offers the most aperture for the money and is quick to set up and intuitive to use. However, basic models do not track the sky, so they are excellent for visual observing but not for long-exposure astrophotography."
+ },
+ {
+  "item": "equipment-09",
+  "question": "How do I line up the finderscope on my telescope? whenever something's in the finder it's nowhere to be seen in the eyepiece",
+  "type": "practical",
+  "reference_answer": "Do it in daylight on a distant fixed object such as a treetop, chimney or pole at least a few hundred metres away (never the Sun). Centre the object in the main telescope using your lowest-power (longest focal length) eyepiece, then, without moving the telescope, turn the finder's adjustment screws until its crosshairs or red dot sit on the same object. Re-check with a higher-power eyepiece for precision, and touch it up on a bright star or the Moon at night.",
+  "key_facts": [
+   "First centre a distant target in the main telescope using the lowest-power eyepiece",
+   "Then, keeping the telescope still, adjust the finder's alignment screws until its crosshairs or red dot are on the same target"
+  ],
+  "common_errors": [
+   "Suggesting aligning the finder on the Sun"
+  ],
+  "notes_given_to_model": "Do it in daylight on a distant fixed object such as a treetop, chimney or pole at least a few hundred metres away (never the Sun). Centre the object in the main telescope using your lowest-power (longest focal length) eyepiece, then, without moving the telescope, turn the finder's adjustment screws until its crosshairs or red dot sit on the same object. Re-check with a higher-power eyepiece for precision, and touch it up on a bright star or the Moon at night.",
+  "answer": "You are likely using a finder scope that has a wide field of view, which means it can see a lot of sky at once. To see the object in the eyepiece, you need to narrow the field of view by rotating the finder's eyepiece until the target is centered. This is a common mistake because the finder is designed to look at the sky, not the ground."
+ },
+ {
+  "item": "equipment-10",
+  "question": "why is everything upside down when i look through my telescope?? is it broken",
+  "type": "explanatory",
+  "reference_answer": "It's not broken: the main lens or mirror forms an inverted image and the eyepiece simply magnifies it, so a Newtonian shows the view rotated (often roughly upside down, the exact angle depending on where the eyepiece points), while a refractor or Schmidt-Cassegrain used with a standard star diagonal usually shows an upright but left-right mirror-reversed view. Astronomical telescopes don't correct this because there is no 'up' in space, and extra erecting prisms or lenses would add cost and absorb light. For daytime viewing, a correct-image (erecting) diagonal can be used on refractors and catadioptrics.",
+  "key_facts": [
+   "It is normal: the objective lens or mirror forms an inverted image that the eyepiece magnifies",
+   "Telescopes skip image-erecting optics because orientation doesn't matter for astronomy and extra optics cost money and light"
+  ],
+  "common_errors": [
+   "Saying the telescope is defective or the eyepiece is inserted the wrong way",
+   "Attributing the flipped view to Earth's rotation or the observer's hemisphere"
+  ],
+  "notes_given_to_model": "It's not broken: the main lens or mirror forms an inverted image and the eyepiece simply magnifies it, so a Newtonian shows the view rotated (often roughly upside down, the exact angle depending on where the eyepiece points), while a refractor or Schmidt-Cassegrain used with a standard star diagonal usually shows an upright but left-right mirror-reversed view. Astronomical telescopes don't correct this because there is no 'up' in space, and extra erecting prisms or lenses would add cost and absorb light. For daytime viewing, a correct-image (erecting) diagonal can be used on refractors and catadioptrics.",
+  "answer": "Everything appears upside down because the main lens or mirror forms an inverted image, and the eyepiece simply magnifies it without correcting the orientation. This is the standard behavior of astronomical telescopes, which do not correct this because there is no 'up' in space."
+ },
+ {
+  "item": "equipment-11",
+  "question": "how do I take a photo of the moon through my telescope using my phone? whenever I try I just get a blurry white blob",
+  "type": "practical",
+  "reference_answer": "Use the afocal method: focus the telescope by eye with a low-power eyepiece, then hold the phone (ideally clamped in a smartphone adapter) so its camera lens is centred and close to the eyepiece until the Moon fills the screen. The white blob is overexposure because the Moon is very bright, so tap on the Moon and slide the exposure down (or use a pro/manual mode with a fast shutter speed and low ISO), lock focus and exposure, and turn off night mode and flash. Use the self-timer, a Bluetooth or headphone remote, or record video and pick the sharpest frames, so you don't shake the telescope.",
+  "key_facts": [
+   "Hold or mount the phone's camera lens centred and close to the eyepiece (afocal method), ideally with a phone adapter and a low-power eyepiece",
+   "The white blob is overexposure: reduce the exposure (fast shutter, low ISO, lower exposure slider) and lock focus/exposure",
+   "Avoid shake with an adapter plus a self-timer or remote shutter"
+  ],
+  "common_errors": [
+   "Recommending night mode, longer exposures or higher ISO to fix the white blob"
+  ],
+  "notes_given_to_model": "Use the afocal method: focus the telescope by eye with a low-power eyepiece, then hold the phone (ideally clamped in a smartphone adapter) so its camera lens is centred and close to the eyepiece until the Moon fills the screen. The white blob is overexposure because the Moon is very bright, so tap on the Moon and slide the exposure down (or use a pro/manual mode with a fast shutter speed and low ISO), lock focus and exposure, and turn off night mode and flash. Use the self-timer, a Bluetooth or headphone remote, or record video and pick the sharpest frames, so you don't shake the telescope.",
+  "answer": "You are getting a blurry white blob because you are using the afocal method, which requires a low-power eyepiece to focus the telescope by eye. Once the Moon fills the screen, the camera lens will be very close to the eyepiece, causing the image to be extremely bright and overexposed. To fix this, you need to move the phone further away from the eyepiece while keeping the focus point fixed, or use a manual mode with a fast shutter speed and low ISO to capture a clear image."
+ },
+ {
+  "item": "equipment-12",
+  "question": "What's the difference between an alt-az mount and an equatorial mount, and which one do I need?",
+  "type": "explanatory",
+  "reference_answer": "An altitude-azimuth (alt-az) mount moves up-down (altitude) and left-right (azimuth), which is simple and intuitive, but following a star needs motion on both axes and the field rotates during long exposures. An equatorial mount has one axis (the polar or right-ascension axis) tilted to point at the celestial pole, parallel to Earth's rotation axis, so it can follow the sky by turning just that one axis. For visual observing an alt-az mount (such as a Dobsonian or a GoTo alt-az) is fine, but for long-exposure deep-sky astrophotography a polar-aligned equatorial mount or tracker is the standard choice.",
+  "key_facts": [
+   "Alt-az mounts move in altitude (up/down) and azimuth (left/right)",
+   "An equatorial mount's polar (RA) axis is aligned parallel to Earth's rotation axis (pointed at the celestial pole), so it tracks the sky by turning one axis",
+   "Alt-az suits visual use; a polar-aligned equatorial mount is preferred for long-exposure astrophotography because alt-az tracking causes field rotation"
+  ],
+  "common_errors": [
+   "Saying an alt-az mount cannot track at all (computerised alt-az mounts do track, using both axes)",
+   "Saying an alt-az mount is better than an equatorial mount for long-exposure deep-sky photography"
+  ],
+  "notes_given_to_model": "An altitude-azimuth (alt-az) mount moves up-down (altitude) and left-right (azimuth), which is simple and intuitive, but following a star needs motion on both axes and the field rotates during long exposures. An equatorial mount has one axis (the polar or right-ascension axis) tilted to point at the celestial pole, parallel to Earth's rotation axis, so it can follow the sky by turning just that one axis. For visual observing an alt-az mount (such as a Dobsonian or a GoTo alt-az) is fine, but for long-exposure deep-sky astrophotography a polar-aligned equatorial mount or tracker is the standard choice.",
+  "answer": "The main difference lies in how they handle the sky's rotation: alt-az mounts move up-down and left-right, while equatorial mounts follow the celestial pole by turning just one axis. For visual observing, an alt-az mount is fine, but for long-exposure deep-sky astrophotography, a polar-aligned equatorial mount is the standard choice."
+ },
+ {
+  "item": "equipment-13",
+  "question": "what is exit pupil, and why do people say 7x50 binoculars are 'wasted' on older observers?",
+  "type": "explanatory",
+  "reference_answer": "Exit pupil is the diameter of the beam of light leaving the eyepiece, equal to the objective aperture divided by the magnification, so 7x50 binoculars have an exit pupil of about 7 mm (50 / 7 = 7.1 mm). A young person's fully dark-adapted pupil opens to roughly 7 mm, but this maximum shrinks with age, often to around 5 mm or less by one's 50s or 60s. When the exit pupil is larger than the eye's pupil, the outer part of the light beam is cut off, so the binoculars effectively work as if they had a smaller aperture; for many older observers 10x50s (5 mm exit pupil) are a better match.",
+  "key_facts": [
+   "Exit pupil = objective diameter / magnification, about 7 mm (7.1 mm) for 7x50 binoculars",
+   "The eye's maximum dark-adapted pupil shrinks with age (about 7 mm when young, often around 5 mm or less in older adults; within about 1 mm acceptable)",
+   "Light from an exit pupil larger than the eye's pupil is wasted (the instrument is effectively stopped down)"
+  ],
+  "common_errors": [
+   "Calculating exit pupil as magnification divided by aperture",
+   "Saying pupils get larger with age"
+  ],
+  "notes_given_to_model": "Exit pupil is the diameter of the beam of light leaving the eyepiece, equal to the objective aperture divided by the magnification, so 7x50 binoculars have an exit pupil of about 7 mm (50 / 7 = 7.1 mm). A young person's fully dark-adapted pupil opens to roughly 7 mm, but this maximum shrinks with age, often to around 5 mm or less by one's 50s or 60s. When the exit pupil is larger than the eye's pupil, the outer part of the light beam is cut off, so the binoculars effectively work as if they had a smaller aperture; for many older observers 10x50s (5 mm exit pupil) are a better match.",
+  "answer": "An exit pupil is the diameter of the light beam exiting through the eyepiece, calculated by dividing the objective aperture by the magnification. For 7x50 binoculars, this results in an exit pupil of approximately 7 mm. Older observers often find these binoculars \"wasted\" because their pupils naturally shrink to around 5 mm by their 50s or 60s. When the exit pupil is larger than the eye's pupil, the outer part of the light beam is cut off, effectively reducing the usable aperture to match the smaller pupil size."
+ },
+ {
+  "item": "equipment-14",
+  "question": "My 8 inch dob is supposedly good for 400x by the 50x per inch rule, so why does Jupiter turn to mush whenever I go above about 200x?",
+  "type": "explanatory",
+  "reference_answer": "The 50x-per-inch figure is a theoretical ceiling set by aperture; in practice atmospheric turbulence ('seeing') usually limits useful magnification to roughly 150-250x on typical nights, with 300x or more possible only on rare nights of very steady air. Views also soften if the mirror hasn't cooled to the outside temperature (tube currents) or the optics are out of collimation. Pushing past what the conditions support just enlarges the blur and dims the image (empty magnification), so use whatever power gives the sharpest view rather than the biggest image.",
+  "key_facts": [
+   "Atmospheric seeing (turbulence) usually limits useful magnification well below the theoretical maximum, typically to roughly 150-250x on ordinary nights (about 300x only in excellent seeing)",
+   "A mirror not yet cooled to ambient temperature (tube currents) and poor collimation also degrade high-power views"
+  ],
+  "common_errors": [
+   "Saying the telescope or eyepiece must be defective because 400x should work on any night",
+   "Saying more magnification always reveals more detail"
+  ],
+  "notes_given_to_model": "The 50x-per-inch figure is a theoretical ceiling set by aperture; in practice atmospheric turbulence ('seeing') usually limits useful magnification to roughly 150-250x on typical nights, with 300x or more possible only on rare nights of very steady air. Views also soften if the mirror hasn't cooled to the outside temperature (tube currents) or the optics are out of collimation. Pushing past what the conditions support just enlarges the blur and dims the image (empty magnification), so use whatever power gives the sharpest view rather than the biggest image.",
+  "answer": "The reason your Jupiter appears as mush at 400x is that the 50x-per-inch rule is a theoretical maximum based on aperture size, not a practical limit. In reality, atmospheric turbulence ('seeing') typically restricts useful magnification to roughly 150-250x on typical nights. When you push past this point, the image softens and dims because the atmosphere is no longer able to resolve the fine details of Jupiter's moons or cloud bands. Additionally, if the mirror hasn't cooled to the outside temperature or the optics are out of collimation, the image will also soften due to thermal and alignment issues. To get the sharpest view, use whatever power the conditions support rather than the biggest image."
+ }
+]

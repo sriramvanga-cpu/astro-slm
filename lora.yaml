@@ -1,0 +1,26 @@
+# mlx_lm.lora -c lora.yaml   (QLoRA on the 4-bit base; batch 1 + top 8 layers to fit 8 GB)
+model: mlx-community/Qwen3.5-2B-4bit
+train: true
+data: data/sft
+fine_tune_type: lora
+num_layers: 8             # adapt the top 8 of 24 blocks (memory: backprop stops below them)
+batch_size: 1
+iters: 1000               # ~half an epoch at batch 1: ~7 s/step on the M3, so ~2 h
+learning_rate: 1.0e-4
+lr_schedule:
+  name: cosine_decay
+  warmup: 50
+  arguments: [1.0e-4, 1000, 1.0e-6]
+mask_prompt: true         # loss only on the answer tokens
+grad_checkpoint: true
+max_seq_length: 512
+steps_per_report: 10
+steps_per_eval: 200
+val_batches: 5
+save_every: 200
+adapter_path: adapters/astro
+seed: 0
+lora_parameters:
+  rank: 16
+  scale: 10.0
+  dropout: 0.05

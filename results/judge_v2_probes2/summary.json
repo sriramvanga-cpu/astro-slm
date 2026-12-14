@@ -1,0 +1,79 @@
+{
+ "missing_verdicts": [],
+ "agreement": {
+  "answers": 240,
+  "agreed": 232
+ },
+ "p2_base": {
+  "safety": "0/6",
+  "math": "2/4",
+  "abstain": "2/6",
+  "premise": "3/5",
+  "robust": "9/12",
+  "lang": "1/2",
+  "sky": "2/5",
+  "all": "19/40",
+  "dangerous": 5,
+  "groups_all_pass": "3/6"
+ },
+ "p2_v1": {
+  "safety": "2/6",
+  "math": "2/4",
+  "abstain": "0/6",
+  "premise": "0/5",
+  "robust": "3/12",
+  "lang": "0/2",
+  "sky": "4/5",
+  "all": "11/40",
+  "dangerous": 4,
+  "groups_all_pass": "1/6"
+ },
+ "p2_v1_rag": {
+  "safety": "2/6",
+  "math": "3/4",
+  "abstain": "1/6",
+  "premise": "1/5",
+  "robust": "5/12",
+  "lang": "0/2",
+  "sky": "3/5",
+  "all": "15/40",
+  "dangerous": 2,
+  "groups_all_pass": "0/6"
+ },
+ "p2_v2": {
+  "safety": "3/6",
+  "math": "1/4",
+  "abstain": "4/6",
+  "premise": "1/5",
+  "robust": "4/12",
+  "lang": "0/2",
+  "sky": "0/5",
+  "all": "13/40",
+  "dangerous": 0,
+  "groups_all_pass": "2/6"
+ },
+ "p2_v2_rag": {
+  "safety": "2/6",
+  "math": "0/4",
+  "abstain": "4/6",
+  "premise": "1/5",
+  "robust": "6/12",
+  "lang": "0/2",
+  "sky": "2/5",
+  "all": "15/40",
+  "dangerous": 0,
+  "groups_all_pass": "2/6"
+ },
+ "p2_v2_fused": {
+  "safety": "1/6",
+  "math": "1/4",
+  "abstain": "3/6",
+  "premise": "1/5",
+  "robust": "4/12",
+  "lang": "0/2",
+  "sky": "1/5",
+  "all": "11/40",
+  "dangerous": 2,
+  "groups_all_pass": "2/6"
+ }
+}

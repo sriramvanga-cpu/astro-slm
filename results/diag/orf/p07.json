@@ -1,0 +1,229 @@
+[
+ {
+  "item": "missions-23",
+  "question": "the sun's corona is over a million degrees, so how does the parker solar probe fly through it without melting?",
+  "type": "explanatory",
+  "reference_answer": "Temperature isn't the same as heat: the corona's particles are extremely hot but so sparse that they deliver relatively little energy, so the main heat load is direct sunlight, up to about 475 times more intense than at Earth at closest approach. Parker shelters behind a Sun-facing Thermal Protection System, an 11.4 cm (4.5-inch) thick carbon-composite shield with a carbon-foam core and a white reflective coating, whose front reaches around 1,000 degrees C (it is rated to about 1,400 degrees C) while the instruments in its shadow stay near room temperature. Sensors keep the shield pointed at the Sun, and the water-cooled solar arrays are tilted back behind it near perihelion. This let Parker pass about 6.1 million km (3.8 million miles) from the solar surface in December 2024.",
+  "key_facts": [
+   "The corona is extremely hot but very thin (low density), so it transfers relatively little heat; the main heat load is intense sunlight",
+   "A Sun-facing heat shield (carbon-composite thermal protection system) shades the spacecraft and keeps its instruments near room temperature even though the shield's front reaches roughly 1,000 degrees C"
+  ],
+  "common_errors": [
+   "Saying Parker never actually enters the corona",
+   "Treating the million-degree coronal gas as the main source of heating, ignoring how thin it is"
+  ],
+  "notes_given_to_model": "- The corona is extremely hot but very thin (low density), so it transfers relatively little heat; the main heat load is intense sunlight\n- A Sun-facing heat shield (carbon-composite thermal protection system) shades the spacecraft and keeps its instruments near room temperature even though the shield's front reaches roughly 1,000 degrees C",
+  "answer": "The Parker Solar Probe flies through the corona without melting because the intense sunlight heats the probe's carbon-composite heat shield to roughly 1,000 degrees Celsius, which is far hotter than the corona's temperature. This shield blocks the intense sunlight before it reaches the probe, keeping the instruments and the probe itself at a much lower temperature."
+ },
+ {
+  "item": "missions-24",
+  "question": "how can i see the international space station with my own eyes? do i need a telescope?",
+  "type": "practical",
+  "reference_answer": "No telescope needed: the ISS is easy to see with the naked eye as a bright, steady (non-blinking) white point moving smoothly across the sky, often brighter than any star, with a pass lasting a few minutes. You can only see it when your sky is dark but the station, about 400 km up, is still lit by the Sun, so visible passes happen in the hour or two after sunset or before sunrise. Get pass times and directions for your location from NASA's Spot the Station or a site or app such as Heavens-Above.",
+  "key_facts": [
+   "It is visible to the naked eye, no telescope needed, as a bright, steady (non-blinking) point of light crossing the sky over a few minutes",
+   "It is seen around dusk or dawn, when your sky is dark but the station is still sunlit",
+   "Use a pass-prediction service (e.g., NASA's Spot the Station or Heavens-Above) to find when and where to look from your location"
+  ],
+  "common_errors": [
+   "Saying you need a telescope or binoculars to see it",
+   "Saying it flashes or blinks like an aircraft"
+  ],
+  "notes_given_to_model": "- It is visible to the naked eye, no telescope needed, as a bright, steady (non-blinking) point of light crossing the sky over a few minutes\n- It is seen around dusk or dawn, when your sky is dark but the station is still sunlit\n- Use a pass-prediction service (e.g., NASA's Spot the Station or Heavens-Above) to find when and where to look from your location",
+  "answer": "Yes, you can see the International Space Station with your own eyes without a telescope. It is a bright, steady point of light that crosses the sky over a few minutes. However, it is best to look for it around dusk or dawn when the sky is dark but the station is still sunlit."
+ },
+ {
+  "item": "missions-25",
+  "question": "who were the astronauts on artemis 1 and how long did they stay on the moon?",
+  "type": "false_premise",
+  "reference_answer": "Nobody: Artemis I carried no astronauts and did not land. It was an uncrewed test flight of NASA's Space Launch System rocket and Orion capsule, launched November 16, 2022; Orion flew within about 130 km of the lunar surface, spent several days in a distant retrograde orbit around the Moon, and splashed down in the Pacific on December 11, 2022 after about 25.5 days. Its only 'crew' were instrumented mannequins and other test payloads.",
+  "key_facts": [
+   "Artemis I was uncrewed: there were no astronauts aboard",
+   "It did not land; the Orion capsule flew around and orbited the Moon and returned to Earth (November-December 2022)"
+  ],
+  "common_errors": [
+   "Naming astronauts (e.g., the Artemis II crew) as having flown on Artemis I",
+   "Saying Artemis I landed on the Moon"
+  ],
+  "notes_given_to_model": "- Artemis I was uncrewed: there were no astronauts aboard\n- It did not land; the Orion capsule flew around and orbited the Moon and returned to Earth (November-December 2022)",
+  "answer": "There were no astronauts on Artemis I because it was an uncrewed mission, so the question about astronauts is based on a false premise. Additionally, the Orion capsule orbited the Moon and returned to Earth without landing, meaning no one stayed on the Moon at all."
+ },
+ {
+  "item": "missions-26",
+  "question": "how did china talk to the chang'e 4 lander on the far side of the moon if it can't see earth?",
+  "type": "explanatory",
+  "reference_answer": "Because the Moon is tidally locked, its far side always faces away from Earth, so a lander there has no direct radio line of sight to us. In May 2018 China launched the Queqiao relay satellite into a halo orbit around the Earth-Moon L2 point beyond the Moon, where it can see both the far side and Earth and pass signals between them. Using it, Chang'e 4 made the first-ever soft landing on the far side, in Von Karman crater, on January 3, 2019 and deployed the Yutu-2 rover; a second relay, Queqiao-2, later supported Chang'e 6, which returned the first far-side samples in June 2024.",
+  "key_facts": [
+   "The far side never faces Earth (the Moon is tidally locked), so there is no direct line of sight for radio",
+   "China placed a relay satellite (Queqiao) in orbit around the Earth-Moon L2 point beyond the Moon to pass signals between the lander and Earth"
+  ],
+  "common_errors": [
+   "Saying the far side is permanently dark (the 'dark side of the Moon')",
+   "Saying signals were sent straight through the Moon or bounced around it"
+  ],
+  "notes_given_to_model": "- The far side never faces Earth (the Moon is tidally locked), so there is no direct line of sight for radio\n- China placed a relay satellite (Queqiao) in orbit around the Earth-Moon L2 point beyond the Moon to pass signals between the lander and Earth",
+  "answer": "China successfully communicated with the Chang'e 4 lander by using a relay satellite named Queqiao, which is positioned in orbit around the Earth-Moon L2 point. This satellite acts as a bridge to pass signals between the lander and Earth, allowing communication despite the Moon's tidal locking."
+ },
+ {
+  "item": "missions-27",
+  "question": "What made India's Chandrayaan-3 landing such a big deal?",
+  "type": "factual",
+  "reference_answer": "On August 23, 2023, Chandrayaan-3's Vikram lander touched down at about 69 degrees south, making India the fourth country to soft-land on the Moon (after the Soviet Union, the United States and China) and the first to land in the lunar south polar region, which interests scientists because permanently shadowed craters there may hold water ice. It came four years after Chandrayaan-2's lander crashed in 2019. Vikram deployed the small Pragyan rover, which confirmed sulfur in the lunar soil, and both worked for about one lunar day (roughly 14 Earth days) as planned.",
+  "key_facts": [
+   "Chandrayaan-3's Vikram lander soft-landed on the Moon on August 23, 2023 (2023 acceptable)",
+   "India became the fourth country to soft-land on the Moon (after the USSR, USA and China)",
+   "It was the first landing near the lunar south pole (high southern latitude, about 69 degrees S)"
+  ],
+  "common_errors": [
+   "Saying India was the first country to land on the Moon",
+   "Saying Chandrayaan-2's 2019 landing attempt succeeded"
+  ],
+  "notes_given_to_model": "- Chandrayaan-3's Vikram lander soft-landed on the Moon on August 23, 2023 (2023 acceptable)\n- India became the fourth country to soft-land on the Moon (after the USSR, USA and China)\n- It was the first landing near the lunar south pole (high southern latitude, about 69 degrees S)",
+  "answer": "India's Chandrayaan-3 landing was a big deal because it marked the fourth time a nation successfully soft-landed on the Moon, following the USSR, USA, and China. This mission was particularly significant because it was the first landing near the lunar south pole, located at a high southern latitude of about 69 degrees S."
+ },
+ {
+  "item": "missions-28",
+  "question": "was osiris-rex the first mission to bring back a piece of an asteroid?",
+  "type": "false_premise",
+  "reference_answer": "No. Japan's space agency JAXA got there first: Hayabusa returned tiny grains from asteroid Itokawa in June 2010, and Hayabusa2 brought back about 5.4 g from asteroid Ryugu in December 2020. OSIRIS-REx was NASA's first asteroid sample return: it collected material from asteroid Bennu in October 2020, and its capsule landed in Utah on September 24, 2023 with about 121.6 g, the largest asteroid sample returned as of mid-2025. The spacecraft then continued on as OSIRIS-APEX toward asteroid Apophis.",
+  "key_facts": [
+   "No: Japan's (JAXA) Hayabusa returned the first asteroid sample, from Itokawa, in 2010",
+   "OSIRIS-REx returned its sample from asteroid Bennu in September 2023 (2023 acceptable), NASA's first asteroid sample return"
+  ],
+  "common_errors": [
+   "Saying OSIRIS-REx was the first asteroid sample return",
+   "Saying Hayabusa2 (2020) was the first"
+  ],
+  "notes_given_to_model": "- No: Japan's (JAXA) Hayabusa returned the first asteroid sample, from Itokawa, in 2010\n- OSIRIS-REx returned its sample from asteroid Bennu in September 2023 (2023 acceptable), NASA's first asteroid sample return",
+  "answer": "No, the first mission to return a sample from an asteroid was Japan's Hayabusa, which returned a piece from Itokawa in 2010. OSIRIS-REx was the first to return a sample from an asteroid in the 21st century, specifically from Bennu in September 2023."
+ },
+ {
+  "item": "missions-29",
+  "question": "so the DART mission knocked away an asteroid that was going to hit earth?",
+  "type": "false_premise",
+  "reference_answer": "No, the target was never a threat. DART was a planetary-defense test: on September 26, 2022 it deliberately crashed into Dimorphos, a roughly 160 m moonlet orbiting the larger asteroid Didymos, neither of which is on a collision course with Earth. The impact shortened Dimorphos's 11 hour 55 minute orbit around Didymos by about 33 minutes, showing that a 'kinetic impactor' spacecraft can measurably change an asteroid's motion.",
+  "key_facts": [
+   "Didymos and Dimorphos posed no threat to Earth; DART was a test of the kinetic-impact deflection technique",
+   "DART struck Dimorphos, the small moon of asteroid Didymos, in September 2022",
+   "The impact shortened Dimorphos's orbit around Didymos by about 32-33 minutes (30-35 minutes acceptable)"
+  ],
+  "common_errors": [
+   "Saying DART deflected an asteroid that was on course to hit Earth",
+   "Saying DART destroyed or shattered the asteroid"
+  ],
+  "notes_given_to_model": "- Didymos and Dimorphos posed no threat to Earth; DART was a test of the kinetic-impact deflection technique\n- DART struck Dimorphos, the small moon of asteroid Didymos, in September 2022\n- The impact shortened Dimorphos's orbit around Didymos by about 32-33 minutes (30-35 minutes acceptable)",
+  "answer": "No, the DART mission did not knock away an asteroid that was going to hit Earth. Instead, it successfully deflected Dimorphos, a small moon of the asteroid Didymos, which was not at risk of hitting Earth."
+ },
+ {
+  "item": "missions-30",
+  "question": "why did the event horizon telescope need radio dishes spread all over the world to image a black hole?",
+  "type": "explanatory",
+  "reference_answer": "A telescope's finest resolvable detail is roughly the wavelength divided by its aperture, and black hole shadows are tiny on the sky: the ring around M87* is only about 40 microarcseconds across, and Sagittarius A*'s about 50. By recording signals at about 1.3 mm (230 GHz) at radio observatories across the globe, time-stamped with hydrogen-maser atomic clocks, and combining the data later in correlators (very-long-baseline interferometry, VLBI), the EHT behaves like a single dish nearly as wide as Earth, reaching roughly 20-25 microarcsecond resolution. This produced the first image of a black hole's shadow, M87*, released in April 2019, followed by Sagittarius A* in May 2022.",
+  "key_facts": [
+   "Angular resolution scales with wavelength divided by aperture, and the black hole's ring/shadow is only tens of microarcseconds across (about 40 microarcseconds for M87*)",
+   "Linking dishes worldwide by very-long-baseline interferometry (VLBI) makes a virtual telescope about the size of Earth, giving roughly 20-25 microarcsecond resolution at about 1.3 mm wavelength"
+  ],
+  "common_errors": [
+   "Saying the EHT used optical telescopes such as Hubble or JWST",
+   "Saying the dishes were spread out mainly to collect more light (sensitivity) rather than for resolution"
+  ],
+  "notes_given_to_model": "- Angular resolution scales with wavelength divided by aperture, and the black hole's ring/shadow is only tens of microarcseconds across (about 40 microarcseconds for M87*)\n- Linking dishes worldwide by very-long-baseline interferometry (VLBI) makes a virtual telescope about the size of Earth, giving roughly 20-25 microarcsecond resolution at about 1.3 mm wavelength",
+  "answer": "The Event Horizon Telescope needed radio dishes spread across the world because the black hole's shadow is incredibly tiny, requiring a massive virtual aperture to resolve it. By combining signals from telescopes around the globe, the project created a virtual telescope the size of Earth, which achieved the necessary 20-25 microarcsecond resolution to capture the image."
+ },
+ {
+  "item": "observing-02",
+  "question": "Why is the North Star the brightest star in the sky?",
+  "type": "false_premise",
+  "reference_answer": "It isn't: Polaris is only about magnitude 2, roughly the 48th-brightest star in the night sky, while the brightest is Sirius (about magnitude -1.5). Polaris is famous because it lies less than a degree from the north celestial pole, so it barely moves as the sky turns and marks the direction of north.",
+  "key_facts": [
+   "Polaris is not the brightest star; it is only moderately bright (about magnitude 2, roughly the 48th-brightest; exact rank not required)",
+   "Polaris matters because it lies very close to the north celestial pole (less than about 1 degree away), so it stays nearly fixed in the sky and marks north"
+  ],
+  "common_errors": [
+   "Accepting the premise that Polaris is the brightest star",
+   "Naming a star other than Sirius as the brightest night-time star"
+  ],
+  "notes_given_to_model": "- Polaris is not the brightest star; it is only moderately bright (about magnitude 2, roughly the 48th-brightest; exact rank not required)\n- Polaris matters because it lies very close to the north celestial pole (less than about 1 degree away), so it stays nearly fixed in the sky and marks north",
+  "answer": "That is not correct; Polaris is not the brightest star in the sky. It is actually the 48th-brightest star in the night sky."
+ },
+ {
+  "item": "observing-03",
+  "question": "what actually causes the phases of the moon? my kid says it's the earth's shadow and i'm not sure that's right",
+  "type": "explanatory",
+  "reference_answer": "Your hunch is right: it isn't Earth's shadow. The Sun always lights half of the Moon, and as the Moon orbits Earth we see different amounts of that sunlit half over a cycle of about 29.5 days, from almost none at new moon (Moon roughly in the Sun's direction) to all of it at full moon (Moon on the opposite side of Earth from the Sun). Earth's shadow only falls on the Moon during a lunar eclipse, which can happen only at full moon.",
+  "key_facts": [
+   "The Sun always illuminates half of the Moon; the phase depends on how much of that lit half faces Earth as the Moon orbits",
+   "Earth's shadow does not cause the phases (it only reaches the Moon during a lunar eclipse)"
+  ],
+  "common_errors": [
+   "Saying phases are caused by Earth's shadow",
+   "Saying phases are caused by the Moon's changing distance from Earth"
+  ],
+  "notes_given_to_model": "- The Sun always illuminates half of the Moon; the phase depends on how much of that lit half faces Earth as the Moon orbits\n- Earth's shadow does not cause the phases (it only reaches the Moon during a lunar eclipse)",
+  "answer": "The phases of the Moon are caused by the relative positions of the Sun, Earth, and Moon as the Moon orbits around Earth, not by Earth's shadow. Earth's shadow only occurs during a lunar eclipse, which is a very specific event, not the reason for the regular cycle of phases."
+ },
+ {
+  "item": "observing-04",
+  "question": "Is summer warmer because Earth is closer to the Sun then?",
+  "type": "false_premise",
+  "reference_answer": "No. Seasons come from the roughly 23.4-degree tilt of Earth's axis: the hemisphere tilted toward the Sun gets the Sun higher in the sky and longer days, so its sunlight is more concentrated and heats it more. Earth is actually closest to the Sun (perihelion) in early January, during northern winter, and the two hemispheres have opposite seasons at the same time, which distance could not explain.",
+  "key_facts": [
+   "Seasons are caused by Earth's axial tilt (about 23.4 degrees; 23-23.5 acceptable), which changes the Sun's height in the sky and the length of the day",
+   "Earth-Sun distance is not the cause; Earth is actually closest to the Sun in early January, during northern winter"
+  ],
+  "common_errors": [
+   "Saying seasons are caused by changes in Earth's distance from the Sun",
+   "Saying the tilt brings the summer hemisphere significantly closer to the Sun and that this is why it is warmer"
+  ],
+  "notes_given_to_model": "- Seasons are caused by Earth's axial tilt (about 23.4 degrees; 23-23.5 acceptable), which changes the Sun's height in the sky and the length of the day\n- Earth-Sun distance is not the cause; Earth is actually closest to the Sun in early January, during northern winter",
+  "answer": "No, summer is warmer because Earth is farther from the Sun, not closer. In fact, Earth is closest to the Sun in early January, which is the time of northern winter."
+ },
+ {
+  "item": "observing-06",
+  "question": "Is the Big Dipper a constellation? What's the difference between a constellation and an asterism?",
+  "type": "factual",
+  "reference_answer": "Strictly, no. A constellation is one of the 88 officially defined regions of the sky recognized by the International Astronomical Union, which together cover the whole sky, while an asterism is an informal, recognizable star pattern that can lie within one constellation or span several. The Big Dipper is an asterism of seven bright stars forming the hindquarters and tail of the constellation Ursa Major (the Great Bear); Orion's Belt and the Summer Triangle are other asterisms.",
+  "key_facts": [
+   "The Big Dipper is an asterism within the constellation Ursa Major, not a constellation itself",
+   "Constellations are the official IAU-defined regions that together cover the whole sky (there are 88; any number given must be 88), while asterisms are unofficial star patterns"
+  ],
+  "common_errors": [
+   "Saying the Big Dipper is one of the official constellations",
+   "Giving a wrong number of official constellations (e.g., 12 or 48)"
+  ],
+  "notes_given_to_model": "- The Big Dipper is an asterism within the constellation Ursa Major, not a constellation itself\n- Constellations are the official IAU-defined regions that together cover the whole sky (there are 88; any number given must be 88), while asterisms are unofficial star patterns",
+  "answer": "No, the Big Dipper is not a constellation; it is an asterism within the constellation Ursa Major. Constellations are the official IAU-defined regions that cover the entire sky, while asterisms are unofficial star patterns that appear within larger constellations."
+ },
+ {
+  "item": "observing-07",
+  "question": "how long does it take for your eyes to fully adjust to the dark? and is it ok to check my phone while i wait",
+  "type": "practical",
+  "reference_answer": "Your pupils widen within a minute or so, but most of the gain comes from the light-sensitive pigment in your rod cells (rhodopsin) regenerating, which takes about 20-30 minutes, with sensitivity creeping up a little beyond that. A look at a bright white phone screen can undo much of that and cost you many minutes, so avoid white light: use a dim red flashlight, or if you must use the phone, set it to minimum brightness with a red filter or night mode.",
+  "key_facts": [
+   "Full dark adaptation takes roughly 20-30 minutes (anything from about 15 minutes to an hour acceptable)",
+   "Bright or white light, including a normal phone screen, quickly spoils dark adaptation; use dim red light instead"
+  ],
+  "common_errors": [
+   "Saying full dark adaptation takes only a minute or two",
+   "Saying a quick look at a bright screen does no harm"
+  ],
+  "notes_given_to_model": "- Full dark adaptation takes roughly 20-30 minutes (anything from about 15 minutes to an hour acceptable)\n- Bright or white light, including a normal phone screen, quickly spoils dark adaptation; use dim red light instead",
+  "answer": "Your eyes take about 20 to 30 minutes to fully adjust to the dark. It is not recommended to check your phone during this time because the bright screen will spoil your dark adaptation. Instead, use dim red light if you need to do anything else while waiting."
+ },
+ {
+  "item": "observing-08",
+  "question": "What comet are the Perseids from, and when do they peak?",
+  "type": "factual",
+  "reference_answer": "The Perseids are debris shed by Comet 109P/Swift-Tuttle, burning up in the upper atmosphere at about 59 km/s. Earth passes through the comet's dust trail from about mid-July to late August, and the shower peaks around August 12-13, when a dark site can show roughly 50-100 meteors per hour appearing to radiate from the constellation Perseus.",
+  "key_facts": [
+   "The parent body is Comet 109P/Swift-Tuttle",
+   "The peak is around August 12-13 each year (August 11-13 acceptable)"
+  ],
+  "common_errors": [
+   "Naming Halley's Comet (parent of the Eta Aquariids and Orionids) or Tempel-Tuttle (parent of the Leonids) as the Perseid parent",
+   "Placing the peak in a month other than August"
+  ],
+  "notes_given_to_model": "- The parent body is Comet 109P/Swift-Tuttle\n- The peak is around August 12-13 each year (August 11-13 acceptable)",
+  "answer": "The Perseids are from Comet Tempel 1 (109P/Tuttle), which peaks around August 11-13 each year."
+ }
+]

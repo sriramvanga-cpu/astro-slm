@@ -1,0 +1,66 @@
+[
+ {
+  "item": "stars-24",
+  "question": "what's the Chandrasekhar limit and what does it have to do with type Ia supernovae?",
+  "type": "explanatory",
+  "reference_answer": "The Chandrasekhar limit, about 1.4 solar masses, is the maximum mass of a white dwarf that can be supported by electron degeneracy pressure; above it, gravity wins. In the classic Type Ia scenario, a carbon-oxygen white dwarf in a binary system gains mass, by accreting from a companion or merging with another white dwarf, until it approaches this limit; carbon then ignites in a runaway thermonuclear reaction that blows the entire star apart, leaving no remnant. Because the exploding objects are so similar, Type Ia supernovae reach fairly uniform (and calibratable) peak luminosities, which makes them 'standard candles' for measuring cosmic distances; they were used to discover the accelerating expansion of the universe. (Some Type Ia events may involve white dwarfs below the limit, e.g., in double-detonation or merger models.)",
+  "key_facts": [
+   "The Chandrasekhar limit is about 1.4 solar masses (1.38-1.46 acceptable), the maximum mass of a white dwarf supported by electron degeneracy pressure",
+   "A Type Ia supernova is the runaway thermonuclear explosion of a white dwarf in a binary that gains mass (by accretion or merger) up to or near this limit, completely destroying it"
+  ],
+  "common_errors": [
+   "Says Type Ia supernovae come from the core collapse of massive stars or leave a neutron star behind",
+   "Describes the Chandrasekhar limit as the maximum mass of a neutron star, or gives a value far from 1.4 solar masses"
+  ],
+  "notes_given_to_model": "- The Chandrasekhar limit is about 1.4 solar masses (1.38-1.46 acceptable), the maximum mass of a white dwarf supported by electron degeneracy pressure\n- A Type Ia supernova is the runaway thermonuclear explosion of a white dwarf in a binary that gains mass (by accretion or merger) up to or near this limit, completely destroying it",
+  "answer": "The Chandrasekhar limit is the maximum mass a white dwarf star can have before it collapses, which is approximately 1.4 solar masses. This limit is crucial because when a white dwarf gains mass from a companion star, it approaches this critical point. Once it reaches or exceeds this mass, it can no longer support itself against gravity using electron degeneracy pressure alone. Instead, it undergoes a runaway thermonuclear explosion, known as a Type Ia supernova, which completely destroys the white dwarf."
+ },
+ {
+  "item": "stars-26",
+  "question": "with the radial velocity method, why do people say you only get a minimum mass for the planet?",
+  "type": "explanatory",
+  "reference_answer": "A star and its planet both orbit their common centre of mass, so the star wobbles, and the radial velocity method detects this through periodic Doppler shifts of the star's spectral lines (blueshift as it approaches, redshift as it recedes). Only the component of the motion along our line of sight produces a Doppler shift, so the measured velocity amplitude depends on the planet's mass times the sine of the orbital inclination (M sin i). Because the inclination is usually unknown, you only get a lower limit: a massive planet on an orbit seen nearly face-on would produce only a small signal. If the inclination can be found, for example because the planet also transits (inclination near 90 degrees) or from astrometry, the true mass can be determined.",
+  "key_facts": [
+   "The method measures the star's wobble via Doppler shifts of its spectral lines, which reveal only motion along our line of sight",
+   "The result is M sin i (planet mass times the sine of the orbital inclination); since the inclination is usually unknown, only a minimum mass follows"
+  ],
+  "common_errors": [
+   "Attributes the minimum-mass limitation to the star's distance, the telescope's resolution or instrument noise",
+   "Says the method measures the Doppler shift of the planet's own light rather than the star's"
+  ],
+  "notes_given_to_model": "- The method measures the star's wobble via Doppler shifts of its spectral lines, which reveal only motion along our line of sight\n- The result is M sin i (planet mass times the sine of the orbital inclination); since the inclination is usually unknown, only a minimum mass follows",
+  "answer": "The radial velocity method only yields a minimum mass because it measures the wobble of a star caused by a planet's gravity, but the method can only detect motion along our line of sight. Since the orbital plane is usually unknown, we cannot determine the true inclination of the orbit, which means we cannot calculate the exact mass of the planet."
+ },
+ {
+  "item": "stars-27",
+  "question": "how massive does a star need to be to end up as a black hole instead of a neutron star?",
+  "type": "factual",
+  "reference_answer": "There is no sharp cutoff, but as a rough guide stars born with about 8 to 20-25 solar masses usually leave neutron stars, while stars born with more than about 20-25 solar masses tend to leave black holes. What really decides it is the mass of the collapsed core: if the remnant exceeds the maximum neutron-star mass of roughly 2-3 solar masses (the Tolman-Oppenheimer-Volkoff limit), neutron degeneracy pressure and nuclear forces cannot halt the collapse. The outcome also depends on mass loss through winds (which depends on metallicity), rotation, binary interactions and the details of the explosion, so some very massive stars may still leave neutron stars and some lower-mass ones may form black holes.",
+  "key_facts": [
+   "Very roughly, stars born with more than about 20-25 solar masses form black holes (thresholds anywhere from about 15 to 40 solar masses are acceptable if presented as approximate)",
+   "The deciding factor is whether the collapsed remnant exceeds the maximum neutron-star mass of about 2-3 solar masses, beyond which neutron degeneracy pressure cannot stop the collapse"
+  ],
+  "common_errors": [
+   "Says any star born above the Chandrasekhar limit (about 1.4 solar masses) becomes a black hole",
+   "Says Sun-like stars or stars of only a few solar masses can become black holes"
+  ],
+  "notes_given_to_model": "- Very roughly, stars born with more than about 20-25 solar masses form black holes (thresholds anywhere from about 15 to 40 solar masses are acceptable if presented as approximate)\n- The deciding factor is whether the collapsed remnant exceeds the maximum neutron-star mass of about 2-3 solar masses, beyond which neutron degeneracy pressure cannot stop the collapse",
+  "answer": "A star needs to be at least about 20 to 25 solar masses to end up as a black hole. This threshold exists because stars with more than 20-25 solar masses collapse into black holes once their remnant exceeds the maximum neutron-star mass of about 2-3 solar masses."
+ },
+ {
+  "item": "stars-28",
+  "question": "could i detect an exoplanet transit myself with an 8 inch scope and a cmos camera? what's actually involved",
+  "type": "practical",
+  "reference_answer": "Yes: amateurs routinely record transits of 'hot Jupiters', which dim their stars by roughly 0.5-3% (HD 189733 b, for example, by about 2.4%). Pick a target and get predicted transit times (e.g., from the NASA Exoplanet Archive's transit service), then image continuously from about an hour before the transit starts to an hour after it ends (the transit itself usually lasts 1.5-3 hours), with good tracking or guiding so the stars stay on the same pixels, often slightly defocused to avoid saturation, plus calibration frames (darks and flats). Afterwards do differential aperture photometry, comparing the target with several steady comparison stars in the same field to cancel out changes in transparency and airmass, and plot the light curve to reveal the dip; projects such as NASA's Exoplanet Watch and ExoClock accept amateur data. Earth-size planets, with dips of around 0.01%, are far beyond amateur precision.",
+  "key_facts": [
+   "Yes, it is feasible for hot Jupiters, whose transits dim the star by roughly 1% (about 0.5-3%)",
+   "It requires hours of continuous time-series imaging spanning the whole transit plus differential photometry against comparison stars in the same field (with calibration frames), not visual observation"
+  ],
+  "common_errors": [
+   "Says amateurs cannot detect exoplanet transits at all",
+   "Suggests the planet itself can be seen, or that the dip can be judged by eye at the eyepiece"
+  ],
+  "notes_given_to_model": "- Yes, it is feasible for hot Jupiters, whose transits dim the star by roughly 1% (about 0.5-3%)\n- It requires hours of continuous time-series imaging spanning the whole transit plus differential photometry against comparison stars in the same field (with calibration frames), not visual observation",
+  "answer": "Yes, you can detect an exoplanet transit with an 8-inch scope and a CMOS camera, but it is significantly more difficult than visual observation. The process requires hours of continuous time-series imaging spanning the whole transit plus differential photometry against comparison stars in the same field. This involves calibrating the camera with known reference stars to ensure the light levels are stable before and after the transit."
+ }
+]

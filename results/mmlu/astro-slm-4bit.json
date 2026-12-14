@@ -1,0 +1,762 @@
+[
+ {
+  "q": "What is true for a type-Ia (\"type one-a\") supernova?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "If you know both the actual brightness of an object and its apparent brightness from your location then with no other information you can estimate:",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Why is the sky blue?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "You\u2019ve made a scientific theory that there is an attractive force between all objects. When will your theory be proven to be correct?",
+  "pred": "B",
+  "gold": "C"
+ },
+ {
+  "q": "Which of the following is/are true?",
+  "pred": "A",
+  "gold": "D"
+ },
+ {
+  "q": "A comet of mass m impacts the earth (mass M radius R) at the minimum impact speed. What is the expression for the total energy released in the impact?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Some of Mars'water is frozen in the soil and the ice caps and some was lost due to solar wind stripping but much of the original water is thought to have been lost through another mechanism. What happened to this \"lost\"water?",
+  "pred": "D",
+  "gold": "B"
+ },
+ {
+  "q": "Most rocks on the Moon's surface are older than those on the Earth's surface. The best evidence for this is:",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "What is the second most common element in the solar system?",
+  "pred": "B",
+  "gold": "D"
+ },
+ {
+  "q": "What is the source of the material that causes meteor showers?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Why does the plasma (ion) tail of a comet always point away from the Sun?",
+  "pred": "B",
+  "gold": "D"
+ },
+ {
+  "q": "How did Eratosthenes estimate the size of Earth in 240 B.C.?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "The Large Magellanic Cloud is ...",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "Why do we look for water-ice in craters at Mercury's pole?",
+  "pred": "B",
+  "gold": "D"
+ },
+ {
+  "q": "The Milky Way is part of a giant supercluster with a diameter of 160 Mpc. What is the name of this supercluster?",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "On which planet in our solar system can you find the Great Red Spot?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Why does Earth have the strongest magnetic field among the terrestrial worlds?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Which of the following is not true?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "Which of the following is/are common feature(s) of all fresh (i.e. not eroded) impact craters formed on solid surfaces:",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "From laboratory measurements we know that a particular spectral line formed by hydrogen appears at a wavelength of 486.1 nanometers (nm). The spectrum of a particular star shows the same hydrogen line appearing at a wavelength of 485.9 nm. What can we conclude?",
+  "pred": "D",
+  "gold": "C"
+ },
+ {
+  "q": "The lithosphere of a planet is the layer that consists of",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "What is the Cassini division of Saturn's rings?",
+  "pred": "C",
+  "gold": "D"
+ },
+ {
+  "q": "Which of the following statements about sidereal and solar days is not true?",
+  "pred": "A",
+  "gold": "D"
+ },
+ {
+  "q": "Meteorites with high metal content probably are",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "Most people use C\u00b0(degree Celsius) to measure everyday temperatures. Astronomers prefer to use K (Kelvin) to measure temperatures. Approximately how many Kelvin are 25 C\u00b0?",
+  "pred": "B",
+  "gold": "C"
+ },
+ {
+  "q": "The four big moons of Jupiter are Callisto Europa Ganymede and Io. Which one of them has the smallest distance to Jupiter?",
+  "pred": "B",
+  "gold": "D"
+ },
+ {
+  "q": "Why are the season's in Mars' southern hemisphere so extreme?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "What Mars mission will be landing on May 25 2008 and will dig a trench into (hopefully) ice-rich soil?",
+  "pred": "C",
+  "gold": "D"
+ },
+ {
+  "q": "What is the significance of the 1:2:4 resonance in the Jupiter's moons system?",
+  "pred": "A",
+  "gold": "B"
+ },
+ {
+  "q": "The terrestrial planet cores contain mostly metal because",
+  "pred": "B",
+  "gold": "C"
+ },
+ {
+  "q": "Why are the inner planets made of denser materials than the outer planets?",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "What do meteorites reveal about the solar system?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Venus shows evidence of which of the following surface processes?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Planetary rings are",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Suppose the angular separation of two stars is smaller than the angular resolution of your eyes. How will the stars appear to your eyes?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "What is not true of Jupiter's magnetic field?",
+  "pred": "A",
+  "gold": "D"
+ },
+ {
+  "q": "What does the astronomical term ecliptic describe?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "The so-called dark energy is a model to explain ...",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "How do scientists know that the majority of meteorites come from the asteroid belt?",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "Jupiter and the other jovian planets are sometimes called \"gas giants.\" In what sense is this term misleading?",
+  "pred": "C",
+  "gold": "B"
+ },
+ {
+  "q": "Which of the following is not one of nor follows directly from Kepler's laws?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "The name of the black hole in the center of our Milky Way is ...",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Why is Saturn almost as big as Jupiter despite its smaller mass?",
+  "pred": "B",
+  "gold": "A"
+ },
+ {
+  "q": "Which of these has NOT been one of the main hypotheses considered for the origin of the Moon?",
+  "pred": "C",
+  "gold": "A"
+ },
+ {
+  "q": "We were first able to accurately measure the diameter of Pluto from:",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "According to the Solar Nebular theory what are asteroids and comets?",
+  "pred": "B",
+  "gold": "D"
+ },
+ {
+  "q": "How do we know how old the Earth is?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Life on Earth originated from",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "By locating the north celestial pole (NCP) in the sky how can you determine your latitude?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "How does the greenhouse effect work?",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "Why is Saturn almost as big as Jupiter despite its smaller mass?",
+  "pred": "B",
+  "gold": "A"
+ },
+ {
+  "q": "Calculate the ratio of the solar radiation flux on Mercury's surface for perihelion (0.304 AU) versus aphelion (0.456 AU).",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "The terrestrial planet cores contain mostly metal because",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Which of the following countries has sent landers to Venus?",
+  "pred": "D",
+  "gold": "A"
+ },
+ {
+  "q": "Which of the following is/are NOT caused by orbital resonance?",
+  "pred": "A",
+  "gold": "D"
+ },
+ {
+  "q": "Why is it thought that the climate on Mars changed when the planet lost its strong magnetic field?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Which of the following moons is NOT one of the Galilean moons?",
+  "pred": "C",
+  "gold": "D"
+ },
+ {
+  "q": "Planet X orbits its sun once every 100 Earth days and rotates in the prograde direction around its axis with a sidereal day of 100 Earth days. How long is a solar day on Planet X?",
+  "pred": "C",
+  "gold": "D"
+ },
+ {
+  "q": "When traveling north from the United States into Canada you\u2019ll see the North Star (Polaris) getting _________.",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "When will the next major impact occur on Earth?",
+  "pred": "C",
+  "gold": "D"
+ },
+ {
+  "q": "What about asteroids makes them stand out in sky surveys searching for them?",
+  "pred": "C",
+  "gold": "D"
+ },
+ {
+  "q": "Why did the solar nebula heat up as it collapsed?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "You observe the visible spectrum of a star viewed through a cloud of cool hydrogen gas.",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "Which of the following most likely explains why Venus does not have a strong magnetic field?",
+  "pred": "D",
+  "gold": "A"
+ },
+ {
+  "q": "Which of the following characteristics would not necessarily suggest that a rock we found is a meteorite.",
+  "pred": "A",
+  "gold": "C"
+ },
+ {
+  "q": "Which is not a similarity between Saturn and Jupiter's atmospheres?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Jupiter's orbital distance is roughly 5 AU. How many times brighter would the Sun have to be for Europa to receive the same solar flux that we currently receive on Earth (1380W/m2)?",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "The Pleiades is an open star cluster that plays a role in many ancient stories and is well-known for containing ... bright stars.",
+  "pred": "C",
+  "gold": "B"
+ },
+ {
+  "q": "The nebular theory of the formation of the solar system successfully predicts all but one of the following. Which one does the theory not predict?",
+  "pred": "C",
+  "gold": "B"
+ },
+ {
+  "q": "A sand bag has a mass of 5kg and weight 50N on Earth. What is the mass and weight of this sand bag on a planet with half the gravity compared to Earth?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Where is the crater from the impact that is believed to be responsible for the mass extinction of dinosaurs 65 million years ago?",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "In addition to the conditions required for any solar eclipse what must also be true in order for you to observe a total solar eclipse?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "What effect or effects would be most significant if the Moon's orbital plane were exactly the same as the ecliptic plane?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "What type of radiation causes a black hole to evaporate over time?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Approximately how far away is the Andromeda Galaxy?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Which living organisms most resemble the common ancestor of all life according to genetic testing?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "How did Eratosthenes estimate the size of the Earth in 240 B.C.?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "Our current best observations show that Pluto has",
+  "pred": "C",
+  "gold": "A"
+ },
+ {
+  "q": "Pluto's extremely cold (~40 K) surface is composed of:",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "A Mars year is approximately how many Earth years long?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "What is the correct numerical value and unit of the Boltzmann constant?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Which statement about an atom is not true:",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Earth has been gradually warming over the past few decades. Based on a great deal of evidence scientists conclude that this warming is caused by ________.",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "How do scientists know that the majority of meteorites come from the asteroid belt?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "Which factor s most important in determining the history of volanism and tectonism on a planet?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "The astronomical unit parsec (pc) plays a crucial role in astronomy. One parsec is equal to about 3.26 light-years. How is one parsec defined in astronomy?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "The term Schwarzschild radius usually describes properties of ...",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "As the life of a star progresses heavy elements are produced. The elements form layers around the star in this order (starting from the outer layer):",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "If you lived on Venus what phases of the Earth would you see? (Assume your telescope can see through Venus\u2019s thick clouds\u2026)",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Moons cause/contribute to which of the following?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Mars has an atmospheric pressure of 600 pascals. If the acceleration due to gravity on Mars is (roughly) 4 m/s2 and the surface area of Mars is about 145000000 square km what is the approximate mass of the martian atmosphere?",
+  "pred": "B",
+  "gold": "D"
+ },
+ {
+  "q": "Why is the Mars Exploration Rover Spirit currently tilted towards the north?",
+  "pred": "C",
+  "gold": "B"
+ },
+ {
+  "q": "Mars has an atmosphere that is almost entirely carbon dioxide.Why isn't there a strong greenhouse effect keeping the planet warm?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "Which of the following was not cited as evidence for life in the martian meteorite ALH84001?",
+  "pred": "C",
+  "gold": "D"
+ },
+ {
+  "q": "Kirkwood gaps are observed in the main asteroid belt including at the position(s) where:",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "The belts and zones of Jupiter are",
+  "pred": "C",
+  "gold": "B"
+ },
+ {
+  "q": "The two moons of Mars are called ...",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "The visible part of the electromagnetic spectrum is between ...",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "What is true about the rotation of a solid disk?",
+  "pred": "D",
+  "gold": "C"
+ },
+ {
+  "q": "The constellation ... is a bright W-shaped constellation in the northern sky.",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "The so-called \u201cbigfoot\u201d on Mars was actually a rock that was about 5 cm tall. It had an angular size of about 0.5 degrees (~30 pixels). How far away was this rock from the rover?",
+  "pred": "C",
+  "gold": "A"
+ },
+ {
+  "q": "Which is not an essential requirement for life as we know it?",
+  "pred": "B",
+  "gold": "D"
+ },
+ {
+  "q": "Suppose you live on the Moon. How long is a day (i.e. from sunrise to sunrise)?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "The famous Drake equation attempts to answer the following question:",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "20000 years from now ...",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "What element is most common among the Jovian Planets?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "Imagine that the Earth was instantly moved to an orbit three times further away from the Sun. How much longer would a year be?",
+  "pred": "C",
+  "gold": "B"
+ },
+ {
+  "q": "What would weigh the most on the moon?",
+  "pred": "D",
+  "gold": "C"
+ },
+ {
+  "q": "Why can't we see the Sun's corona except during total solar eclipses?",
+  "pred": "B",
+  "gold": "D"
+ },
+ {
+  "q": "How do we think the \"hot Jupiters\" around other stars were formed?",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "The resolution of a telescope is a measure of its:",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "The axis of the Earth is tilted at an angle of approximately ... relative to the orbital plane around the Sun.",
+  "pred": "C",
+  "gold": "D"
+ },
+ {
+  "q": "Why do we see essentially the same face of the Moon at all times?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "The second cosmic velocity (or escape velocity) is the speed required by an object to escape the gravitational field of a celestial body with mass M and radius R. Which formula correctly calculates this velocity? (G: gravitational constant)",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Why are there no impact craters on the surface of Io?",
+  "pred": "C",
+  "gold": "A"
+ },
+ {
+  "q": "The star Betelgeuse is one of the brightest stars in the night sky with remarkable red color. In which constellation is Betelgeuse located?",
+  "pred": "B",
+  "gold": "D"
+ },
+ {
+  "q": "What is the source of the material that causes meteor showers?",
+  "pred": "A",
+  "gold": "D"
+ },
+ {
+  "q": "How does the greenhouse effect work?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Which of the following methods has led to the most discoveries of massive planets orbiting near their parent stars?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "The distance between the Earth and the star Altair is one million times greater than the distance between the Earth and the Sun. How far is Altair from the Earth?",
+  "pred": "C",
+  "gold": "D"
+ },
+ {
+  "q": "Why did Ptolemy have the planets orbiting Earth on \u2018circles upon circles\u2019 in his model of the universe?",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "Sunspots are black regions that temporarily appear on the Sun. Their number highly increases every ... years. This period is also called the solar cycle.",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "Which planet(s) in the solar system has/have active plate tectonics?",
+  "pred": "D",
+  "gold": "C"
+ },
+ {
+  "q": "The sky is blue because",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "What are the conditions necessary for a terrestrial planet to have a strong magnetic field?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Where are the Trojan asteroids located?",
+  "pred": "C",
+  "gold": "D"
+ },
+ {
+  "q": "Which of the following lists the ingredients of the solar nebula from highest to lowest percentage of mass in the nebula?",
+  "pred": "A",
+  "gold": "D"
+ },
+ {
+  "q": "When was the telescope invented by Galileo?",
+  "pred": "A",
+  "gold": "C"
+ },
+ {
+  "q": "Mars has an atmosphere that is almost entirely carbon dioxide.Why isn't there a strong greenhouse effect keeping the planet warm?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "You've made a scientific theory that there is a force between all objects. This forcce has both a dark and light side. When will your theory be proven correct?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Why do Uranus and Neptune have blue methane clouds but Jupiter and Saturn do not?",
+  "pred": "C",
+  "gold": "A"
+ },
+ {
+  "q": "All of the following have been cited as evidence for the Giant Impact Hypothesis except:",
+  "pred": "A",
+  "gold": "B"
+ },
+ {
+  "q": "Why do scientists think Mars was once warmer and wetter?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "How do astronomers think Jupiter generates its internal heat?",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "Which one of these constellations is not located along the Milky Way in the sky?",
+  "pred": "A",
+  "gold": "D"
+ },
+ {
+  "q": "From shortest to longest wavelength which of the following correctly orders the different categories of electromagnetic radiation?",
+  "pred": "A",
+  "gold": "D"
+ },
+ {
+  "q": "Approximately how long does it take Pluto to orbit the Sun once?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Mars might be a place for future human explorations. However humans can not breathe on the surface of Mars because the atmosphere consists mostly of ...",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Which of the jovian planets have rings?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Besides large astronomical objects astrophysicists are also interested in small particles from space. Which one of these particles has the weakest interactions with other particles?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "Approximately how old is the surface of Venus?",
+  "pred": "C",
+  "gold": "A"
+ },
+ {
+  "q": "Why do jovian planets bulge around the equator that is have a \"squashed\" appearance?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "How do astronomers think Jupiter generates its internal heat?",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "What defines the habitable zone around a star?",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "Why are Cepheid stars relevant for astronomers?",
+  "pred": "B",
+  "gold": "B"
+ },
+ {
+  "q": "What is the so-called bolometric luminosity in astronomy?",
+  "pred": "D",
+  "gold": "D"
+ },
+ {
+  "q": "Radio telescopes are crucial for astronomical observations. Which one of these well-known radio telescopes has the largest parabolic antenna?",
+  "pred": "C",
+  "gold": "B"
+ },
+ {
+  "q": "Find the best approximation for the surface temperature of the Sun:",
+  "pred": "A",
+  "gold": "A"
+ },
+ {
+  "q": "Previous IAAC rounds featured Proxima/Alpha Centauri as closes star(system) to the Earth. Which one is the second closest star(system)?",
+  "pred": "B",
+  "gold": "D"
+ },
+ {
+  "q": "How are planetary rings made?",
+  "pred": "B",
+  "gold": "A"
+ },
+ {
+  "q": "The lunar maria are:",
+  "pred": "C",
+  "gold": "C"
+ },
+ {
+  "q": "One astronomical unit (AU) is equal to approximately ...",
+  "pred": "B",
+  "gold": "B"
+ }
+]

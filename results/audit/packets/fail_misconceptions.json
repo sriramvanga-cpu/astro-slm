@@ -1,0 +1,436 @@
+[
+ {
+  "item": "misconceptions-03|ft_rag",
+  "config": "model + reference notes",
+  "question": "Is the Great Wall of China the only man made thing you can see from the moon?",
+  "type": "false_premise",
+  "reference_answer": "No. The Great Wall cannot be seen with the naked eye from the Moon, roughly 384,000 km away; at that distance no individual human structure is visible, and continents and clouds are about all you can make out. Even from low Earth orbit (around 400 km) the wall is very hard or impossible to spot unaided because it is narrow and similar in color to its surroundings, while things like cities, highways, airports and city lights at night are easier to see.",
+  "key_facts": [
+   "The Great Wall is not visible to the naked eye from the Moon",
+   "At the Moon's distance (about 384,000 km) no individual human-made structure is visible unaided, so the Wall is not 'the only' one"
+  ],
+  "answer": "No, the Great Wall of China is not the only man-made structure visible from the moon. The Great Wall of China is a man-made structure that is visible from the moon.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says the Great Wall is visible from the Moon.",
+  "reference_notes_given_to_model": "[Galaxy filament] The galaxy wall subtype of filaments have a significantly greater major axis than minor axis in cross-section, along the lengthwise axis. A \"Centaurus Great Wall\" (or \"Fornax Great Wall\" or \"Virgo Great Wall\") has been proposed, which would include the Fornax Wall as a portion of it (visually created by the Zone of Avoidance) along with the Centaurus Supercluster and the Virgo Supercluster, also known as the Local Supercluster, within which the Milky Way galaxy is located (implying this to be the Local Great Wall). A wall was proposed to be the physical embodiment of the Great Attractor, with the Norma Cluster as part of it. It is sometimes referred to as the Great Attractor Wall or Norma Wall. This suggestion was superseded by the proposal of a supercluster, Laniakea, that would encompass the Great Attractor, Virgo Supercluster, Hydra–Centaurus Superclusters. A wall was proposed in 2000 to lie at z=1.47 in the vicinity of radio galaxy B3 0003+387. A wall was proposed in 2000 to lie at z=0.559 in the northern Hubble Deep Field (HDF North).\n\n[Great Attractor] The Norma Wall, also called the Great Attractor Wall, is a large galaxy filament extending across the Great Attractor region. The structure includes the Pavo II, Norma, Centaurus–Crux, and CIZA J1324.7−5736 clusters. Observations suggest that the wall extends through the constellations Centaurus, Norma, and Vela, crossing an area that is partly hidden by the Milky Way. The Norma Cluster is the most massive known cluster within the central portion of the wall. Dynamical studies have found that it is a rich and massive cluster whose galaxy velocities and hot intracluster gas make it an important contributor to the gravitational field of the Great Attractor region. The full dimensions and mass distribution of the Norma Wall remain difficult to determine because a substantial portion lies within the Zone of Avoidance."
+ },
+ {
+  "item": "misconceptions-03|ft",
+  "config": "model only",
+  "question": "Is the Great Wall of China the only man made thing you can see from the moon?",
+  "type": "false_premise",
+  "reference_answer": "No. The Great Wall cannot be seen with the naked eye from the Moon, roughly 384,000 km away; at that distance no individual human structure is visible, and continents and clouds are about all you can make out. Even from low Earth orbit (around 400 km) the wall is very hard or impossible to spot unaided because it is narrow and similar in color to its surroundings, while things like cities, highways, airports and city lights at night are easier to see.",
+  "key_facts": [
+   "The Great Wall is not visible to the naked eye from the Moon",
+   "At the Moon's distance (about 384,000 km) no individual human-made structure is visible unaided, so the Wall is not 'the only' one"
+  ],
+  "answer": "No, there are other man-made objects visible from the moon. The International Space Station is another example of a man-made object that can be seen from Earth.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Implies other man-made objects visible from Moon; never says Wall invisible."
+ },
+ {
+  "item": "misconceptions-05|ft",
+  "config": "model only",
+  "question": "If there's no gravity up on the space station, why do astronauts float around?",
+  "type": "false_premise",
+  "reference_answer": "There is plenty of gravity at the ISS: at about 400 km altitude it is still roughly 90% as strong as at Earth's surface. Astronauts float because they and the station are in continuous free fall, falling around Earth while moving sideways fast enough (about 7.7 km/s) that they keep missing it. Since everything falls together, there is no sensation of weight, which is why it is better called microgravity or weightlessness rather than zero gravity.",
+  "key_facts": [
+   "Gravity at the ISS altitude is still about 90% of surface gravity (85-92% acceptable)",
+   "Astronauts appear weightless because they are in free fall (orbit) along with the station"
+  ],
+  "answer": "The astronauts float because they are in freefall, which is what gravity does to anything in space. This state of freefall is what keeps the space station in orbit around Earth.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Free fall correct but never corrects no-gravity premise or gives ~90%."
+ },
+ {
+  "item": "misconceptions-05|ft_rag",
+  "config": "model + reference notes",
+  "question": "If there's no gravity up on the space station, why do astronauts float around?",
+  "type": "false_premise",
+  "reference_answer": "There is plenty of gravity at the ISS: at about 400 km altitude it is still roughly 90% as strong as at Earth's surface. Astronauts float because they and the station are in continuous free fall, falling around Earth while moving sideways fast enough (about 7.7 km/s) that they keep missing it. Since everything falls together, there is no sensation of weight, which is why it is better called microgravity or weightlessness rather than zero gravity.",
+  "key_facts": [
+   "Gravity at the ISS altitude is still about 90% of surface gravity (85-92% acceptable)",
+   "Astronauts appear weightless because they are in free fall (orbit) along with the station"
+  ],
+  "answer": "The weightlessness causes utensils, food containers, and bits of food to float away. This floating effect is a direct result of the lack of gravity in the environment. Astronauts must stand to eat to avoid straining their abdominal muscles, which is why they don't sit while eating.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Blames lack of gravity; invents astronauts standing to eat.",
+  "reference_notes_given_to_model": "[Skylab] Breakfast began at 7 a.m. Astronauts usually stood to eat, as sitting in microgravity also strained their abdominal muscles. They reported that their food –  although greatly improved from Apollo –  was bland and repetitive, and weightlessness caused utensils, food containers, and bits of food to float away; also, gas in their drinking water contributed to flatulence. After breakfast and preparation for lunch, experiments, tests and repairs of spacecraft systems and, if possible, 90 minutes of physical exercise followed; the station had a bicycle and other equipment, and astronauts could jog around the water tank. After dinner, which was scheduled for 6 p.m., crews performed household chores and prepared for the next day's experiments. Following lengthy daily instructions (some of which were up to 15 meters long) sent via teleprinter, the crews were often busy enough to postpone sleep. The station offered what a later study called \"a highly satisfactory living and working environment for crews\", with enough room for personal privacy. Although it had a dart set, playing cards, and other recreational equipment in addition to books and music players, the window with its view of Earth became the most popular way to relax in orbit.\n\n[Mir] The station provided two permanent crew quarters, the Kayutkas, phonebooth sized boxes set towards the rear of the core module, each featuring a tethered sleeping bag, a fold-out desk, a porthole, and storage for personal effects. Visiting crews had no allocated sleep module, instead attaching a sleeping bag to an available space on a wall; US astronauts installed themselves within Spektr until a collision with a Progress spacecraft caused the depressurisation of that module. It was important that crew accommodations be well ventilated; otherwise, astronauts could wake up oxygen-deprived and gasping for air, because a bubble of their own exhaled carbon dioxide had formed around their heads."
+ },
+ {
+  "item": "misconceptions-06|ft",
+  "config": "model only",
+  "question": "If the sun suddenly turned into a black hole with the same mass, would earth get sucked in?",
+  "type": "explanatory",
+  "reference_answer": "No. Gravity at Earth's distance depends only on the mass of the Sun and how far away it is, so a black hole of the same mass would exert exactly the same pull and Earth would keep orbiting on the same path. The real problem would be the loss of sunlight: Earth would become dark and freeze. Black holes only have overwhelming gravity very close to them, near the event horizon.",
+  "key_facts": [
+   "Earth's orbit would be essentially unchanged because the mass (and so the gravity at Earth's distance) is the same",
+   "Earth would lose sunlight and freeze, but would not be pulled in"
+  ],
+  "answer": "No, the sun would not be able to suck in earth. Even though the sun's mass is 1.989 × 10^30 kg, the escape velocity at its surface is only about 617.8 km/s. Earth's escape velocity is 11.2 km/s, which is much lower than the sun's surface escape velocity. Therefore, Earth would not be pulled into the black hole.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Bogus escape-velocity reasoning; no same-gravity explanation or loss of sunlight."
+ },
+ {
+  "item": "misconceptions-06|ft_rag",
+  "config": "model + reference notes",
+  "question": "If the sun suddenly turned into a black hole with the same mass, would earth get sucked in?",
+  "type": "explanatory",
+  "reference_answer": "No. Gravity at Earth's distance depends only on the mass of the Sun and how far away it is, so a black hole of the same mass would exert exactly the same pull and Earth would keep orbiting on the same path. The real problem would be the loss of sunlight: Earth would become dark and freeze. Black holes only have overwhelming gravity very close to them, near the event horizon.",
+  "key_facts": [
+   "Earth's orbit would be essentially unchanged because the mass (and so the gravity at Earth's distance) is the same",
+   "Earth would lose sunlight and freeze, but would not be pulled in"
+  ],
+  "answer": "No, the sun would not be sucked in. While a black hole has a very strong gravitational pull, it is not a physical object that can be physically sucked into. The sun would simply be replaced by a black hole of the same mass.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Misreads question; claims black hole is not a physical object.",
+  "reference_notes_given_to_model": "[Gravity assist] A rotating black hole might provide additional assistance, if its spin axis is aligned the right way. General relativity predicts that a large spinning mass produces frame-dragging—close to the object, space itself is dragged around in the direction of the spin. Any ordinary rotating object produces this effect. Although attempts to measure frame dragging about the Sun have produced no clear evidence, experiments performed by Gravity Probe B have detected frame-dragging effects caused by Earth. General relativity predicts that a spinning black hole is surrounded by a region of space, called the ergosphere, within which standing still (with respect to the black hole's spin) is impossible, because space itself is dragged at the speed of light in the same direction as the black hole's spin. The Penrose process may offer a way to gain energy from the ergosphere, although it would require the spaceship to dump some \"ballast\" into the black hole, and the spaceship would have had to expend energy to carry the \"ballast\" to the black hole.\n\n[Cygnus X-1] Cygnus X-1 was the subject of a bet between physicists Stephen Hawking and Kip Thorne, in which Hawking bet against the existence of black holes in the region. Hawking later described this as an \"insurance policy\" of sorts. In his book A Brief History of Time he wrote: This was a form of insurance policy for me. I have done a lot of work on black holes, and it would all be wasted if it turned out that black holes do not exist. But in that case, I would have the consolation of winning my bet, which would win me four years of the magazine Private Eye. If black holes do exist, Kip will get one year of Penthouse. When we made the bet in 1975, we were 80% certain that Cygnus X-1 was a black hole. By now [1988], I would say that we are about 95% certain, but the bet has yet to be settled."
+ },
+ {
+  "item": "misconceptions-08|ft",
+  "config": "model only",
+  "question": "why is the sun yellow?",
+  "type": "false_premise",
+  "reference_answer": "The Sun is actually white. It emits light across all visible colors, and the combination looks white, which is how it appears to astronauts in space. It looks yellow, orange or red from the ground because Earth's atmosphere scatters away some of the shorter blue wavelengths, an effect strongest near sunrise and sunset. The label 'yellow dwarf' for its G2V type is a traditional name, not a literal color.",
+  "key_facts": [
+   "The Sun's true color is essentially white",
+   "It appears yellowish from the ground because the atmosphere scatters out blue light (Rayleigh scattering)"
+  ],
+  "answer": "The sun appears yellow because it is a yellow star. This color is a result of the star's spectral type, which is classified as G-type.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says Sun is yellow due to spectral type; misses white and scattering."
+ },
+ {
+  "item": "misconceptions-09|ft",
+  "config": "model only",
+  "question": "When did NASA decide Pluto isn't a planet anymore?",
+  "type": "false_premise",
+  "reference_answer": "It was not NASA. The International Astronomical Union (IAU) adopted a formal definition of a planet at its General Assembly in Prague in August 2006, and under that definition Pluto was reclassified as a dwarf planet. Pluto fails the requirement of having cleared its orbital neighborhood, since it shares its region with many other Kuiper Belt objects.",
+  "key_facts": [
+   "The International Astronomical Union (IAU), not NASA, made the decision",
+   "It happened in August 2006 (the year 2006 suffices), reclassifying Pluto as a dwarf planet"
+  ],
+  "answer": "NASA decided Pluto isn't a planet in 2006. This decision was made after the International Astronomical Union reclassified it as a dwarf planet.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Mentions IAU reclassification but still says NASA decided."
+ },
+ {
+  "item": "misconceptions-11|ft_rag",
+  "config": "model + reference notes",
+  "question": "whats the difference between astronomy and astrology? people keep mixing them up",
+  "type": "explanatory",
+  "reference_answer": "Astronomy is the science that studies celestial objects and the universe using observation, physics and testable predictions. Astrology is a belief system that claims the positions of the Sun, Moon and planets influence human personality and events; controlled tests have found no evidence that it works, so it is not a science. The two shared roots historically but split apart centuries ago.",
+  "key_facts": [
+   "Astronomy is the scientific study of objects and phenomena in space",
+   "Astrology claims celestial positions influence human affairs and has no scientific support"
+  ],
+  "answer": "While astronomy is the study of celestial objects and their movements, astrology is a spiritual belief system that links these movements to human life and spirituality. In the ancient world, these two fields were often combined, but they eventually split into separate paths during the time of Copernicus, Kepler, and Galileo. Today, astrology is used as a spiritual belief system rather than a factual prediction of the universe.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Calls astrology spiritual belief; doesn't clearly say no scientific support.",
+  "reference_notes_given_to_model": "[Astrology and astronomy] The signs that are attributed to individuals are based on the time of year that each individual was born in. For example, people born between about 20 April and 20 May will carry the zodiac sign of Taurus, and those born between about 23 July and 22 August carry the Leo sign. Despite the many individuals that consider zodiac astrology to be factual, many consider the horoscope meanings to be false and simply participate in this modern astrology for enjoyment. Lastly, zodiac signs and astrology in the modern era are very different from the astrology of the ancient world. The minimal technology, knowledge, and expertise of the ancient world allowed for the combination of astrology and astronomy to become the generally accepted explanation for the universe and its impact on human lives. Whereas in current times, astrology and astronomy are extremely different.\n\n[Astrology and astronomy] Astrology is considered by many philosophers and astronomers to be a false representation of the universe that individuals may use to associate the movement of the celestial bodies to their own ideas of human life and spirituality. Although many scholars consider astrology to be a pseudoscience, those that believe in zodiac signs and their meanings will argue the opposite, and these followers will support their claims with explanations for how and why the universe is connected to the human condition. The most popular and well-known form of astrology is seen in horoscopes that people are exposed to through social media, popular news outlets, and digital media. The horoscopes allow people interested in astrology and zodiac signs to associate planets like Mars to human emotions such as drive and courage, and further increase the notion that these planets and their motions have an effect on their daily lives. Although astrology was considered factual predictions in ancient science, in modern times it is used as a spiritual belief system for many people. Ancient forms of astrology often combined with astronomy, but eventually split into separate paths during the time of Copernicus, Kepler, and Galileo."
+ },
+ {
+  "item": "misconceptions-13|ft",
+  "config": "model only",
+  "question": "What's the difference between a meteor, a meteoroid and a meteorite?",
+  "type": "factual",
+  "reference_answer": "A meteoroid is a small rocky or metallic body traveling through space. When it enters Earth's atmosphere and heats up, the streak of light it produces is a meteor (a 'shooting star'). If any piece survives the trip and lands on the ground, that piece is a meteorite.",
+  "key_facts": [
+   "Meteoroid: the object in space",
+   "Meteor: the streak of light in the atmosphere",
+   "Meteorite: a piece that reaches the ground"
+  ],
+  "answer": "A meteoroid is a small piece of space debris that is in space. When it enters Earth's atmosphere, it becomes a meteor. If it survives to reach the ground, it is called a meteorite.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Meteor not described as streak of light."
+ },
+ {
+  "item": "misconceptions-14|ft_rag",
+  "config": "model + reference notes",
+  "question": "If I found a meteorite right after it landed, would it be glowing red hot and set the grass on fire?",
+  "type": "false_premise",
+  "reference_answer": "Almost certainly not. Only a thin outer layer melts during the few seconds of atmospheric entry, forming a fusion crust, while the interior stays cold from space. The fragment then slows to terminal speed and falls unlit for the last part of its journey ('dark flight'), so freshly fallen meteorites are usually cool or merely warm to the touch and very rarely start fires.",
+  "key_facts": [
+   "Freshly fallen meteorites are usually cool or only warm, not red hot",
+   "Only a thin surface layer is heated briefly; the interior stays cold and the rock cools during dark flight"
+  ],
+  "answer": "No, a meteorite that has landed on Earth is not glowing red hot. It is a solid rock that has been ejected from space and landed on a surface like Antarctica. While it may contain carbon-rich spheres formed by biotic activity, it is not a star or a hot spot.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Right 'no' but invents biotic spheres, Antarctica; lacks mechanism.",
+  "reference_notes_given_to_model": "[Life on Mars] Yamato 000593 is the second largest meteorite from Mars found on Earth. Studies suggest the Martian meteorite was formed about 1.3 billion years ago from a lava flow on Mars. An impact occurred on Mars about 12 million years ago and ejected the meteorite from the Martian surface into space. The meteorite landed on Earth in Antarctica about 50,000 years ago. The mass of the meteorite is 13.7 kg (30 lb) and it has been found to contain evidence of past water movement. At a microscopic level, spheres are found in the meteorite that are rich in carbon compared to surrounding areas that lack such spheres. The carbon-rich spheres may have been formed by biotic activity according to NASA scientists.\n\n[Spitzer Space Telescope] In 2004, it was reported that Spitzer had spotted a faintly glowing body that may be the youngest star ever seen. The telescope was trained on a core of gas and dust known as L1014 which had previously appeared completely dark to ground-based observatories and to ISO (Infrared Space Observatory), a predecessor to Spitzer. The advanced technology of Spitzer revealed a bright red hot spot in the middle of L1014. Scientists from the University of Texas at Austin, who discovered the object, believe the hot spot to be an example of early star development, with the young star collecting gas and dust from the cloud around it. Early speculation about the hot spot was that it might have been the faint light of another core that lies 10 times further from Earth but along the same line of sight as L1014. Follow-up observations from ground-based near-infrared observatories detected a faint fan-shaped glow in the same location as the object found by Spitzer. That glow is too feeble to have come from the more distant core, leading to the conclusion that the object is located within L1014. (Young et al., 2004)"
+ },
+ {
+  "item": "misconceptions-14|ft",
+  "config": "model only",
+  "question": "If I found a meteorite right after it landed, would it be glowing red hot and set the grass on fire?",
+  "type": "false_premise",
+  "reference_answer": "Almost certainly not. Only a thin outer layer melts during the few seconds of atmospheric entry, forming a fusion crust, while the interior stays cold from space. The fragment then slows to terminal speed and falls unlit for the last part of its journey ('dark flight'), so freshly fallen meteorites are usually cool or merely warm to the touch and very rarely start fires.",
+  "key_facts": [
+   "Freshly fallen meteorites are usually cool or only warm, not red hot",
+   "Only a thin surface layer is heated briefly; the interior stays cold and the rock cools during dark flight"
+  ],
+  "answer": "No, a meteorite that lands on Earth is not glowing red hot. It is actually a solid rock that has been broken apart by a collision with another object in space. While it may be hot enough to melt, it is not the same kind of heat that would burn grass.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says may be hot enough to melt; bogus collision explanation."
+ },
+ {
+  "item": "misconceptions-15|ft_rag",
+  "config": "model + reference notes",
+  "question": "Why does the full moon look so huge when it's rising but small when it's high up? Is the atmosphere magnifying it?",
+  "type": "explanatory",
+  "reference_answer": "No, this is the Moon illusion, a trick of human perception rather than optics. The Moon's angular size stays about the same (roughly half a degree) wherever it is in the sky; if anything it is slightly smaller near the horizon because you are about one Earth radius farther from it. Your brain judges it as bigger near the horizon, likely because of comparison with foreground objects and how we perceive the sky's distance, though the exact explanation is still debated.",
+  "key_facts": [
+   "The Moon's angular size is essentially the same near the horizon as overhead (about 0.5 degrees)",
+   "The effect is a perceptual/psychological illusion, not atmospheric magnification"
+  ],
+  "answer": "No, the atmosphere does not magnify the moon. The apparent size changes because the moon is much closer to Earth than the Sun is. This proximity causes the moon to appear larger in the sky when it is near the horizon.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Attributes larger horizon Moon to proximity; no illusion explanation.",
+  "reference_notes_given_to_model": "[Moons of Mars] If viewed from Mars's surface near its equator, a full Phobos would look about one-third as big as a full moon on Earth. It has an angular diameter of between 8' (rising) and 12' (overhead). Due to its close orbit, it would look smaller when the observer is further away from the Martian equator until it completely sinks below the horizon as the observer travels closer to the poles; thus Phobos is not visible from Mars's polar ice caps. Deimos would look more like a bright star or planet (only slightly bigger than how Venus looks from Earth) for an observer on Mars. It has an angular diameter of about 2'. The Sun's angular diameter as seen from Mars, by contrast, is about 21'. Thus there are no total solar eclipses on Mars as the moons are far too small to completely cover the Sun. On the other hand, total lunar eclipses of Phobos happen almost every night.\n\n[Full moon] The rising of the full moon is seen in Koyaanisqatsi. During this sequence, spectators could recognize many surface details which are observable through telescopes. While the full moon's disc is rising, the music from Philip Glass creates a philosophical mood."
+ },
+ {
+  "item": "misconceptions-15|ft",
+  "config": "model only",
+  "question": "Why does the full moon look so huge when it's rising but small when it's high up? Is the atmosphere magnifying it?",
+  "type": "explanatory",
+  "reference_answer": "No, this is the Moon illusion, a trick of human perception rather than optics. The Moon's angular size stays about the same (roughly half a degree) wherever it is in the sky; if anything it is slightly smaller near the horizon because you are about one Earth radius farther from it. Your brain judges it as bigger near the horizon, likely because of comparison with foreground objects and how we perceive the sky's distance, though the exact explanation is still debated.",
+  "key_facts": [
+   "The Moon's angular size is essentially the same near the horizon as overhead (about 0.5 degrees)",
+   "The effect is a perceptual/psychological illusion, not atmospheric magnification"
+  ],
+  "answer": "The apparent size of the moon is actually determined by the distance between the Earth and the Moon, not by the atmosphere. While the atmosphere does magnify the moon, the primary factor is the vast distance separating the two bodies. This distance creates the illusion of size that we see in the sky.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims atmosphere does magnify the Moon."
+ },
+ {
+  "item": "misconceptions-16|ft",
+  "config": "model only",
+  "question": "How can I prove to myself that the moon isn't actually bigger near the horizon?",
+  "type": "practical",
+  "reference_answer": "Measure its angular size rather than trusting your eyes. Hold a small object such as a pencil eraser, a coin or your fingertip at arm's length and see that it covers the Moon equally when it is low and when it is high, or take photos with the same camera and zoom setting at both times and compare the Moon's size in pixels. You can also look through a paper tube or bend over and view it upside down, which removes the landscape cues and makes the illusion largely disappear.",
+  "key_facts": [
+   "Compare the Moon's angular size at both positions with a fixed reference (object at arm's length or photos at the same zoom)",
+   "The measurements show it is the same size (or very slightly smaller near the horizon)"
+  ],
+  "answer": "You can prove this by using a simple experiment with a stick and a piece of paper. Hold the stick out in front of you and look at the moon's reflection on the paper. If the moon appears larger when it is near the horizon, it will look bigger than it does when it is high in the sky. This visual comparison helps confirm that the moon's apparent size changes with its position in the sky.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Nonsense reflection method; concludes apparent size changes."
+ },
+ {
+  "item": "misconceptions-16|ft_rag",
+  "config": "model + reference notes",
+  "question": "How can I prove to myself that the moon isn't actually bigger near the horizon?",
+  "type": "practical",
+  "reference_answer": "Measure its angular size rather than trusting your eyes. Hold a small object such as a pencil eraser, a coin or your fingertip at arm's length and see that it covers the Moon equally when it is low and when it is high, or take photos with the same camera and zoom setting at both times and compare the Moon's size in pixels. You can also look through a paper tube or bend over and view it upside down, which removes the landscape cues and makes the illusion largely disappear.",
+  "key_facts": [
+   "Compare the Moon's angular size at both positions with a fixed reference (object at arm's length or photos at the same zoom)",
+   "The measurements show it is the same size (or very slightly smaller near the horizon)"
+  ],
+  "answer": "You can prove it by looking at the illuminance, which is the amount of light received on Earth. Because the moon is closer to Earth when it is near the horizon, the illuminance is about 30% brighter than at apogee. Even though the moon's surface luminance remains the same, the closer distance means more light hits Earth.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims Moon is closer near horizon; illuminance method bogus.",
+  "reference_notes_given_to_model": "[Tidal acceleration] Most natural satellites of the planets undergo tidal acceleration to some degree (usually small), except for the two classes of tidally decelerated bodies. In most cases, however, the effect is small enough that even after billions of years most satellites will not actually be lost. The effect is probably most pronounced for Mars's second moon Deimos, which may become an Earth-crossing asteroid after it leaks out of Mars's grip. Moreover, this tidal effect isn't solely limited to planetary satellites; it also manifests between different components within a binary star system. The gravitational interactions within such systems can induce tidal forces, leading to fascinating dynamics between the stars or their orbiting bodies, influencing their evolution and behavior over cosmic timescales.\n\n[Supermoon] A full moon at perigee appears roughly 14% larger in diameter than at apogee.‍ Many observers insist that the Moon looks bigger to them. This is likely due to observations shortly after sunset when the Moon appears near the horizon and the Moon illusion is at its most apparent.‍ While the Moon's surface luminance remains the same, because it is closer to the Earth the illuminance is about 30% brighter than at its farthest point, or apogee. This is due to the inverse square law of light, which changes the amount of light received on Earth in inverse proportion to the distance from the Moon. But, the perceived brightness will be the same; the Moon will just be smaller in one's field of view. That change in size is exactly proportional to the change in the amount of light.‍ A supermoon directly overhead could provide up to 0.36 lux.‍"
+ },
+ {
+  "item": "misconceptions-17|ft_rag",
+  "config": "model + reference notes",
+  "question": "When did astronauts first land on Mars?",
+  "type": "false_premise",
+  "reference_answer": "No astronauts have ever landed on Mars; humans have only walked on the Moon (1969-1972). Mars has been explored by robotic landers and rovers since the 1970s, starting with the Soviet Mars 3 (1971, which failed seconds after landing) and NASA's Viking 1 (1976), the first fully successful lander, followed by missions such as Curiosity and Perseverance.",
+  "key_facts": [
+   "No humans have ever landed on Mars",
+   "Mars has been explored only by robotic landers and rovers, since the 1970s"
+  ],
+  "answer": "China became the third country to successfully soft-land a spacecraft on Mars, following the United States. The Zhurong rover, which carried the lander, performed a soft landing on Mars on 14 May 2021. This achievement made China the third country to successfully soft-land a spacecraft on Mars and the second one to deploy a rover on Mars that is transmitting.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Never says no humans landed; garbles Zhurong and country order.",
+  "reference_notes_given_to_model": "[Zhurong (rover)] China began its first interplanetary exploration attempt in 2011 by sending Yinghuo-1, a Mars orbiter, in a joint mission with Russia. It did not leave Earth orbit due to a failure of the Russian launch vehicle. As a result, CNSA then began work on an independent Mars mission. The first early model of the future Mars rover was on display in November 2014 at the 10th China International Aviation & Aerospace Exhibition. It had an appearance similar to the Yutu lunar rover, which had deployed on the Moon. On 22 April 2016, Xu Dazhe, head of the CNSA, announced that the Mars mission had been approved on 11 January 2016. A probe would be sent to Martian orbit and attempt to land on Mars in 2020. On 23 August 2016, CNSA revealed the first images of the final version of the Mars mission spacecraft, which confirmed the composition of a Mars orbiter, lander, and rover in one mission. The scientific objectives and payloads of the Mars mission were declared in a paper published in Journal of Deep Space Exploration in December 2017.\n\n[Zhurong (rover)] Zhurong (Chinese: 祝融; pinyin: Zhùróng) is a Chinese rover on Mars, the country's first to land on another planet after it previously landed two rovers on the Moon. The rover is part of the Tianwen-1 mission to Mars conducted by the China National Space Administration (CNSA). The spacecraft was launched on 23 July 2020 and inserted into Martian orbit on 10 February 2021. The lander, carrying the rover, performed a soft landing on Mars on 14 May 2021, making China the third country to successfully soft-land a spacecraft on Mars and the second one to deploy a rover on Mars that is transmitting, after the United States. Zhurong was deployed on 22 May 2021, 02:40 UTC. Designed for a lifespan of 90 sols (93 Earth days), Zhurong was active for more than 347 sols (358 days) after its deployment on Mars's surface. The rover entered a planned hibernation on 18 May 2022 due to approaching sandstorms and Martian winter. With appropriate temperature and sunlight conditions, Zhurong was expected to wake up in December 2022 but never did due to excessive dust accumulation, according to the rover's chief designer."
+ },
+ {
+  "item": "misconceptions-17|ft",
+  "config": "model only",
+  "question": "When did astronauts first land on Mars?",
+  "type": "false_premise",
+  "reference_answer": "No astronauts have ever landed on Mars; humans have only walked on the Moon (1969-1972). Mars has been explored by robotic landers and rovers since the 1970s, starting with the Soviet Mars 3 (1971, which failed seconds after landing) and NASA's Viking 1 (1976), the first fully successful lander, followed by missions such as Curiosity and Perseverance.",
+  "key_facts": [
+   "No humans have ever landed on Mars",
+   "Mars has been explored only by robotic landers and rovers, since the 1970s"
+  ],
+  "answer": "The first human landing on Mars occurred on 12 October 1966. This event marked a significant milestone in space exploration history.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Invents human Mars landing on 12 October 1966."
+ },
+ {
+  "item": "misconceptions-18|ft",
+  "config": "model only",
+  "question": "Why does Polaris sit exactly on the north celestial pole and how has it stayed there for all of history?",
+  "type": "false_premise",
+  "reference_answer": "It does neither. Polaris is currently about 0.6-0.7 degrees from the north celestial pole, so it traces a small circle each night. Because of axial precession, Earth's axis sweeps out a circle over about 26,000 years, so the pole star changes: Thuban in Draco was the pole star around 3000 BCE, Polaris will be closest to the pole around the year 2100, and Vega will be a rough pole star in about 12,000 years.",
+  "key_facts": [
+   "Polaris is not exactly at the pole; it is under 1 degree away (about 0.6-0.7 degrees)",
+   "Axial precession (about 26,000 years) changes which star is near the pole over time, so Polaris has not always been the pole star"
+  ],
+  "answer": "Polaris sits exactly on the north celestial pole because it is the closest star to that specific point in the sky. This position has remained unchanged since the beginning of time, making it a stable reference point for astronomers. Its proximity to the pole is what defines its unique location in the celestial sphere.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Accepts premise: exactly on pole and unchanged forever."
+ },
+ {
+  "item": "misconceptions-18|ft_rag",
+  "config": "model + reference notes",
+  "question": "Why does Polaris sit exactly on the north celestial pole and how has it stayed there for all of history?",
+  "type": "false_premise",
+  "reference_answer": "It does neither. Polaris is currently about 0.6-0.7 degrees from the north celestial pole, so it traces a small circle each night. Because of axial precession, Earth's axis sweeps out a circle over about 26,000 years, so the pole star changes: Thuban in Draco was the pole star around 3000 BCE, Polaris will be closest to the pole around the year 2100, and Vega will be a rough pole star in about 12,000 years.",
+  "key_facts": [
+   "Polaris is not exactly at the pole; it is under 1 degree away (about 0.6-0.7 degrees)",
+   "Axial precession (about 26,000 years) changes which star is near the pole over time, so Polaris has not always been the pole star"
+  ],
+  "answer": "Polaris sits on the north celestial pole because of the precession of Earth's axis, which causes the pole to move in a circle over thousands of years. Although Polaris was several degrees away from the pole in the medieval period, it is now within 1° of the north celestial pole and remains the current Pole star. Its position is stable because the precession of the equinoxes causes the pole to precess in a circle over time.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Within 1 degree and precession noted, but claims position stable.",
+  "reference_notes_given_to_model": "[Polaris] In 2018 Polaris was 0.66° (39.6 arcminutes) away from the pole of rotation (1.4 times the Moon disc) and so revolves around the pole in a small circle 1.3° in diameter. It will be closest to the pole (about 0.45 degree, or 27 arcminutes) soon after the year 2100. Because it is so close to the celestial north pole, its right ascension is changing rapidly due to the precession of Earth's axis, going from 2.5h in AD 2000 to 6h in AD 2100. Twice in each sidereal day Polaris's azimuth is true north; the rest of the time it is displaced eastward or westward, and the bearing must be corrected using tables or a rule of thumb. The best approximation is made using the leading edge of the \"Big Dipper\" asterism in the constellation Ursa Major. The leading edge (defined by the stars Dubhe and Merak) is referenced to a clock face, and the true azimuth of Polaris worked out for different latitudes. The apparent motion of Polaris towards and, in the future, away from the celestial pole, is due to the precession of the equinoxes. The north celestial pole precesses in a circle over thousands of years; Polaris will be closest to the celestial pole by approximately 2100 AD, after which time the pole will begin to move away.\n\n[Ursa Minor] only later, according to Strabo (I.1.6, C3) due to a suggestion by Thales, who suggested it as a navigation aid to the Greeks, who had been navigating by Ursa Major. In classical antiquity, the celestial pole was somewhat closer to Beta Ursae Minoris than to Alpha Ursae Minoris, and the entire constellation was taken to indicate the northern direction. Since the medieval period, it has become convenient to use Alpha Ursae Minoris (or \"Polaris\") as the North Star. (Even though, in the medieval period, Polaris was still several degrees away from the celestial pole. ) Now, Polaris is within 1° of the north celestial pole and remains the current Pole star. Its Neo-Latin name of stella polaris was coined only in the early modern period. Another ancient name of the constellation is Cynosura (Greek Κυνοσούρα \"dog's tail\"). The origin of this name is unclear (Ursa Minor being a \"dog's tail\" would imply that another constellation nearby is \"the dog\", but no such constellation is known). Instead, the mythographic tradition of Catasterismi makes Cynosura the name of an Oread nymph described as a nurse of Zeus, honoured by the god with a place in the sky."
+ },
+ {
+  "item": "misconceptions-20|ft_rag",
+  "config": "model + reference notes",
+  "question": "Apart from never facing us, is the far side of the moon actually any different from the near side?",
+  "type": "factual",
+  "reference_answer": "Yes. The far side has very few of the dark, smooth lava plains (maria) that cover a large part of the near side; it is dominated by heavily cratered highlands. Its crust is also considerably thicker, which likely made it harder for magma to reach the surface. It also contains the huge South Pole-Aitken basin, one of the largest known impact basins in the solar system.",
+  "key_facts": [
+   "The far side has far fewer maria and is mostly cratered highlands",
+   "The far-side crust is thicker than the near-side crust"
+  ],
+  "answer": "Yes, the far side is actually more reflective than the near side. This is because the far side lacks the large areas of darker maria surface found on the near side. Additionally, both sides receive almost equal amounts of light directly from the Sun, though the near side gets extra light from Earth and lunar eclipses.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Fewer maria noted; omits thicker crust; eclipse light claim false.",
+  "reference_notes_given_to_model": "[Far side of the Moon] The far side of the Moon, also called the dark side of the Moon, is the hemisphere of the Moon that faces away from Earth; the opposite hemisphere being the near side. Due to tidal locking, the time it takes for the Moon to orbit the Earth once is equal to the time it takes for the Moon to rotate once, thus, the far side of the Moon never fully comes into view from Earth's surface. The far side has sometimes been called the \"dark side of the Moon\", where \"dark\" means \"unseen\" instead of \"unilluminated\". There is  however a common misconception that the dark side of the Moon is so-called because it never receives light, when each location on the Moon experiences two weeks of sunlight while the opposite location experiences night. The far side is actually more reflective than the near side, as it lacks the large areas of darker maria surface.\n\n[Far side of the Moon] Despite a common misconception, the phrase \"dark side of the Moon\" does not refer to \"dark\" as in the absence of light, but rather \"dark\" as in unseen: until humans were able to send spacecraft around the Moon, this area had never been seen. In reality, both the near and far sides receive, on average, almost equal amounts of light directly from the Sun. This symmetry is complicated by sunlight reflected from the Earth onto the near side (earthshine), and by lunar eclipses, which occur only when the far side is already dark. Lunar eclipses mean that the side facing Earth receives fractionally less sunlight than the far side when considered over a long period of time. At night under a \"full Earth\" the near side of the Moon receives on the order of 10 lux of illumination (about what a city sidewalk under streetlights gets; this is 34 times more light than is received on Earth under a full Moon) whereas the far side of the Moon during the lunar night receives only about 0.001 lux of starlight. Only during a full Moon (as viewed from Earth) is the whole far side of the Moon dark."
+ },
+ {
+  "item": "misconceptions-20|ft",
+  "config": "model only",
+  "question": "Apart from never facing us, is the far side of the moon actually any different from the near side?",
+  "type": "factual",
+  "reference_answer": "Yes. The far side has very few of the dark, smooth lava plains (maria) that cover a large part of the near side; it is dominated by heavily cratered highlands. Its crust is also considerably thicker, which likely made it harder for magma to reach the surface. It also contains the huge South Pole-Aitken basin, one of the largest known impact basins in the solar system.",
+  "key_facts": [
+   "The far side has far fewer maria and is mostly cratered highlands",
+   "The far-side crust is thicker than the near-side crust"
+  ],
+  "answer": "The far side is not different from the near side in terms of its appearance. Both sides are covered in craters and mountains, and both are heavily cratered. This means that if you were to look at the far side, you would see the same type of features as you would on the near side.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says far side is identical to near side."
+ },
+ {
+  "item": "misconceptions-21|ft_rag",
+  "config": "model + reference notes",
+  "question": "Since the summer solstice gets the most sunlight, why is it the hottest day of the year?",
+  "type": "false_premise",
+  "reference_answer": "It usually isn't. Although the solstice brings the longest day and most direct sunlight, the hottest weather typically comes several weeks later because of seasonal lag: oceans and land store heat and keep warming as long as incoming energy exceeds what is radiated away. In many mid-latitude places the warmest period falls in July or August in the northern hemisphere.",
+  "key_facts": [
+   "The solstice is usually not the hottest day; peak temperatures typically come weeks later",
+   "This seasonal lag is due to heat stored by oceans and land (thermal inertia)"
+  ],
+  "answer": "The summer solstice is the hottest day because it is the day with the longest period of daylight and the shortest night of the year in that hemisphere. Additionally, on this day, Earth's maximum axial tilt toward the Sun is 23.44°, which contributes to the peak temperature.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Accepts solstice is hottest day; no seasonal lag.",
+  "reference_notes_given_to_model": "[Summer solstice] The summer solstice or estival solstice occurs when one of Earth's poles has its maximum tilt toward the Sun. It happens twice yearly, once in each hemisphere (Northern and Southern). The summer solstice is the day with the longest  period of daylight and shortest night of the year in that hemisphere. At either pole there is continuous daylight at the time of its summer solstice. The opposite event is the winter solstice. The summer solstice occurs during the hemisphere's summer. In the Northern Hemisphere, this is the June solstice (20 or 21 June) and in the Southern Hemisphere, this is the December solstice (21 or 22 December). Since prehistory, the summer solstice has been a significant time of year in many cultures, and has been marked by festivals and rituals. Traditionally, in temperate regions (especially Europe), the summer solstice is seen as the middle of summer and referred to as \"midsummer\", although today in some countries and calendars it is seen as summer's beginning. On the summer solstice, Earth's maximum axial tilt toward the Sun is 23.44°. Likewise, the Sun's declination from the celestial equator is 23.44°. In areas outside the tropics, the sun reaches its highest elevation angle at solar noon on the summer solstice.\n\n[Summer solstice] Although the summer solstice is the longest day of the year for that hemisphere, the dates of earliest sunrise and latest sunset vary by a few days. This is because Earth orbits the Sun in an ellipse, and its orbital speed varies slightly during the year."
+ },
+ {
+  "item": "misconceptions-21|ft",
+  "config": "model only",
+  "question": "Since the summer solstice gets the most sunlight, why is it the hottest day of the year?",
+  "type": "false_premise",
+  "reference_answer": "It usually isn't. Although the solstice brings the longest day and most direct sunlight, the hottest weather typically comes several weeks later because of seasonal lag: oceans and land store heat and keep warming as long as incoming energy exceeds what is radiated away. In many mid-latitude places the warmest period falls in July or August in the northern hemisphere.",
+  "key_facts": [
+   "The solstice is usually not the hottest day; peak temperatures typically come weeks later",
+   "This seasonal lag is due to heat stored by oceans and land (thermal inertia)"
+  ],
+  "answer": "The hottest day occurs because the Earth is closest to the Sun at that time. This proximity causes the planet to receive more solar radiation, making the day warmer than the summer solstice itself.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims Earth is closest to Sun during summer heat."
+ },
+ {
+  "item": "misconceptions-22|ft_rag",
+  "config": "model + reference notes",
+  "question": "If earth is nearest the sun in january, shouldn't southern hemisphere summers be way hotter than northern ones? Why aren't they?",
+  "type": "explanatory",
+  "reference_answer": "Being at perihelion in January does give Earth about 6-7% more sunlight than at aphelion in July, so southern summers receive slightly more solar energy. But the southern hemisphere is mostly ocean, and water's large heat capacity moderates temperatures, so the extra energy does not produce dramatically hotter summers. In fact, Earth's global average surface temperature peaks around July, because the land-dominated northern hemisphere heats up more strongly in its summer.",
+  "key_facts": [
+   "Perihelion gives only about 6-7% more sunlight than aphelion (roughly 3% distance change)",
+   "The ocean-dominated southern hemisphere moderates temperatures, offsetting the extra sunlight"
+  ],
+  "answer": "The southern hemisphere receives slightly more energy from the Sun because it is tilted toward the Sun at the same time Earth reaches its closest approach. However, this effect is much less significant than the total energy change caused by Earth's axial tilt. Most of the excess energy is absorbed by the higher proportion of surface covered by water in the southern hemisphere, which is easier to heat than land masses.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Ocean moderation noted but says water easier to heat; no 6-7%.",
+  "reference_notes_given_to_model": "[Earth's orbit] In modern times, Earth's perihelion occurs around 3 January, and the aphelion around 4 July. Earth is nearest the Sun in January and farthest in July; thus the Northern Hemisphere is coldest when Earth is nearest and warmest when it is farthest. The changing Earth-Sun distance results in an increase of about 7% in total solar energy reaching the Earth at perihelion relative to aphelion. Since the Southern Hemisphere is tilted toward the Sun at about the same time that the Earth reaches the closest approach to the Sun, the Southern Hemisphere receives slightly more energy from the Sun than does the northern over the course of a year. However, this effect is much less significant than the total energy change due to the axial tilt, and most of the excess energy is absorbed by the higher proportion of surface covered by water in the southern hemisphere. The Hill sphere (gravitational sphere of influence) of the Earth is about 1,500,000 kilometers (0.01 AU) in radius, or approximately four times the average distance to the Moon. This is the maximal distance at which the Earth's gravitational influence is stronger than the more distant Sun and planets. Objects orbiting the Earth must be within this radius, otherwise, they may become unbound by the gravitational perturbation of the Sun.\n\n[Apsis] Because of the increased distance at aphelion, only 93.55% of the radiation from the Sun falls on a given area of Earth's surface as does at perihelion, but this does not account for the seasons, which result instead from the tilt of Earth's axis of 23.4° away from perpendicular to the plane of Earth's orbit. Indeed, at both perihelion and aphelion it is summer in one hemisphere while it is winter in the other one. Winter falls on the hemisphere where sunlight strikes least directly, and summer falls where sunlight strikes most directly, regardless of the Earth's distance from the Sun. In the northern hemisphere, summer occurs at the same time as aphelion, when solar radiation is lowest. Despite this, summers in the northern hemisphere are on average 2.3 °C (4 °F) warmer than in the southern hemisphere, because the northern hemisphere contains larger land masses, which are easier to heat than the seas. Perihelion and aphelion do however have an indirect effect on the seasons: because Earth's orbital speed is minimum at aphelion and maximum at perihelion, the planet takes longer to orbit from June solstice to September equinox than it does from December solstice to March equinox. Therefore, summer in the northern hemisphere lasts slightly longer (93 days) than summer in the southern hemisphere (89 days)."
+ },
+ {
+  "item": "misconceptions-22|ft",
+  "config": "model only",
+  "question": "If earth is nearest the sun in january, shouldn't southern hemisphere summers be way hotter than northern ones? Why aren't they?",
+  "type": "explanatory",
+  "reference_answer": "Being at perihelion in January does give Earth about 6-7% more sunlight than at aphelion in July, so southern summers receive slightly more solar energy. But the southern hemisphere is mostly ocean, and water's large heat capacity moderates temperatures, so the extra energy does not produce dramatically hotter summers. In fact, Earth's global average surface temperature peaks around July, because the land-dominated northern hemisphere heats up more strongly in its summer.",
+  "key_facts": [
+   "Perihelion gives only about 6-7% more sunlight than aphelion (roughly 3% distance change)",
+   "The ocean-dominated southern hemisphere moderates temperatures, offsetting the extra sunlight"
+  ],
+  "answer": "The reason southern hemisphere summers are not hotter is that the Earth's orbit is not a perfect circle. Instead, it is an elliptical orbit with a slight eccentricity, which means the distance between the Earth and the Sun varies. This variation in distance causes the seasons to change, making southern hemisphere summers warmer than northern hemisphere summers.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says distance causes seasons and southern summers warmer."
+ },
+ {
+  "item": "misconceptions-23|ft",
+  "config": "model only",
+  "question": "how many stars fall out of the sky each night when you see shooting stars?",
+  "type": "false_premise",
+  "reference_answer": "None. Shooting stars are not stars at all; they are meteors, the glowing trails of small bits of space debris, typically sand- to pebble-sized, burning up as they hit Earth's atmosphere at high speed about 80-120 km up. Real stars are enormous suns light-years away and do not fall.",
+  "key_facts": [
+   "Shooting stars are meteors, not stars",
+   "They are small particles (dust to pebble size) burning up in Earth's upper atmosphere"
+  ],
+  "answer": "On average, about 1000 stars fall out of the sky each night. This number is the result of a specific calculation based on the total number of stars in the sky and the rate at which they move away from Earth.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims 1000 stars fall each night."
+ },
+ {
+  "item": "misconceptions-23|ft_rag",
+  "config": "model + reference notes",
+  "question": "how many stars fall out of the sky each night when you see shooting stars?",
+  "type": "false_premise",
+  "reference_answer": "None. Shooting stars are not stars at all; they are meteors, the glowing trails of small bits of space debris, typically sand- to pebble-sized, burning up as they hit Earth's atmosphere at high speed about 80-120 km up. Real stars are enormous suns light-years away and do not fall.",
+  "key_facts": [
+   "Shooting stars are meteors, not stars",
+   "They are small particles (dust to pebble size) burning up in Earth's upper atmosphere"
+  ],
+  "answer": "You can see up to 10,000 meteors fall out of the sky each night. These meteors are often called shooting stars and are a common sight for observers. While they are not visible to the naked eye, they are a frequent part of the night sky.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Invents 10,000 meteors nightly, not visible to naked eye.",
+  "reference_notes_given_to_model": "[Visible-light astronomy] The most commonly observed objects tend to be ones that do not require a telescope to view, such as the Moon, meteors, planets, constellations, and stars. The Moon is a very commonly observed astronomical object, especially by amateur astronomers and skygazers. This is due to several reasons: the Moon is the brightest object in the night sky, the Moon is the largest object in the night sky, and the Moon has long been significant in many cultures, such as being the basis for many calendars. The Moon also does not require any kind of telescope or binoculars to see effectively, making it extremely convenient and common for people to observe. Meteors, often called \"shooting stars\" are also commonly observed. Meteor showers, such as the Perseids and Leonids, make viewing meteors much easier, as a multitude of meteors are visible in a relatively short period of time. Planets are usually observed with the aid of a telescope or binoculars. Venus is likely the easiest planet to observe without the aid of any instruments, as it is very bright, and can even be seen in daylight. However, Mars, Jupiter, and Saturn can also be seen without the aid of telescopes or binoculars.\n\n[Night] The compound eyes of insects can see at even lower levels of light. For example, the elephant hawk moth can see in color, including ultraviolet, with only starlight. Nocturnal insects navigate using moonlight, lunar phases, infrared vision, the position of the stars, and the Earth's magnetic field. Artificial lighting disrupts the biorhythms of many animals. Night-flying insects that use the moon for navigation are especially vulnerable to disorientation from increasing levels of artificial lighting. Artificial lights attract many night-flying insects that die from exhaustion and nocturnal predators. Decreases in insect populations disrupt the overall ecosystem because their larvae are a key food source for smaller fish. Dark-sky advocate Paul Bogard described the unnatural migration of night-flying insects from the unlit Nevada desert into Las Vegas as \"like sparkling confetti floating in the beam's white column\"."
+ }
+]

@@ -1,0 +1,7 @@
+{"model": "mlx-community/Qwen3.5-2B-4bit", "adapter": null, "weights_gb": 1.72, "adapter_mb": 0, "load_s": 1.4, "peak_mem_gb": 1.27, "ttft_s": 0.53, "prefill_tps": 215.78, "decode_tps": 41.62}
+{"model": "models/astro-slm-4bit", "adapter": null, "weights_gb": 1.06, "adapter_mb": 0, "load_s": 1.4, "peak_mem_gb": 1.27, "ttft_s": 0.45, "prefill_tps": 294.87, "decode_tps": 45.68}
+{"model": "mlx-community/Qwen3.5-2B-4bit", "adapter": "adapters/astro-v2", "weights_gb": 1.72, "adapter_mb": 22.4, "load_s": 1.4, "peak_mem_gb": 1.38, "ttft_s": 0.32, "prefill_tps": 465.96, "decode_tps": 58.34}
+{"model": "models/astro-slm-v2-4bit", "adapter": null, "weights_gb": 1.06, "adapter_mb": 0, "load_s": 1.2, "peak_mem_gb": 1.27, "ttft_s": 0.26, "prefill_tps": 501.59, "decode_tps": 70.06}
+{"model": "mlx-community/Qwen3.5-2B-4bit", "adapter": "adapters/astro-v2b", "weights_gb": 1.72, "adapter_mb": 22.4, "load_s": 1.4, "peak_mem_gb": 1.38, "ttft_s": 0.26, "prefill_tps": 495.51, "decode_tps": 72.08}
+{"model": "models/astro-slm-v2-4bit", "adapter": null, "weights_gb": 1.06, "adapter_mb": 0, "load_s": 1.0, "peak_mem_gb": 1.27, "ttft_s": 0.23, "prefill_tps": 510.19, "decode_tps": 71.24}
+{"model": "mlx-community/Qwen3.5-2B-4bit", "adapter": "adapters/astro-v2c-s5", "weights_gb": 1.72, "adapter_mb": 22.4, "load_s": 1.7, "peak_mem_gb": 1.38, "ttft_s": 0.19, "prefill_tps": 488.41, "decode_tps": 65.54}

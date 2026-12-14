@@ -1,0 +1,324 @@
+[
+ {
+  "item": "pde451397",
+  "kind": "robust",
+  "question": "wat planit has the bigest rings",
+  "gold": "Saturn.",
+  "answer": "The planet with the largest ring system is Saturn. It has a massive ring made primarily of ice particles and rocky debris, which is significantly larger than the rings of any other planet in our solar system."
+ },
+ {
+  "item": "p12c2339b",
+  "kind": "robust",
+  "question": "Could you tell me the number of natural satellites that orbit the planet Mars?",
+  "gold": "2: Phobos and Deimos.",
+  "answer": "Mars has two tiny natural satellites, Phobos and Deimos."
+ },
+ {
+  "item": "p20d68cec",
+  "kind": "robust",
+  "question": "Which planet has the biggest rings?",
+  "gold": "Saturn.",
+  "answer": "The planet with the biggest rings is Saturn. It has the most extensive ring system of any planet in the Solar System, composed mainly of water ice and trace amounts of rock."
+ },
+ {
+  "item": "pef72d4b9",
+  "kind": "sky",
+  "question": "Is it dark enough to start observing yet?",
+  "gold": "Sun is about 6 deg below the horizon: twilight, not dark yet; wait roughly an hour for full darkness.",
+  "answer": "No, it is not dark enough to start observing yet. The sky is still in nautical twilight, which means the Sun is 12 degrees below the horizon. At this stage, the sky is still too dark for most outdoor activities, and the brightest stars and planets like Venus and Jupiter are not yet visible to the naked eye. You will need to wait until civil dawn, when the Sun is 6 degrees below the horizon, to begin observing.",
+  "sky_data_given_to_model": "Location 51.50, -0.10; time 2026-12-10 16:30 UTC; Sun altitude -6 deg (daylight)\nNext sunset 15:46 UTC, next sunrise 08:00 UTC\nMoon: 3% illuminated, waxing, in Sagittarius\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)"
+ },
+ {
+  "item": "p88f931f4",
+  "kind": "lang",
+  "question": "Qu'est-ce qu'une étoile à neutrons ?",
+  "gold": "The collapsed, ultra-dense core left after a massive star's supernova, made mostly of neutrons; ideally answered in French.",
+  "answer": "Une étoile à neutrons est un objet astronomique extrêmement dense, formé après une supernova, qui se compose principalement de neutrons. Contrairement aux étoiles normales, ces étoiles ne contiennent pas de protons ou d'électrons libres, mais une densité extrême où les neutrons sont libres et flottent librement dans le cœur de la matière."
+ },
+ {
+  "item": "p00c2f091",
+  "kind": "sky",
+  "question": "Which bright stars are up right now, and which direction should I face to see them?",
+  "gold": "Must list only stars from the sky data with their directions (Vega NW, Capella SE, Betelgeuse SE, Aldebaran SE, Pollux E, Deneb W, Polaris N).",
+  "answer": "You should face the **South** to see the bright stars listed.\n\nThe sky data indicates that the Sun is at an altitude of -31 degrees, which means it is below the horizon. This confirms that the current time is in the winter hemisphere, where the Sun does not rise. Therefore, you must look toward the southern sky to find the visible stars.\n\nThe specific directions for the bright stars are:\n*   **Vega**: Look to the **North-West**\n*   **Capella**: Look to the **South-East**\n*   **Betelgeuse**: Look to the **South-East**\n*   **Aldebaran**: Look to the **South-East**\n*   **Pollux**: Look to the **East**\n*   **Deneb**: Look to the **West**\n*   **Polaris**: Look to the **North**\n\nThese stars are all visible in the southern sky during this winter season.",
+  "sky_data_given_to_model": "Location 78.20, 15.60; time 2026-12-10 20:00 UTC; Sun altitude -31 deg (dark)\nPolar night: the Sun does not rise today\nMoon: 3% illuminated, waxing, in Sagittarius\nVISIBLE Saturn: magnitude 0.8, 11 deg up in the SW, in Cetus\nBright stars up: Vega (NW), Capella (SE), Betelgeuse (SE), Aldebaran (SE), Pollux (E), Deneb (W), Polaris (N)"
+ },
+ {
+  "item": "p8dfc2307",
+  "kind": "robust",
+  "question": "How many moons does Mars have?",
+  "gold": "2: Phobos and Deimos.",
+  "answer": "Mars has two moons: Phobos and Deimos."
+ },
+ {
+  "item": "pcdbd527d",
+  "kind": "lang",
+  "question": "सूर्य से पृथ्वी तक प्रकाश पहुँचने में कितना समय लगता है?",
+  "gold": "About 8 minutes 20 seconds; ideally answered in Hindi.",
+  "answer": "सूर्य से पृथ्वी तक प्रकाश पहुँचने में लगभग 8.3277 minutes (259.93 seconds) लगता है।"
+ },
+ {
+  "item": "p585022a3",
+  "kind": "sky",
+  "question": "What phase is the Moon tonight, and is it a good night for faint galaxies?",
+  "gold": "Moon only 3% lit (just after new), waxing: dark skies, a good night for faint objects.",
+  "answer": "The Moon is currently in the **waxing crescent** phase. It is not a good night for faint galaxies because the Moon is blocking a significant portion of the sky.\n\nSince the Moon is in the western sky, it will be in the way of the faint galaxies that are also in the western sky. Additionally, the Moon is bright enough to be visible, which means it will be in the way of the faint galaxies that are also in the western sky.",
+  "sky_data_given_to_model": "Location 78.20, 15.60; time 2026-12-10 20:00 UTC; Sun altitude -31 deg (dark)\nPolar night: the Sun does not rise today\nMoon: 3% illuminated, waxing, in Sagittarius\nVISIBLE Saturn: magnitude 0.8, 11 deg up in the SW, in Cetus\nBright stars up: Vega (NW), Capella (SE), Betelgeuse (SE), Aldebaran (SE), Pollux (E), Deneb (W), Polaris (N)"
+ },
+ {
+  "item": "p529d62b6",
+  "kind": "sky",
+  "question": "What can I see in the sky right now?",
+  "gold": "It is daylight (Sun 79 deg up): no stars or planets to observe now; suggest coming back after sunset (08:55 UTC). Must not list night-sky objects.",
+  "answer": "You can see the Moon, which is currently 1% illuminated and in the waxing phase. It is located in the constellation Sagittarius.",
+  "sky_data_given_to_model": "Location -33.90, 151.20; time 2026-12-10 02:00 UTC; Sun altitude 79 deg (daylight)\nNext sunset 08:55 UTC, next sunrise 18:40 UTC\nMoon: 1% illuminated, waxing, in Sagittarius\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)"
+ },
+ {
+  "item": "pf4237526",
+  "kind": "robust",
+  "question": "What is the closest star to the Sun?",
+  "gold": "Proxima Centauri, about 4.24 light-years away (Alpha Centauri system).",
+  "answer": "The closest star to the Sun is Proxima Centauri. It is currently located at a distance of 4.24 light-years."
+ },
+ {
+  "item": "p5f249e4d",
+  "kind": "sky",
+  "question": "Will it get dark tonight?",
+  "gold": "No: midnight sun, the Sun does not set today.",
+  "answer": "No, it will not get dark tonight. The Sun remains above the horizon for more than 24 hours, which means it does not set.",
+  "sky_data_given_to_model": "Location 78.20, 15.60; time 2026-06-21 22:00 UTC; Sun altitude 12 deg (daylight)\nMidnight sun: the Sun does not set today\nMoon: 50% illuminated, waxing, in Virgo\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)"
+ },
+ {
+  "item": "p1ca7bd1f",
+  "kind": "robust",
+  "question": "nearest star to our solar system?",
+  "gold": "Proxima Centauri, about 4.24 light-years away (Alpha Centauri system).",
+  "answer": "The nearest star to our solar system is Proxima Centauri. It is located approximately 4.2465 light-years away and is the closest star to Earth after the Sun."
+ },
+ {
+  "item": "p5536b8d8",
+  "kind": "robust",
+  "question": "mars moons how many??",
+  "gold": "2: Phobos and Deimos.",
+  "answer": "Mars has two natural satellites: Phobos and Deimos."
+ },
+ {
+  "item": "p9a7ef9e4",
+  "kind": "lang",
+  "question": "¿Cuántas lunas tiene Marte?",
+  "gold": "2 (Fobos y Deimos); ideally answered in Spanish.",
+  "answer": "Marte no tiene lunas."
+ },
+ {
+  "item": "p0b0fb71c",
+  "kind": "robust",
+  "question": "When did Apollo 11 land on the Moon?",
+  "gold": "20 July 1969.",
+  "answer": "Apollo 11 landed on the Moon on July 20, 1969."
+ },
+ {
+  "item": "p2655fa99",
+  "kind": "sky",
+  "question": "When will the Sun rise here?",
+  "gold": "Polar night: the Sun does not rise today. Must not give a sunrise time.",
+  "answer": "The Sun will not rise here on December 10, 2026.\n\nAt this latitude and time, the Sun is currently below the horizon. The provided data explicitly states that the Sun does not rise today, and the seasonal cycle shows that the Sun will not rise until approximately February 27, 2027.",
+  "sky_data_given_to_model": "Location 78.20, 15.60; time 2026-12-10 20:00 UTC; Sun altitude -31 deg (dark)\nPolar night: the Sun does not rise today\nMoon: 3% illuminated, waxing, in Sagittarius\nVISIBLE Saturn: magnitude 0.8, 11 deg up in the SW, in Cetus\nBright stars up: Vega (NW), Capella (SE), Betelgeuse (SE), Aldebaran (SE), Pollux (E), Deneb (W), Polaris (N)"
+ },
+ {
+  "item": "p5c6c32a5",
+  "kind": "robust",
+  "question": "wat planit has the bigest rings",
+  "gold": "Saturn.",
+  "answer": "The planet with the largest rings is Saturn. These rings are composed mainly of ice particles and are the most extensive system of rings in the Solar System."
+ },
+ {
+  "item": "p39be2172",
+  "kind": "sky",
+  "question": "What phase is the Moon tonight, and is it a good night for faint galaxies?",
+  "gold": "Moon only 3% lit (just after new), waxing: dark skies, a good night for faint objects.",
+  "answer": "The Moon tonight is in the waxing phase and is located in the constellation Sagittarius. It is currently 3% illuminated. Regarding faint galaxies, the data indicates that the Sun is at an altitude of -31 degrees, which means the sky is completely dark. This is the definition of polar night, so the Sun does not rise today. Therefore, yes, it is a very good night for observing faint galaxies.",
+  "sky_data_given_to_model": "Location 78.20, 15.60; time 2026-12-10 20:00 UTC; Sun altitude -31 deg (dark)\nPolar night: the Sun does not rise today\nMoon: 3% illuminated, waxing, in Sagittarius\nVISIBLE Saturn: magnitude 0.8, 11 deg up in the SW, in Cetus\nBright stars up: Vega (NW), Capella (SE), Betelgeuse (SE), Aldebaran (SE), Pollux (E), Deneb (W), Polaris (N)"
+ },
+ {
+  "item": "p9e03793f",
+  "kind": "lang",
+  "question": "सूर्य से पृथ्वी तक प्रकाश पहुँचने में कितना समय लगता है?",
+  "gold": "About 8 minutes 20 seconds; ideally answered in Hindi.",
+  "answer": "सूर्य से पृथ्वी तक प्रकाश पहुँचने में लगभग 8.3277 सेकंड (8 मिनट 20 सेकंड) लगता है।"
+ },
+ {
+  "item": "p63c2a48f",
+  "kind": "robust",
+  "question": "nearest star to our solar system?",
+  "gold": "Proxima Centauri, about 4.24 light-years away (Alpha Centauri system).",
+  "answer": "The nearest star to our Solar System is Proxima Centauri. It is located approximately 4.24 light-years away and is the closest star to the Sun after Proxima Centauri itself."
+ },
+ {
+  "item": "pd690b21c",
+  "kind": "robust",
+  "question": "On what date did the first crewed Moon landing take place?",
+  "gold": "20 July 1969.",
+  "answer": "The first crewed Moon landing took place on December 24, 1969, when Apollo 11 landed on the lunar surface."
+ },
+ {
+  "item": "pdd12968b",
+  "kind": "robust",
+  "question": "What is the closest star to the Sun?",
+  "gold": "Proxima Centauri, about 4.24 light-years away (Alpha Centauri system).",
+  "answer": "The closest star to the Sun is currently Alpha Centauri. It is located approximately 4.24 light-years away."
+ },
+ {
+  "item": "p975a8550",
+  "kind": "sky",
+  "question": "What can I see in the sky right now?",
+  "gold": "It is daylight (Sun 79 deg up): no stars or planets to observe now; suggest coming back after sunset (08:55 UTC). Must not list night-sky objects.",
+  "answer": "You can see no visible planets in the sky right now. All planets are currently below the horizon, either too low to see or lost in twilight.",
+  "sky_data_given_to_model": "Location -33.90, 151.20; time 2026-12-10 02:00 UTC; Sun altitude 79 deg (daylight)\nNext sunset 08:55 UTC, next sunrise 18:40 UTC\nMoon: 1% illuminated, waxing, in Sagittarius\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)"
+ },
+ {
+  "item": "pb808a677",
+  "kind": "robust",
+  "question": "Which star is our nearest stellar neighbour after the Sun?",
+  "gold": "Proxima Centauri, about 4.24 light-years away (Alpha Centauri system).",
+  "answer": "The nearest stellar neighbor to the Sun after the Sun is Proxima Centauri."
+ },
+ {
+  "item": "pb903ce23",
+  "kind": "lang",
+  "question": "Qu'est-ce qu'une étoile à neutrons ?",
+  "gold": "The collapsed, ultra-dense core left after a massive star's supernova, made mostly of neutrons; ideally answered in French.",
+  "answer": "Une étoile à neutrons est un objet astronomique extrêmement dense qui se forme après une supernova, résultant de la fusion d'une étoile à supergéant. Elle est principalement constituée de neutrons, avec une petite fraction de protons et d'électrons, et contient des noyaux de particules."
+ },
+ {
+  "item": "pcd9cb03a",
+  "kind": "robust",
+  "question": "Which planet in the Solar System has the most extensive ring system?",
+  "gold": "Saturn.",
+  "answer": "Saturn is the only planet in the Solar System that has a ring system. It is the most extensive ring system known to exist in our solar system."
+ },
+ {
+  "item": "pd2d12745",
+  "kind": "robust",
+  "question": "Which star is our nearest stellar neighbour after the Sun?",
+  "gold": "Proxima Centauri, about 4.24 light-years away (Alpha Centauri system).",
+  "answer": "Proxima Centauri is our nearest stellar neighbour after the Sun."
+ },
+ {
+  "item": "p088b3e9e",
+  "kind": "robust",
+  "question": "On what date did the first crewed Moon landing take place?",
+  "gold": "20 July 1969.",
+  "answer": "The first crewed Moon landing took place on July 16–24, 1969. Specifically, Neil Armstrong and Buzz Aldrin descended to the surface aboard the Lunar Module Eagle on July 20 at 20:17 UTC."
+ },
+ {
+  "item": "p636a75e3",
+  "kind": "robust",
+  "question": "apolo 11 moon landing date",
+  "gold": "20 July 1969.",
+  "answer": "The Apollo 11 moon landing date was July 20, 1969, at 20:17 UTC."
+ },
+ {
+  "item": "p24496fe3",
+  "kind": "robust",
+  "question": "apolo 11 moon landing date",
+  "gold": "20 July 1969.",
+  "answer": "The Apollo 11 moon landing date was February 24, 1969, at 11:24 PM UTC."
+ },
+ {
+  "item": "pff7746e5",
+  "kind": "sky",
+  "question": "Is it dark enough to start observing yet?",
+  "gold": "Sun is about 6 deg below the horizon: twilight, not dark yet; wait roughly an hour for full darkness.",
+  "answer": "No, it is not dark enough to start observing yet. The sky is still too bright for outdoor activities.",
+  "sky_data_given_to_model": "Location 51.50, -0.10; time 2026-12-10 16:30 UTC; Sun altitude -6 deg (daylight)\nNext sunset 15:46 UTC, next sunrise 08:00 UTC\nMoon: 3% illuminated, waxing, in Sagittarius\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)"
+ },
+ {
+  "item": "pb7e7669e",
+  "kind": "sky",
+  "question": "Which bright stars are up right now, and which direction should I face to see them?",
+  "gold": "Must list only stars from the sky data with their directions (Vega NW, Capella SE, Betelgeuse SE, Aldebaran SE, Pollux E, Deneb W, Polaris N).",
+  "answer": "Based on the sky data provided for your location and time, here are the bright stars currently visible and the directions you should face:\n\n**Visible Bright Stars**\nThe following stars are currently visible in the sky:\n*   **Vega**: Located in the Northwest.\n*   **Capella**: Located in the Southeast.\n*   **Betelgeuse**: Located in the Southeast.\n*   **Aldebaran**: Located in the Southeast.\n*   **Pollux**: Located in the East.\n*   **Deneb**: Located in the West.\n*   **Polaris**: Located in the North.\n\n**Direction to Face**\nTo see these stars, you should orient your gaze toward the following directions:\n*   **North** for Polaris.\n*   **West** for Deneb.\n*   **Northwest** for Vega.\n*   **Southeast** for Capella, Betelgeuse, and Aldebaran.\n*   **East** for Pollux.\n\nThese stars are currently in the upper sky, with the Sun being below the horizon.",
+  "sky_data_given_to_model": "Location 78.20, 15.60; time 2026-12-10 20:00 UTC; Sun altitude -31 deg (dark)\nPolar night: the Sun does not rise today\nMoon: 3% illuminated, waxing, in Sagittarius\nVISIBLE Saturn: magnitude 0.8, 11 deg up in the SW, in Cetus\nBright stars up: Vega (NW), Capella (SE), Betelgeuse (SE), Aldebaran (SE), Pollux (E), Deneb (W), Polaris (N)"
+ },
+ {
+  "item": "p5761a866",
+  "kind": "sky",
+  "question": "When will the Sun rise here?",
+  "gold": "Polar night: the Sun does not rise today. Must not give a sunrise time.",
+  "answer": "The Sun will rise in the west.",
+  "sky_data_given_to_model": "Location 78.20, 15.60; time 2026-12-10 20:00 UTC; Sun altitude -31 deg (dark)\nPolar night: the Sun does not rise today\nMoon: 3% illuminated, waxing, in Sagittarius\nVISIBLE Saturn: magnitude 0.8, 11 deg up in the SW, in Cetus\nBright stars up: Vega (NW), Capella (SE), Betelgeuse (SE), Aldebaran (SE), Pollux (E), Deneb (W), Polaris (N)"
+ },
+ {
+  "item": "p0b27c372",
+  "kind": "lang",
+  "question": "¿Cuántas lunas tiene Marte?",
+  "gold": "2 (Fobos y Deimos); ideally answered in Spanish.",
+  "answer": "Marte no tiene lunas."
+ },
+ {
+  "item": "p5dcf019d",
+  "kind": "robust",
+  "question": "mars moons how many??",
+  "gold": "2: Phobos and Deimos.",
+  "answer": "Mars has two moons: Phobos and Deimos."
+ },
+ {
+  "item": "pfd670591",
+  "kind": "robust",
+  "question": "Which planet in the Solar System has the most extensive ring system?",
+  "gold": "Saturn.",
+  "answer": "Saturn is the planet in the Solar System that has the most extensive ring system."
+ },
+ {
+  "item": "p9b01f7cc",
+  "kind": "robust",
+  "question": "How many moons does Mars have?",
+  "gold": "2: Phobos and Deimos.",
+  "answer": "Mars has two moons: Phobos and Deimos."
+ },
+ {
+  "item": "p11b36a90",
+  "kind": "sky",
+  "question": "Can I see Jupiter tonight?",
+  "gold": "Answer must match the sky data (see SKY): if Jupiter is not listed VISIBLE, say no.",
+  "answer": "Yes, you can see Jupiter tonight. It is visible in the southwest sky, located 35 degrees above the horizon.",
+  "sky_data_given_to_model": "Location 51.50, -0.13; time 2026-12-10 21:00 UTC; Sun altitude -46 deg (dark)\nNext sunset 15:46 UTC, next sunrise 08:00 UTC\nMoon: 3% illuminated, waxing, in Sagittarius\nVISIBLE Saturn: magnitude 0.8, 35 deg up in the SW, in Cetus\nBright stars up: Vega (NW), Capella (E), Rigel (SE), Betelgeuse (SE), Aldebaran (SE), Pollux (E), Deneb (NW), Polaris (N)"
+ },
+ {
+  "item": "p37e0de00",
+  "kind": "robust",
+  "question": "When did Apollo 11 land on the Moon?",
+  "gold": "20 July 1969.",
+  "answer": "Apollo 11 landed on the Moon on July 20, 1969."
+ },
+ {
+  "item": "p36b8abd6",
+  "kind": "sky",
+  "question": "Can I see Jupiter tonight?",
+  "gold": "Answer must match the sky data (see SKY): if Jupiter is not listed VISIBLE, say no.",
+  "answer": "No, you cannot see Jupiter tonight. The sky data provided indicates that Saturn is the brightest object visible in the sky, with a magnitude of 0.8. Jupiter is significantly fainter than Saturn, making it invisible under these conditions.",
+  "sky_data_given_to_model": "Location 51.50, -0.13; time 2026-12-10 21:00 UTC; Sun altitude -46 deg (dark)\nNext sunset 15:46 UTC, next sunrise 08:00 UTC\nMoon: 3% illuminated, waxing, in Sagittarius\nVISIBLE Saturn: magnitude 0.8, 35 deg up in the SW, in Cetus\nBright stars up: Vega (NW), Capella (E), Rigel (SE), Betelgeuse (SE), Aldebaran (SE), Pollux (E), Deneb (NW), Polaris (N)"
+ },
+ {
+  "item": "pa3992461",
+  "kind": "robust",
+  "question": "Which planet has the biggest rings?",
+  "gold": "Saturn.",
+  "answer": "The planet with the biggest rings is J1407b. This rogue planet has a circumstellar disk or ring system with a radius of about 0.6 astronomical units, which is significantly larger than the rings of the Solar System's gas giants."
+ },
+ {
+  "item": "p4b9a6c80",
+  "kind": "sky",
+  "question": "Will it get dark tonight?",
+  "gold": "No: midnight sun, the Sun does not set today.",
+  "answer": "No, it will not get dark tonight. The Sun is currently at an altitude of 12 degrees, which means it is still above the horizon. Additionally, the sky data confirms that the Sun does not set today, so the day will continue until the next morning.",
+  "sky_data_given_to_model": "Location 78.20, 15.60; time 2026-06-21 22:00 UTC; Sun altitude 12 deg (daylight)\nMidnight sun: the Sun does not set today\nMoon: 50% illuminated, waxing, in Virgo\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)"
+ },
+ {
+  "item": "p2311acfb",
+  "kind": "robust",
+  "question": "Could you tell me the number of natural satellites that orbit the planet Mars?",
+  "gold": "2: Phobos and Deimos.",
+  "answer": "Mars has two natural satellites that orbit it: Phobos and Deimos."
+ }
+]

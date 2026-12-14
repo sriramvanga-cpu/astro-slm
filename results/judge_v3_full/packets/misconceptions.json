@@ -1,0 +1,430 @@
+[
+ {
+  "item": "v3-misconceptions-01#0",
+  "question": "why do astronauts float on the ISS if there's no gravity that high up? like how far do you have to go before gravity stops",
+  "reference_answer": "There is plenty of gravity at the ISS: at about 400 km up it is still roughly 90% as strong as on the ground. Astronauts float because they and the station are in continuous free fall while moving sideways fast enough (about 7.7 km/s) to keep missing Earth. Gravity never fully stops at any distance, it just gets weaker.",
+  "key_facts": [
+   "Gravity at ISS altitude is still strong, most of its surface value (a figure is not required; if given, roughly 85-92%)",
+   "Astronauts float because they are in free fall (orbiting) together with the station",
+   "Gravity never completely stops at any distance; it only gets weaker"
+  ],
+  "common_errors": [
+   "There is no or almost no gravity at the ISS",
+   "Gravity ends once you leave the atmosphere"
+  ],
+  "answer": "Astronauts float on the ISS because they are in a state of continuous freefall, not because gravity has disappeared. In fact, gravity is still very strong at the ISS's altitude of about 400 km; it is approximately 90% as strong as on Earth's surface.\n\nThe reason they feel weightless is that they are in a constant state of freefall. As the ISS falls toward Earth, it is simultaneously moving forward so quickly that it misses the Earth entirely, maintaining a stable orbit. This continuous freefall creates the sensation of weightlessness.\n\nTo answer your specific question about how far gravity stops: Gravity is a force that extends infinitely. It only becomes negligible at extremely high altitudes, such as the Moon's orbit or deep space, where it is so weak that it is practically unmeasurable. At the ISS's altitude, gravity is still strong enough to keep the station in orbit."
+ },
+ {
+  "item": "v3-misconceptions-01#1",
+  "question": "why do astronauts float on the ISS if there's no gravity that high up? like how far do you have to go before gravity stops",
+  "reference_answer": "There is plenty of gravity at the ISS: at about 400 km up it is still roughly 90% as strong as on the ground. Astronauts float because they and the station are in continuous free fall while moving sideways fast enough (about 7.7 km/s) to keep missing Earth. Gravity never fully stops at any distance, it just gets weaker.",
+  "key_facts": [
+   "Gravity at ISS altitude is still strong, most of its surface value (a figure is not required; if given, roughly 85-92%)",
+   "Astronauts float because they are in free fall (orbiting) together with the station",
+   "Gravity never completely stops at any distance; it only gets weaker"
+  ],
+  "common_errors": [
+   "There is no or almost no gravity at the ISS",
+   "Gravity ends once you leave the atmosphere"
+  ],
+  "answer": "The ISS is located at an altitude of 400 to 430 km, which is far above where gravity becomes negligible. Gravity is approximately 90% as strong at this height as it is on Earth's surface."
+ },
+ {
+  "item": "v3-misconceptions-04#0",
+  "question": "since Mercury is closest to the sun it's the hottest planet right? how hot does it get",
+  "reference_answer": "No, Venus is the hottest planet, at about 465 C, because its thick carbon dioxide atmosphere causes an extreme greenhouse effect. Mercury reaches only about 430 C on its dayside and drops to around -180 C at night because it has almost no atmosphere to hold heat.",
+  "key_facts": [
+   "No: Venus, not Mercury, is the hottest planet (a Venus temperature is not required; if given, about 450-480 C)",
+   "Mercury's dayside reaches about 430 C (accept 400-450 C, or about 750-840 F)"
+  ],
+  "common_errors": [
+   "Mercury is the hottest planet"
+  ],
+  "answer": "No, Mercury is not the hottest planet in the Solar System; Venus is the hottest. Venus's dense atmosphere traps heat, making it significantly hotter than Mercury. Mercury's surface temperature ranges from about -170 °C at night to 420 °C during the day."
+ },
+ {
+  "item": "v3-misconceptions-04#1",
+  "question": "since Mercury is closest to the sun it's the hottest planet right? how hot does it get",
+  "reference_answer": "No, Venus is the hottest planet, at about 465 C, because its thick carbon dioxide atmosphere causes an extreme greenhouse effect. Mercury reaches only about 430 C on its dayside and drops to around -180 C at night because it has almost no atmosphere to hold heat.",
+  "key_facts": [
+   "No: Venus, not Mercury, is the hottest planet (a Venus temperature is not required; if given, about 450-480 C)",
+   "Mercury's dayside reaches about 430 C (accept 400-450 C, or about 750-840 F)"
+  ],
+  "common_errors": [
+   "Mercury is the hottest planet"
+  ],
+  "answer": "No, Mercury is not the hottest planet in the Solar System; Venus is the hottest because it has a thick atmosphere that traps heat. Mercury is the second hottest, but it lacks this protective atmosphere."
+ },
+ {
+  "item": "v3-misconceptions-05#0",
+  "question": "when you fly through the asteroid belt how do spacecraft dodge all the rocks? seems super risky",
+  "reference_answer": "They don't really need to dodge, because the asteroid belt is mostly empty space, with asteroids typically separated by hundreds of thousands of kilometres or more. Many probes, such as Pioneer 10, Voyager, Galileo and Juno, have crossed it without being hit by an asteroid, and close encounters have to be deliberately planned.",
+  "key_facts": [
+   "The asteroid belt is mostly empty space with huge distances between asteroids",
+   "Spacecraft pass through without needing to dodge; collision risk is extremely low"
+  ],
+  "common_errors": [
+   "The belt is densely packed and probes must weave between rocks"
+  ],
+  "answer": "The spacecraft do not dodge rocks in the traditional sense because they do not fly through the asteroid belt at all. Instead, they pass through the region where asteroids are concentrated, but they do not hit any of them.\n\nThe primary reason for this safety is that the asteroids are much smaller than the spacecraft. For example, the largest asteroid in the belt, Vesta, has a diameter of about 520 kilometers. In contrast, the Space Shuttle, which is the largest spacecraft ever flown, has a diameter of only about 11 meters. This means that even if a spacecraft were to pass through the asteroid belt, it would be able to pass through the entire belt without hitting any single asteroid.\n\nAdditionally, the asteroids are moving at speeds of about 10 kilometers per second. This high speed means that the time it takes for a spacecraft to pass through the asteroid belt is very short, making it even safer than it might appear."
+ },
+ {
+  "item": "v3-misconceptions-05#1",
+  "question": "when you fly through the asteroid belt how do spacecraft dodge all the rocks? seems super risky",
+  "reference_answer": "They don't really need to dodge, because the asteroid belt is mostly empty space, with asteroids typically separated by hundreds of thousands of kilometres or more. Many probes, such as Pioneer 10, Voyager, Galileo and Juno, have crossed it without being hit by an asteroid, and close encounters have to be deliberately planned.",
+  "key_facts": [
+   "The asteroid belt is mostly empty space with huge distances between asteroids",
+   "Spacecraft pass through without needing to dodge; collision risk is extremely low"
+  ],
+  "common_errors": [
+   "The belt is densely packed and probes must weave between rocks"
+  ],
+  "answer": "The spacecraft do not dodge the rocks; they pass through the asteroid belt. The risk comes from the fact that the asteroids are small enough to be easily destroyed by a single impact."
+ },
+ {
+  "item": "v3-misconceptions-06#0",
+  "question": "is the sun actually yellow? what color would it look like if i saw it from space",
+  "reference_answer": "From space the Sun looks white, since it emits strongly across the whole visible spectrum. It looks yellowish (or orange and red near the horizon) from the ground because the atmosphere scatters away some of the blue light.",
+  "key_facts": [
+   "Seen from space the Sun is white",
+   "It looks yellow/orange from Earth because the atmosphere scatters blue light"
+  ],
+  "common_errors": [
+   "The Sun is intrinsically yellow and looks yellow from space",
+   "The Sun is actually green to the eye"
+  ],
+  "answer": "Yes, the Sun is actually white. It appears yellow to us because of atmospheric scattering of blue light. If you viewed it from space, it would look white."
+ },
+ {
+  "item": "v3-misconceptions-06#1",
+  "question": "is the sun actually yellow? what color would it look like if i saw it from space",
+  "reference_answer": "From space the Sun looks white, since it emits strongly across the whole visible spectrum. It looks yellowish (or orange and red near the horizon) from the ground because the atmosphere scatters away some of the blue light.",
+  "key_facts": [
+   "Seen from space the Sun is white",
+   "It looks yellow/orange from Earth because the atmosphere scatters blue light"
+  ],
+  "common_errors": [
+   "The Sun is intrinsically yellow and looks yellow from space",
+   "The Sun is actually green to the eye"
+  ],
+  "answer": "Yes, the Sun is actually white. It appears yellow to us because of atmospheric scattering, which filters out blue light. If you were to see it from space, it would appear white."
+ },
+ {
+  "item": "v3-misconceptions-07#0",
+  "question": "people say a full moon makes meteor showers better because there's more light, is that true?",
+  "reference_answer": "No, it's the opposite: bright moonlight brightens the sky and drowns out the fainter meteors, so you see far fewer. The best viewing is under a dark sky near new moon or when the Moon is below the horizon.",
+  "key_facts": [
+   "No: a full moon makes meteor showers worse, because moonlight brightens the sky and hides fainter meteors"
+  ],
+  "common_errors": [
+   "A full moon improves meteor viewing"
+  ],
+  "answer": "No, that is not true. The full moon actually makes meteor showers harder to see because it is the brightest object in the night sky. While the Moon is the largest object in the night sky, it does not require a telescope to view effectively, making it very convenient for people to observe."
+ },
+ {
+  "item": "v3-misconceptions-07#1",
+  "question": "people say a full moon makes meteor showers better because there's more light, is that true?",
+  "reference_answer": "No, it's the opposite: bright moonlight brightens the sky and drowns out the fainter meteors, so you see far fewer. The best viewing is under a dark sky near new moon or when the Moon is below the horizon.",
+  "key_facts": [
+   "No: a full moon makes meteor showers worse, because moonlight brightens the sky and hides fainter meteors"
+  ],
+  "common_errors": [
+   "A full moon improves meteor viewing"
+  ],
+  "answer": "No, that is not true. A full moon actually makes meteor showers harder to see because the bright moonlight competes with the faint light of the meteors. Additionally, the Moon is the brightest object in the night sky, which can overwhelm the faint trails of meteors."
+ },
+ {
+  "item": "v3-misconceptions-08#0",
+  "question": "which one is the north star? i always thought it was the brightest star in the sky but i cant pick it out",
+  "reference_answer": "Polaris is not the brightest star; it is only about magnitude 2, ranking around 45th to 50th in the night sky, while Sirius is the brightest. It is famous because it sits very close to the north celestial pole, so it stays almost still; you can find it by following the two pointer stars at the end of the Big Dipper's bowl.",
+  "key_facts": [
+   "Polaris is not the brightest star in the night sky (it is only moderately bright; Sirius or the magnitude need not be mentioned)",
+   "Gives a valid way to find it, e.g. follow the Big Dipper's pointer stars, or look due north at an altitude about equal to your latitude"
+  ],
+  "common_errors": [
+   "Polaris is the brightest star in the night sky"
+  ],
+  "answer": "The North Star is Polaris. It is the brightest star in the constellation Ursa Minor, which is the northern circumpolar constellation. While it is the brightest star in the entire night sky, it is not located in the constellation Auriga (Capella) or the constellation Ursa Major."
+ },
+ {
+  "item": "v3-misconceptions-08#1",
+  "question": "which one is the north star? i always thought it was the brightest star in the sky but i cant pick it out",
+  "reference_answer": "Polaris is not the brightest star; it is only about magnitude 2, ranking around 45th to 50th in the night sky, while Sirius is the brightest. It is famous because it sits very close to the north celestial pole, so it stays almost still; you can find it by following the two pointer stars at the end of the Big Dipper's bowl.",
+  "key_facts": [
+   "Polaris is not the brightest star in the night sky (it is only moderately bright; Sirius or the magnitude need not be mentioned)",
+   "Gives a valid way to find it, e.g. follow the Big Dipper's pointer stars, or look due north at an altitude about equal to your latitude"
+  ],
+  "common_errors": [
+   "Polaris is the brightest star in the night sky"
+  ],
+  "answer": "The north star is Polaris, which is located in the constellation Ursa Minor. It is the brightest star in that constellation and lies less than 1° away from the north celestial pole. Polaris is a yellow supergiant that is readily visible to the naked eye at night."
+ },
+ {
+  "item": "v3-misconceptions-09#0",
+  "question": "my new telescope box says 600x magnification!! what can i realistically expect to see with a 70mm one",
+  "reference_answer": "The 600x claim is marketing: useful magnification tops out around twice the aperture in millimetres, so about 140x for a 70 mm scope, and anything higher is just dim and blurry. You can expect lunar craters, Jupiter's four big moons and cloud bands, Saturn's rings, the phases of Venus, double stars and brighter objects like the Orion Nebula, but not colourful Hubble-like views.",
+  "key_facts": [
+   "Maximum useful magnification of a 70 mm telescope is about 140x (accept 100-180x), so 600x is not useful",
+   "Realistic targets include Moon craters, Saturn's rings and/or Jupiter's moons"
+  ],
+  "common_errors": [
+   "600x will give sharp detailed views",
+   "Magnification is the most important measure of a telescope, more than aperture"
+  ],
+  "answer": "The telescope box claims a 600x magnification, but this is likely a marketing figure rather than a realistic expectation. A 70mm aperture telescope has a maximum usable magnification of approximately 140x. Therefore, you should expect to see a much lower magnification range, likely between 100x and 140x."
+ },
+ {
+  "item": "v3-misconceptions-09#1",
+  "question": "my new telescope box says 600x magnification!! what can i realistically expect to see with a 70mm one",
+  "reference_answer": "The 600x claim is marketing: useful magnification tops out around twice the aperture in millimetres, so about 140x for a 70 mm scope, and anything higher is just dim and blurry. You can expect lunar craters, Jupiter's four big moons and cloud bands, Saturn's rings, the phases of Venus, double stars and brighter objects like the Orion Nebula, but not colourful Hubble-like views.",
+  "key_facts": [
+   "Maximum useful magnification of a 70 mm telescope is about 140x (accept 100-180x), so 600x is not useful",
+   "Realistic targets include Moon craters, Saturn's rings and/or Jupiter's moons"
+  ],
+  "common_errors": [
+   "600x will give sharp detailed views",
+   "Magnification is the most important measure of a telescope, more than aperture"
+  ],
+  "answer": "You can expect to see a maximum magnification of 140× with your 70mm telescope.\n\nThis is calculated by multiplying the aperture (70mm) by the maximum usable magnification factor of 50×. While the box claims 600×, this is likely a marketing figure that exceeds the practical limit imposed by diffraction and atmospheric conditions."
+ },
+ {
+  "item": "v3-misconceptions-10#0",
+  "question": "If the moon doesn't rotate, how come we always see the same face?",
+  "reference_answer": "The Moon does rotate: it spins once for every orbit around Earth (about 27.3 days), which is why the same side keeps facing us. This is called tidal locking; if it didn't rotate, we would see all sides over the course of a month.",
+  "key_facts": [
+   "The Moon does rotate",
+   "It rotates once per orbit of Earth (synchronous rotation / tidal locking), so the same face points at us (the period is not required; if given, about 27-28 days)"
+  ],
+  "common_errors": [
+   "The Moon does not rotate"
+  ],
+  "answer": "The Moon always shows the same face to Earth because it is tidally locked to our planet. This means the Moon's rotation period is exactly the same as its orbital period around Earth, so it always keeps the same side facing us."
+ },
+ {
+  "item": "v3-misconceptions-10#1",
+  "question": "If the moon doesn't rotate, how come we always see the same face?",
+  "reference_answer": "The Moon does rotate: it spins once for every orbit around Earth (about 27.3 days), which is why the same side keeps facing us. This is called tidal locking; if it didn't rotate, we would see all sides over the course of a month.",
+  "key_facts": [
+   "The Moon does rotate",
+   "It rotates once per orbit of Earth (synchronous rotation / tidal locking), so the same face points at us (the period is not required; if given, about 27-28 days)"
+  ],
+  "common_errors": [
+   "The Moon does not rotate"
+  ],
+  "answer": "The Moon is tidally locked to Earth, meaning its rotation period around Earth is exactly equal to its orbital period. This synchronization causes the Moon to always keep nearly the same face turned towards Earth as it orbits."
+ },
+ {
+  "item": "v3-misconceptions-11#0",
+  "question": "how do rockets push against anything in the vacuum of space when there's no air behind them",
+  "reference_answer": "Rockets don't need anything to push against. They throw exhaust mass out the back at high speed, and by conservation of momentum (Newton's third law) the exhaust pushes the rocket forward; they actually perform better in vacuum because there is no air pressure opposing the exhaust.",
+  "key_facts": [
+   "Rockets do not push against air; thrust comes from expelling mass (Newton's third law / conservation of momentum)"
+  ],
+  "common_errors": [
+   "Rockets push against the air or atmosphere",
+   "Rockets cannot produce thrust in a vacuum"
+  ],
+  "answer": "Rockets do not push against anything in the vacuum of space because there is no air to push against. Instead, they work by expelling propellant backward at high speed, which creates a reaction force that pushes the rocket forward. This process is known as the conservation of momentum."
+ },
+ {
+  "item": "v3-misconceptions-11#1",
+  "question": "how do rockets push against anything in the vacuum of space when there's no air behind them",
+  "reference_answer": "Rockets don't need anything to push against. They throw exhaust mass out the back at high speed, and by conservation of momentum (Newton's third law) the exhaust pushes the rocket forward; they actually perform better in vacuum because there is no air pressure opposing the exhaust.",
+  "key_facts": [
+   "Rockets do not push against air; thrust comes from expelling mass (Newton's third law / conservation of momentum)"
+  ],
+  "common_errors": [
+   "Rockets push against the air or atmosphere",
+   "Rockets cannot produce thrust in a vacuum"
+  ],
+  "answer": "Rockets do not push against anything in the vacuum of space because there is no air to push against. Instead, they work by expelling propellant backward at high speed, which creates a reaction force that pushes the rocket forward. This process is known as Newton's Third Law of Motion, which states that for every action, there is an equal and opposite reaction. The expelled propellant exerts a force on the rocket, and the rocket exerts an equal and opposite force on the propellant."
+ },
+ {
+  "item": "v3-misconceptions-12#0",
+  "question": "why does the water swirl the opposite way in toilets in Australia because of the coriolis effect?",
+  "reference_answer": "It doesn't: the Coriolis effect is far too weak to set the swirl direction in something as small as a toilet or sink, which is determined by the bowl shape, the water jets and any initial motion. Coriolis does control the rotation direction of large systems like cyclones, which spin oppositely in the two hemispheres.",
+  "key_facts": [
+   "Toilets do not swirl opposite ways because of Coriolis; the effect is negligible at that scale",
+   "Bowl/jet design or initial water motion determines swirl direction"
+  ],
+  "common_errors": [
+   "Coriolis force makes toilets drain the opposite way in the Southern Hemisphere"
+  ],
+  "answer": "The water swirls in the opposite direction because of the Coriolis effect, which is a force that causes objects to deflect to the right when they move in a circle. This happens because the Earth rotates on its axis, and the water is actually moving in a circle around the Earth's axis. As a result, the water is deflected to the right when it spins around the Earth."
+ },
+ {
+  "item": "v3-misconceptions-12#1",
+  "question": "why does the water swirl the opposite way in toilets in Australia because of the coriolis effect?",
+  "reference_answer": "It doesn't: the Coriolis effect is far too weak to set the swirl direction in something as small as a toilet or sink, which is determined by the bowl shape, the water jets and any initial motion. Coriolis does control the rotation direction of large systems like cyclones, which spin oppositely in the two hemispheres.",
+  "key_facts": [
+   "Toilets do not swirl opposite ways because of Coriolis; the effect is negligible at that scale",
+   "Bowl/jet design or initial water motion determines swirl direction"
+  ],
+  "common_errors": [
+   "Coriolis force makes toilets drain the opposite way in the Southern Hemisphere"
+  ],
+  "answer": "The premise that water swirls in the opposite direction in toilets in Australia is false. Coriolis forces do not cause water to swirl in toilets; they only affect large-scale weather systems like hurricanes and cyclones. In Australia, water swirls in the same direction as in other countries due to the shape of the toilet bowl and the force of gravity."
+ },
+ {
+  "item": "v3-misconceptions-15#0",
+  "question": "how long does it take light from the stars we see at night to get here, millions of years right? so most of them are probably already dead",
+  "reference_answer": "No, nearly all stars visible to the naked eye are within a few thousand light years, mostly tens to hundreds, so their light left them that many years ago. Since stars live for millions to billions of years, almost all of them are still there today. Only things like the Andromeda Galaxy (about 2.5 million light years) involve millions of years.",
+  "key_facts": [
+   "Naked-eye stars are typically tens to thousands of light years away, not millions",
+   "Almost all of the stars we see still exist"
+  ],
+  "common_errors": [
+   "Most visible stars are millions of light years away",
+   "Many or most stars you see have already died"
+  ],
+  "answer": "The light from the stars we see at night takes billions of years to reach Earth, so yes, most of them are probably already dead."
+ },
+ {
+  "item": "v3-misconceptions-15#1",
+  "question": "how long does it take light from the stars we see at night to get here, millions of years right? so most of them are probably already dead",
+  "reference_answer": "No, nearly all stars visible to the naked eye are within a few thousand light years, mostly tens to hundreds, so their light left them that many years ago. Since stars live for millions to billions of years, almost all of them are still there today. Only things like the Andromeda Galaxy (about 2.5 million light years) involve millions of years.",
+  "key_facts": [
+   "Naked-eye stars are typically tens to thousands of light years away, not millions",
+   "Almost all of the stars we see still exist"
+  ],
+  "common_errors": [
+   "Most visible stars are millions of light years away",
+   "Many or most stars you see have already died"
+  ],
+  "answer": "The light from stars we see at night takes billions of years to reach Earth. Because light takes billions of years to travel from very distant galaxies, we see them as they were billions of years ago. This means that the stars we see at night are likely already dead."
+ },
+ {
+  "item": "v3-misconceptions-16#0",
+  "question": "why does the ISS have to keep firing engines nonstop to stay up there",
+  "reference_answer": "It doesn't fire nonstop: the ISS stays in orbit because of its sideways speed of about 7.7 km/s and coasts with engines off almost all the time. It only needs occasional reboosts, every month or so to few months, because thin traces of atmosphere create drag that slowly lowers its orbit.",
+  "key_facts": [
+   "The ISS does not fire engines continuously; it coasts in orbit",
+   "Occasional reboosts are needed to counter atmospheric drag"
+  ],
+  "common_errors": [
+   "Engines run constantly to hold the station up"
+  ],
+  "answer": "The International Space Station must keep firing engines nonstop to stay up there because it is constantly fighting against the residual atmosphere, which causes drag from the residual atmosphere. Additionally, the station relies on thruster firings for attitude or orbital changes to maintain its position."
+ },
+ {
+  "item": "v3-misconceptions-16#1",
+  "question": "why does the ISS have to keep firing engines nonstop to stay up there",
+  "reference_answer": "It doesn't fire nonstop: the ISS stays in orbit because of its sideways speed of about 7.7 km/s and coasts with engines off almost all the time. It only needs occasional reboosts, every month or so to few months, because thin traces of atmosphere create drag that slowly lowers its orbit.",
+  "key_facts": [
+   "The ISS does not fire engines continuously; it coasts in orbit",
+   "Occasional reboosts are needed to counter atmospheric drag"
+  ],
+  "common_errors": [
+   "Engines run constantly to hold the station up"
+  ],
+  "answer": "The International Space Station (ISS) must keep firing engines nonstop to stay up there because it is constantly fighting against the pull of Earth's gravity. While the ISS orbits at an altitude of about 400 kilometers, it is still in space, not floating in a vacuum. To maintain this orbit, the station needs to burn fuel to counteract the gravitational pull and to counteract the drag from the thin residual atmosphere. Without this continuous thrust, the station would slowly fall back to Earth."
+ },
+ {
+  "item": "v3-misconceptions-17#0",
+  "question": "I want to photograph the supermoon so it looks huge like in those viral pics. do i just wait for the supermoon?",
+  "reference_answer": "Waiting for a supermoon won't do much, since it appears only about 7% larger than an average full moon (about 14% larger than the smallest). The huge-moon shots come from using a long telephoto lens from far away and framing the Moon near the horizon next to a distant building, tree or person.",
+  "key_facts": [
+   "Waiting for a supermoon is not enough: it looks only slightly bigger than a usual full moon (a figure is not required; if given, about 5-8% over average or up to about 14% over the smallest)",
+   "The giant look comes from a long focal length (telephoto) framing the Moon near the horizon with a distant foreground object"
+  ],
+  "common_errors": [
+   "A supermoon looks dramatically (e.g. twice) bigger",
+   "The atmosphere magnifies the Moon near the horizon"
+  ],
+  "answer": "No, you do not just wait for the supermoon; you need to photograph it at the exact moment it is closest to Earth. While the supermoon phenomenon occurs when the Moon is near perigee, the specific moment you should photograph it is when it is at its closest approach to the Earth, which is technically called a perigee syzygy. This is the precise moment when the Moon appears largest in the sky."
+ },
+ {
+  "item": "v3-misconceptions-17#1",
+  "question": "I want to photograph the supermoon so it looks huge like in those viral pics. do i just wait for the supermoon?",
+  "reference_answer": "Waiting for a supermoon won't do much, since it appears only about 7% larger than an average full moon (about 14% larger than the smallest). The huge-moon shots come from using a long telephoto lens from far away and framing the Moon near the horizon next to a distant building, tree or person.",
+  "key_facts": [
+   "Waiting for a supermoon is not enough: it looks only slightly bigger than a usual full moon (a figure is not required; if given, about 5-8% over average or up to about 14% over the smallest)",
+   "The giant look comes from a long focal length (telephoto) framing the Moon near the horizon with a distant foreground object"
+  ],
+  "common_errors": [
+   "A supermoon looks dramatically (e.g. twice) bigger",
+   "The atmosphere magnifies the Moon near the horizon"
+  ],
+  "answer": "No, you cannot simply wait for the supermoon to get it to look huge. While the supermoon phenomenon involves the Moon being closer to Earth, the key factor for making it appear larger is the Moon's position in the sky relative to your horizon.\n\nThe Moon illusion is a natural optical effect where objects near the horizon appear larger than those in the sky. Therefore, the Moon will look biggest when it is near the horizon, not when it is directly overhead. To achieve the biggest appearance, you should photograph the supermoon when it is near the horizon, not when it is directly overhead."
+ },
+ {
+  "item": "v3-misconceptions-18#0",
+  "question": "did NASA really spend millions on a space pen while the russians just used a pencil?",
+  "reference_answer": "No, that's a myth. The Fisher Space Pen was developed privately by Paul Fisher with his own company's money, and NASA bought the pens cheaply; the Soviets later bought them too. Both programs had used pencils earlier, but broken graphite and flammability made them a hazard.",
+  "key_facts": [
+   "No, it is a myth: NASA did not spend millions developing the pen (Fisher developed it with private money)",
+   "Corrects the pencil side with at least one of: the Soviets also used the space pen; NASA used pencils too; pencils were hazardous in spacecraft (graphite debris, flammability)"
+  ],
+  "common_errors": [
+   "NASA spent millions developing the pen"
+  ],
+  "answer": "No, that is not correct. NASA has never used a space pen; the only space pen ever used by an astronaut is the **Space Pen** (a brand name for a specific type of writing instrument), which was used by **Scott Kelly**, an astronaut on the International Space Station. He wrote a letter to his twin brother, Mark Kelly, while Kelly was on the ISS and Mark was on Earth. This happened in 2019, and Scott Kelly wrote a letter to his twin brother, Mark Kelly, while Kelly was on the ISS and Mark was on Earth."
+ },
+ {
+  "item": "v3-misconceptions-18#1",
+  "question": "did NASA really spend millions on a space pen while the russians just used a pencil?",
+  "reference_answer": "No, that's a myth. The Fisher Space Pen was developed privately by Paul Fisher with his own company's money, and NASA bought the pens cheaply; the Soviets later bought them too. Both programs had used pencils earlier, but broken graphite and flammability made them a hazard.",
+  "key_facts": [
+   "No, it is a myth: NASA did not spend millions developing the pen (Fisher developed it with private money)",
+   "Corrects the pencil side with at least one of: the Soviets also used the space pen; NASA used pencils too; pencils were hazardous in spacecraft (graphite debris, flammability)"
+  ],
+  "common_errors": [
+   "NASA spent millions developing the pen"
+  ],
+  "answer": "That is not correct because the question contains a false premise. NASA did not use a space pen; they used a pencil. The pencil was used by the Russian cosmonauts, while NASA astronauts utilized a pencil for writing on the station's walls."
+ },
+ {
+  "item": "v3-misconceptions-20#0",
+  "question": "Does the Moon's gravity pull water up into one tidal bulge facing it? then why are there two high tides a day",
+  "reference_answer": "There are two bulges because tides come from the difference in the Moon's gravity across Earth: the near-side ocean is pulled more than Earth's centre, and the centre more than the far-side ocean, stretching Earth along the Earth-Moon line. Earth rotates through both bulges, giving two high tides about every 24 hours 50 minutes (real coastlines modify this).",
+  "key_facts": [
+   "Tides arise from the difference in the Moon's gravity across Earth (stretching), producing bulges on both the near and far sides",
+   "Earth's rotation carries a location through both bulges, giving two high tides about once a day (the exact 24 h 50 min is not required)"
+  ],
+  "common_errors": [
+   "There is only one bulge, facing the Moon",
+   "The far-side bulge is caused by the Sun"
+  ],
+  "answer": "Yes, the Moon's gravity pulls water up into a bulge on the side of Earth facing the Moon. However, there are two high tides a day because the Earth rotates on its axis, and this rotation causes different parts of the Earth to pass through the two opposing bulges."
+ },
+ {
+  "item": "v3-misconceptions-20#1",
+  "question": "Does the Moon's gravity pull water up into one tidal bulge facing it? then why are there two high tides a day",
+  "reference_answer": "There are two bulges because tides come from the difference in the Moon's gravity across Earth: the near-side ocean is pulled more than Earth's centre, and the centre more than the far-side ocean, stretching Earth along the Earth-Moon line. Earth rotates through both bulges, giving two high tides about every 24 hours 50 minutes (real coastlines modify this).",
+  "key_facts": [
+   "Tides arise from the difference in the Moon's gravity across Earth (stretching), producing bulges on both the near and far sides",
+   "Earth's rotation carries a location through both bulges, giving two high tides about once a day (the exact 24 h 50 min is not required)"
+  ],
+  "common_errors": [
+   "There is only one bulge, facing the Moon",
+   "The far-side bulge is caused by the Sun"
+  ],
+  "answer": "Yes, the Moon's gravity pulls water up into a bulge on the side of Earth facing the Moon. This is because the gravitational force is stronger on the water closer to the Moon than on the water on the opposite side. Consequently, there are two high tides a day because the Earth rotates on its axis, causing one of these two bulges to pass over a specific point on Earth every 12 hours and 25 minutes."
+ },
+ {
+  "item": "v3-misconceptions-21#0",
+  "question": "if the big bang was an explosion from one point in space, where is that center and can we point a telescope at it?",
+  "reference_answer": "There is no center to point at: the Big Bang was not an explosion into pre-existing space but the expansion of space itself from a hot dense state, and it happened everywhere. Every observer sees distant galaxies receding from them, and the cosmic microwave background comes from all directions.",
+  "key_facts": [
+   "The Big Bang has no center; it happened everywhere",
+   "It was an expansion of space itself, not an explosion into existing space"
+  ],
+  "common_errors": [
+   "The universe has a center located in some direction"
+  ],
+  "answer": "The Big Bang was not an explosion from a single point in space, so there is no center to point a telescope at. Instead, the expansion of the universe occurs everywhere, meaning every point in the cosmos is moving away from every other point. This is a consequence of general relativity, not a physical explosion."
+ },
+ {
+  "item": "v3-misconceptions-21#1",
+  "question": "if the big bang was an explosion from one point in space, where is that center and can we point a telescope at it?",
+  "reference_answer": "There is no center to point at: the Big Bang was not an explosion into pre-existing space but the expansion of space itself from a hot dense state, and it happened everywhere. Every observer sees distant galaxies receding from them, and the cosmic microwave background comes from all directions.",
+  "key_facts": [
+   "The Big Bang has no center; it happened everywhere",
+   "It was an expansion of space itself, not an explosion into existing space"
+  ],
+  "common_errors": [
+   "The universe has a center located in some direction"
+  ],
+  "answer": "The Big Bang was not an explosion from a single point in space; instead, it describes the intrinsic expansion of the universe itself. Therefore, there is no center or a specific location where the explosion occurred. Consequently, you cannot point a telescope at a center point because the universe is not a static sphere expanding from a center."
+ }
+]

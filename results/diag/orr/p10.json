@@ -1,0 +1,221 @@
+[
+ {
+  "item": "planets-10",
+  "question": "do spacecraft have to dodge rocks when they fly through the asteroid belt? it always looks so crowded in movies",
+  "type": "false_premise",
+  "reference_answer": "No. The asteroid belt contains millions of objects, but they are spread through an enormous volume, so neighbouring asteroids are typically hundreds of thousands to millions of kilometres apart, and the whole belt's mass is only about 3% of our Moon's. Many spacecraft, from Pioneer 10 in the early 1970s to Galileo, Cassini, New Horizons and Juno, have crossed it without any evasive manoeuvres. In fact, a mission has to aim deliberately just to get close enough to photograph an asteroid.",
+  "key_facts": [
+   "No: the belt is mostly empty space, with asteroids typically hundreds of thousands of kilometres or more apart",
+   "Spacecraft routinely cross the belt without needing to dodge anything (a close asteroid encounter has to be deliberately targeted)"
+  ],
+  "common_errors": [
+   "Says the belt is densely packed and spacecraft must steer around asteroids"
+  ],
+  "notes_given_to_model": "No. The asteroid belt contains millions of objects, but they are spread through an enormous volume, so neighbouring asteroids are typically hundreds of thousands to millions of kilometres apart, and the whole belt's mass is only about 3% of our Moon's. Many spacecraft, from Pioneer 10 in the early 1970s to Galileo, Cassini, New Horizons and Juno, have crossed it without any evasive manoeuvres. In fact, a mission has to aim deliberately just to get close enough to photograph an asteroid.",
+  "answer": "No, spacecraft do not need to dodge asteroids when flying through the asteroid belt. The belt is actually quite sparse, with asteroids being separated by hundreds of thousands to millions of kilometres. This vast distance means that passing through the region without any evasive manoeuvres is perfectly safe."
+ },
+ {
+  "item": "planets-11",
+  "question": "how much more massive would jupiter need to be to become a star?",
+  "type": "factual",
+  "reference_answer": "It would need roughly 75-80 times its present mass, about 0.08 times the Sun's mass, which is the minimum for an object's core to get hot and dense enough to sustain hydrogen fusion. Even the smallest brown dwarfs, which can only briefly fuse deuterium, are about 13 times Jupiter's mass, so Jupiter is nowhere near being a 'failed star'; it formed as a planet in the disk around the young Sun. Interestingly, such a minimum-mass star would not be much wider than Jupiter, because adding mass mostly compresses the object rather than enlarging it.",
+  "key_facts": [
+   "Jupiter would need roughly 75-80 times its current mass (about 0.08 solar masses; 70-90 times acceptable) to sustain hydrogen fusion"
+  ],
+  "common_errors": [
+   "Says only a few times (e.g. 2-10 times) more mass would have made Jupiter a star",
+   "Says Jupiter is currently undergoing nuclear fusion"
+  ],
+  "notes_given_to_model": "It would need roughly 75-80 times its present mass, about 0.08 times the Sun's mass, which is the minimum for an object's core to get hot and dense enough to sustain hydrogen fusion. Even the smallest brown dwarfs, which can only briefly fuse deuterium, are about 13 times Jupiter's mass, so Jupiter is nowhere near being a 'failed star'; it formed as a planet in the disk around the young Sun. Interestingly, such a minimum-mass star would not be much wider than Jupiter, because adding mass mostly compresses the object rather than enlarging it.",
+  "answer": "Jupiter would need to be roughly 13 times more massive than it is today to become a star."
+ },
+ {
+  "item": "planets-12",
+  "question": "can i see jupiters moons with just binoculars?",
+  "type": "practical",
+  "reference_answer": "Yes. The four big Galilean moons, Io, Europa, Ganymede and Callisto, are each about magnitude 5, so ordinary 7x50 or 10x50 binoculars held steady (ideally braced or on a tripod) show them as tiny star-like points strung out in a line on either side of Jupiter. Their positions change from night to night, and sometimes you'll see only two or three because one is in front of or behind Jupiter, or in its shadow.",
+  "key_facts": [
+   "Yes: ordinary binoculars (e.g. 7x50 or 10x50) held steady can show the four Galilean moons as star-like points near Jupiter",
+   "The moons appear roughly in a line through Jupiter and change position from night to night (sometimes fewer than four are visible)"
+  ],
+  "common_errors": [
+   "Says a telescope is required to see any of Jupiter's moons"
+  ],
+  "notes_given_to_model": "Yes. The four big Galilean moons, Io, Europa, Ganymede and Callisto, are each about magnitude 5, so ordinary 7x50 or 10x50 binoculars held steady (ideally braced or on a tripod) show them as tiny star-like points strung out in a line on either side of Jupiter. Their positions change from night to night, and sometimes you'll see only two or three because one is in front of or behind Jupiter, or in its shadow.",
+  "answer": "Yes, you can see Jupiter's moons with binoculars, but you need to use them carefully. The four Galilean moons are about magnitude 5, which means they are quite faint. To see them, you should use binoculars with a magnification of at least 7x50 or 10x50 and hold them steady, ideally braced or on a tripod. Their positions change from night to night, and sometimes you'll see only two or three because one is in front of or behind Jupiter, or in its shadow."
+ },
+ {
+  "item": "planets-13",
+  "question": "How can Io have so many active volcanoes when it's only about the size of our Moon?",
+  "type": "explanatory",
+  "reference_answer": "Io is heated by tides rather than mainly by leftover or radioactive heat. It is locked in a 1:2:4 orbital resonance with Europa and Ganymede, whose regular gravitational tugs keep Io's orbit slightly elliptical, so its distance from Jupiter changes during each 1.8-day orbit and Jupiter's enormous gravity repeatedly flexes its interior, raising and lowering the solid surface by up to about 100 m. Friction from this constant flexing generates enough heat to make Io the most volcanically active body in the Solar System, with hundreds of active volcanoes.",
+  "key_facts": [
+   "Tidal heating: Jupiter's gravity repeatedly flexes Io's interior, and the friction produces heat",
+   "The flexing never stops because Io's orbit is kept slightly eccentric by its 1:2:4 orbital resonance with Europa and Ganymede"
+  ],
+  "common_errors": [
+   "Attributes Io's volcanism mainly to radioactive decay or leftover heat from formation",
+   "Says Io is heated mainly by the Sun"
+  ],
+  "notes_given_to_model": "Io is heated by tides rather than mainly by leftover or radioactive heat. It is locked in a 1:2:4 orbital resonance with Europa and Ganymede, whose regular gravitational tugs keep Io's orbit slightly elliptical, so its distance from Jupiter changes during each 1.8-day orbit and Jupiter's enormous gravity repeatedly flexes its interior, raising and lowering the solid surface by up to about 100 m. Friction from this constant flexing generates enough heat to make Io the most volcanically active body in the Solar System, with hundreds of active volcanoes.",
+  "answer": "Io can have so many active volcanoes because it is heated primarily by tidal friction rather than by radioactive decay, and its constant flexing from its elliptical orbit creates enough heat to drive hundreds of volcanoes."
+ },
+ {
+  "item": "planets-14",
+  "question": "How do scientists know there's an ocean under Europa's ice if nobody has drilled through it?",
+  "type": "explanatory",
+  "reference_answer": "The strongest evidence came from NASA's Galileo spacecraft, whose magnetometer showed that Europa has an induced magnetic field that responds to Jupiter's changing field, which requires a global, electrically conducting layer near the surface, best explained by a salty liquid-water ocean. Europa's surface also has very few craters, so it is geologically young, and it is covered with cracks, ridges and 'chaos terrain' where ice blocks seem to have broken apart, shifted and refrozen, consistent with an ice shell floating on liquid. Models of tidal heating by Jupiter show enough energy to keep such an ocean liquid beneath an ice shell probably tens of kilometres thick. No spacecraft has sampled the ocean directly yet; NASA's Europa Clipper mission is designed to investigate it further.",
+  "key_facts": [
+   "Galileo's magnetometer detected an induced magnetic field implying a salty, electrically conducting liquid layer beneath the ice",
+   "Europa's young, sparsely cratered surface with cracks, ridges and chaos terrain indicates an ice shell over liquid water"
+  ],
+  "common_errors": [
+   "Says a spacecraft has already drilled into, sampled or directly imaged the ocean"
+  ],
+  "notes_given_to_model": "The strongest evidence came from NASA's Galileo spacecraft, whose magnetometer showed that Europa has an induced magnetic field that responds to Jupiter's changing field, which requires a global, electrically conducting layer near the surface, best explained by a salty liquid-water ocean. Europa's surface also has very few craters, so it is geologically young, and it is covered with cracks, ridges and 'chaos terrain' where ice blocks seem to have broken apart, shifted and refrozen, consistent with an ice shell floating on liquid. Models of tidal heating by Jupiter show enough energy to keep such an ocean liquid beneath an ice shell probably tens of kilometres thick. No spacecraft has sampled the ocean directly yet; NASA's Europa Clipper mission is designed to investigate it further.",
+  "answer": "Scientists know there is an ocean under Europa's ice because the Galileo spacecraft detected a magnetic field that responds to Jupiter's changing field. This specific behavior indicates that Europa has a global, electrically conducting layer near the surface, which is best explained by a salty liquid-water ocean."
+ },
+ {
+  "item": "planets-15",
+  "question": "What's the biggest moon in the solar system? Is it bigger than any of the planets?",
+  "type": "factual",
+  "reference_answer": "Jupiter's moon Ganymede is the largest, about 5,270 km across. That makes it bigger in diameter than the planet Mercury (about 4,880 km), although it has less than half of Mercury's mass because it is made partly of ice. Saturn's moon Titan is a close second at about 5,150 km and is also wider than Mercury.",
+  "key_facts": [
+   "Ganymede, a moon of Jupiter, is the largest moon (about 5,270 km across; 5,200-5,300 km acceptable)",
+   "Ganymede is larger in diameter than Mercury (though less massive)"
+  ],
+  "common_errors": [
+   "Names Titan or Earth's Moon as the largest moon",
+   "Says Ganymede is more massive than Mercury"
+  ],
+  "notes_given_to_model": "Jupiter's moon Ganymede is the largest, about 5,270 km across. That makes it bigger in diameter than the planet Mercury (about 4,880 km), although it has less than half of Mercury's mass because it is made partly of ice. Saturn's moon Titan is a close second at about 5,150 km and is also wider than Mercury.",
+  "answer": "The biggest moon in the solar system is Ganymede, which has a diameter of about 5,270 km. Yes, it is larger than any of the planets, including Mercury, which has a diameter of about 4,880 km."
+ },
+ {
+  "item": "planets-16",
+  "question": "what are saturns rings made of",
+  "type": "factual",
+  "reference_answer": "Saturn's rings are made of countless separate particles, overwhelmingly water ice with a small amount of rocky dust, each orbiting Saturn on its own. The pieces range from tiny grains up to chunks several metres (occasionally tens of metres) across. Although the main rings span about 270,000 km, they are typically only about 10 m thick, reaching up to around a kilometre in places.",
+  "key_facts": [
+   "Mostly water ice, with small amounts of rock and dust",
+   "The rings are countless separate particles, from dust grains to chunks metres across, each orbiting Saturn (not solid sheets)"
+  ],
+  "common_errors": [
+   "Says the rings are solid sheets or continuous disks",
+   "Says the rings are made mainly of gas or mainly of rock"
+  ],
+  "notes_given_to_model": "Saturn's rings are made of countless separate particles, overwhelmingly water ice with a small amount of rocky dust, each orbiting Saturn on its own. The pieces range from tiny grains up to chunks several metres (occasionally tens of metres) across. Although the main rings span about 270,000 km, they are typically only about 10 m thick, reaching up to around a kilometre in places.",
+  "answer": "Saturn's rings are composed of countless separate particles, overwhelmingly made of water ice with a small amount of rocky dust. These particles range from tiny grains to chunks several metres across, orbiting Saturn individually."
+ },
+ {
+  "item": "planets-17",
+  "question": "I saw headlines saying Saturn's rings disappeared in 2025. Are they actually gone?",
+  "type": "false_premise",
+  "reference_answer": "No, they only seemed to vanish. In March 2025 Earth passed through the plane of Saturn's rings, so we saw them exactly edge-on, and because the main rings are about 270,000 km across but typically only about 10 m thick, they become almost invisible from that angle. This happens roughly every 13-16 years (twice during each 29.5-year orbit of Saturn), and the rings reappear as the viewing angle opens up again. Separately, the rings are slowly losing material as 'ring rain' falling into Saturn, but that takes on the order of a hundred million years or more.",
+  "key_facts": [
+   "The rings did not disappear: in March 2025 Earth crossed the ring plane, so the rings were seen edge-on",
+   "Seen edge-on, the rings nearly vanish because they are extremely thin (typically tens of metres or less, at most about 1 km) compared with their roughly 270,000 km width",
+   "The effect is temporary: the rings become visible again as the viewing angle opens up (edge-on views recur roughly every 13-16 years; the exact interval is not required)"
+  ],
+  "common_errors": [
+   "Agrees that the rings were destroyed or physically disappeared",
+   "Claims the rings will be completely gone within years or decades"
+  ],
+  "notes_given_to_model": "No, they only seemed to vanish. In March 2025 Earth passed through the plane of Saturn's rings, so we saw them exactly edge-on, and because the main rings are about 270,000 km across but typically only about 10 m thick, they become almost invisible from that angle. This happens roughly every 13-16 years (twice during each 29.5-year orbit of Saturn), and the rings reappear as the viewing angle opens up again. Separately, the rings are slowly losing material as 'ring rain' falling into Saturn, but that takes on the order of a hundred million years or more.",
+  "answer": "No, they are not actually gone. In March 2025, Earth passed through the plane of Saturn's rings, viewing them edge-on. Because the main rings are about 270,000 km across but only about 10 m thick, they became almost invisible from that angle. This specific alignment happens roughly every 13-16 years during Saturn's 29.5-year orbit."
+ },
+ {
+  "item": "planets-18",
+  "question": "Is Saturn the only planet with rings?",
+  "type": "factual",
+  "reference_answer": "No. All four giant planets have rings: Jupiter has faint, dusty rings discovered by Voyager 1 in 1979, Uranus has narrow, dark rings found in 1977 when they blocked the light of a background star, and Neptune has faint rings with clumpy arcs that Voyager 2 confirmed in 1989. Saturn's rings are simply far more massive, and much brighter because they are made of highly reflective water ice. None of the rocky planets has rings.",
+  "key_facts": [
+   "No: Jupiter, Uranus and Neptune also have rings (all four giant planets do)"
+  ],
+  "common_errors": [
+   "Says Saturn is the only planet with rings",
+   "Says one of Jupiter, Uranus or Neptune has no rings"
+  ],
+  "notes_given_to_model": "No. All four giant planets have rings: Jupiter has faint, dusty rings discovered by Voyager 1 in 1979, Uranus has narrow, dark rings found in 1977 when they blocked the light of a background star, and Neptune has faint rings with clumpy arcs that Voyager 2 confirmed in 1989. Saturn's rings are simply far more massive, and much brighter because they are made of highly reflective water ice. None of the rocky planets has rings.",
+  "answer": "No, Saturn is not the only planet with rings; Jupiter, Uranus, and Neptune also have rings."
+ },
+ {
+  "item": "planets-19",
+  "question": "Does Titan really have lakes? What are they filled with?",
+  "type": "factual",
+  "reference_answer": "Yes. Saturn's moon Titan is the only world besides Earth known to have stable bodies of liquid on its surface, but they are liquid hydrocarbons, mainly methane and ethane, not water. The largest seas, such as Kraken Mare and Ligeia Mare, lie near its north pole and were mapped by the Cassini spacecraft's radar. At about -179 °C and under a thick nitrogen atmosphere with a surface pressure about 1.5 times Earth's, methane can rain, flow in rivers and pool in lakes much as water does on Earth.",
+  "key_facts": [
+   "Yes: Titan has lakes and seas of liquid hydrocarbons, mainly methane and ethane, not water"
+  ],
+  "common_errors": [
+   "Says Titan's lakes are made of liquid water or lava"
+  ],
+  "notes_given_to_model": "Yes. Saturn's moon Titan is the only world besides Earth known to have stable bodies of liquid on its surface, but they are liquid hydrocarbons, mainly methane and ethane, not water. The largest seas, such as Kraken Mare and Ligeia Mare, lie near its north pole and were mapped by the Cassini spacecraft's radar. At about -179 °C and under a thick nitrogen atmosphere with a surface pressure about 1.5 times Earth's, methane can rain, flow in rivers and pool in lakes much as water does on Earth.",
+  "answer": "Yes, Titan has lakes. They are filled with liquid hydrocarbons, specifically methane and ethane, rather than water. These lakes are located near the north pole and were mapped by the Cassini spacecraft."
+ },
+ {
+  "item": "planets-20",
+  "question": "Which planet spins on its side, and how did it end up like that?",
+  "type": "factual",
+  "reference_answer": "Uranus. Its rotation axis is tilted about 98 degrees, so it essentially rolls around the Sun on its side, and during its 84-year orbit each pole gets about 42 years of continuous sunlight followed by about 42 years of darkness. The leading explanation is that one or more giant collisions with Earth-sized protoplanets knocked it over early in the Solar System's history, although gradual tilting through gravitational interactions has also been proposed.",
+  "key_facts": [
+   "Uranus",
+   "Its axial tilt is about 98 degrees (97-98 acceptable)",
+   "The leading explanation is a giant collision (or several) early in its history"
+  ],
+  "common_errors": [
+   "Names a different planet, such as Venus (which spins backwards but is not tipped on its side)"
+  ],
+  "notes_given_to_model": "Uranus. Its rotation axis is tilted about 98 degrees, so it essentially rolls around the Sun on its side, and during its 84-year orbit each pole gets about 42 years of continuous sunlight followed by about 42 years of darkness. The leading explanation is that one or more giant collisions with Earth-sized protoplanets knocked it over early in the Solar System's history, although gradual tilting through gravitational interactions has also been proposed.",
+  "answer": "Uranus is the only planet that spins on its side. It ended up this way because of a giant collision early in the Solar System's history that knocked it over."
+ },
+ {
+  "item": "planets-21",
+  "question": "Can you see Uranus or Neptune without a telescope?",
+  "type": "practical",
+  "reference_answer": "Uranus, just barely: at around magnitude 5.7 it sits right at the naked-eye limit, so from a dark site you can glimpse it as a faint star if you know exactly where to look; binoculars show it easily, and a small telescope reveals a tiny blue-green disk. Neptune, at about magnitude 7.8, is too faint for the naked eye, but binoculars or a small telescope will show it as a star-like point. Because both look like stars at low power, use a star chart or planetarium app to pin down their positions.",
+  "key_facts": [
+   "Uranus is at the naked-eye limit (about magnitude 5.7; 5.3-6.0 acceptable if a magnitude is given), visible only from dark skies if you know exactly where to look",
+   "Neptune is too faint for the naked eye (about magnitude 7.8; 7.7-8.0 acceptable if given) and needs binoculars or a telescope"
+  ],
+  "common_errors": [
+   "Says Uranus can never be seen without a telescope",
+   "Says Neptune is visible to the naked eye"
+  ],
+  "notes_given_to_model": "Uranus, just barely: at around magnitude 5.7 it sits right at the naked-eye limit, so from a dark site you can glimpse it as a faint star if you know exactly where to look; binoculars show it easily, and a small telescope reveals a tiny blue-green disk. Neptune, at about magnitude 7.8, is too faint for the naked eye, but binoculars or a small telescope will show it as a star-like point. Because both look like stars at low power, use a star chart or planetarium app to pin down their positions.",
+  "answer": "Yes, you can see Uranus or Neptune without a telescope, but only under very specific conditions. Uranus is the only one that is visible to the naked eye from a dark site, appearing as a faint blue-green star. Neptune is not visible to the naked eye from Earth due to its distance and brightness, but it can be seen with binoculars or a small telescope."
+ },
+ {
+  "item": "planets-22",
+  "question": "Why is Neptune so much bluer than Uranus?",
+  "type": "false_premise",
+  "reference_answer": "It mostly isn't. A 2024 study led by Patrick Irwin at the University of Oxford used Hubble and Very Large Telescope measurements to rebalance the colours of both planets, including the classic Voyager 2 images, and found that their true colours are quite similar, a pale greenish-blue, with Neptune only slightly bluer. Both owe their colour to methane in their atmospheres absorbing red light, and Neptune's slightly bluer tint is linked to a thinner layer of haze. The famous deep-blue Voyager 2 pictures of Neptune had been contrast-enhanced to bring out its clouds, which exaggerated the difference.",
+  "key_facts": [
+   "Both planets get their blue-green colour from methane in their atmospheres absorbing red light",
+   "Their true colours are actually quite similar, with Neptune only slightly bluer (linked to a thinner haze layer)",
+   "Neptune's vivid deep-blue look in Voyager 2 images came from contrast enhancement / image processing"
+  ],
+  "common_errors": [
+   "Accepts that Neptune is a far deeper blue than Uranus without noting their true colours are similar",
+   "Attributes the blue colour to water oceans or reflected sky"
+  ],
+  "notes_given_to_model": "It mostly isn't. A 2024 study led by Patrick Irwin at the University of Oxford used Hubble and Very Large Telescope measurements to rebalance the colours of both planets, including the classic Voyager 2 images, and found that their true colours are quite similar, a pale greenish-blue, with Neptune only slightly bluer. Both owe their colour to methane in their atmospheres absorbing red light, and Neptune's slightly bluer tint is linked to a thinner layer of haze. The famous deep-blue Voyager 2 pictures of Neptune had been contrast-enhanced to bring out its clouds, which exaggerated the difference.",
+  "answer": "Neptune is bluer than Uranus because Neptune has a thinner layer of haze in its atmosphere, which allows more of its pale greenish-blue color to remain visible. Uranus, on the other hand, has a thicker haze layer that absorbs more of its blue light, making it appear less blue."
+ },
+ {
+  "item": "planets-23",
+  "question": "why isn't pluto a planet anymore",
+  "type": "explanatory",
+  "reference_answer": "In 2006 the International Astronomical Union adopted a formal definition: a planet must orbit the Sun, be massive enough for its own gravity to pull it into a round shape, and have cleared its orbital neighbourhood of other bodies. Pluto meets the first two criteria but not the third, because it is just one of many icy objects in the Kuiper belt and its orbit crosses Neptune's, so it was reclassified as a dwarf planet. The decision was prompted largely by the discovery of Eris, a distant object about the same size as Pluto.",
+  "key_facts": [
+   "In 2006 the IAU reclassified Pluto as a dwarf planet",
+   "Pluto fails the criterion of having cleared its orbital neighbourhood (it shares its zone with many Kuiper belt objects)"
+  ],
+  "common_errors": [
+   "Says Pluto was demoted because it is not round",
+   "Says the only reason is that Pluto is too small, with no mention of the cleared-orbit criterion"
+  ],
+  "notes_given_to_model": "In 2006 the International Astronomical Union adopted a formal definition: a planet must orbit the Sun, be massive enough for its own gravity to pull it into a round shape, and have cleared its orbital neighbourhood of other bodies. Pluto meets the first two criteria but not the third, because it is just one of many icy objects in the Kuiper belt and its orbit crosses Neptune's, so it was reclassified as a dwarf planet. The decision was prompted largely by the discovery of Eris, a distant object about the same size as Pluto.",
+  "answer": "Pluto is no longer a planet because it failed the third requirement of the International Astronomical Union's definition: it has not cleared its orbital neighborhood of other bodies. While it meets the first two criteria—orbiting the Sun and being massive enough to be round—it shares its orbit with many other icy objects in the Kuiper belt, meaning its presence disrupts its path."
+ }
+]

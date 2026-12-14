@@ -1,0 +1,26 @@
+# mlx_lm.lora -c lora_v2.yaml   v2 QLoRA on the 4-bit base, on the 8 GB M3 (Colab's free GPU ran out)
+model: mlx-community/Qwen3.5-2B-4bit
+train: true
+data: data/sft_v2c   # 200 ephemeris-checked sky examples + 200 replayed v2 examples
+fine_tune_type: lora
+num_layers: 8             # top 8 of 24 blocks: what fits in 8 GB at 512 tokens
+batch_size: 1
+iters: 400
+learning_rate: 1.0e-4
+lr_schedule:
+  name: cosine_decay
+  warmup: 0   # continues from a trained adapter
+  arguments: [3.0e-5, 400, 1.0e-6]
+mask_prompt: true         # loss only on the answer tokens
+grad_checkpoint: true
+max_seq_length: 512
+steps_per_report: 20
+steps_per_eval: 200
+val_batches: 25
+save_every: 100
+adapter_path: adapters/astro-v2c
+seed: 0
+lora_parameters:
+  rank: 16
+  scale: 10.0
+  dropout: 0.05

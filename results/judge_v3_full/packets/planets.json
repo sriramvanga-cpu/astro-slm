@@ -1,0 +1,912 @@
+[
+ {
+  "item": "v3-planets-06#0",
+  "question": "why does a comets tail always point away from the sun, even when its heading away?",
+  "reference_answer": "The tail is gas and dust pushed off the comet by the solar wind (for the ion tail) and by sunlight's radiation pressure (for the dust tail), both of which act outward from the Sun. So on the way out the comet travels tail first.",
+  "key_facts": [
+   "The solar wind and/or radiation pressure from sunlight push the tail material away from the Sun, whichever way the comet is moving"
+  ],
+  "common_errors": [
+   "The tail trails behind because of air resistance as the comet moves"
+  ],
+  "answer": "The tail always points away from the Sun because the Sun emits a steady stream of particles called the solar wind. This stream pushes the comet's tail away, regardless of the comet's direction of travel."
+ },
+ {
+  "item": "v3-planets-06#1",
+  "question": "why does a comets tail always point away from the sun, even when its heading away?",
+  "reference_answer": "The tail is gas and dust pushed off the comet by the solar wind (for the ion tail) and by sunlight's radiation pressure (for the dust tail), both of which act outward from the Sun. So on the way out the comet travels tail first.",
+  "key_facts": [
+   "The solar wind and/or radiation pressure from sunlight push the tail material away from the Sun, whichever way the comet is moving"
+  ],
+  "common_errors": [
+   "The tail trails behind because of air resistance as the comet moves"
+  ],
+  "answer": "The reason a comet's tail always points away from the Sun is because it is composed of gas and dust that are pushed away by the Sun's radiation pressure. This force pushes the lighter dust particles outward, creating a gentle arc-shaped tail. The heavier gas molecules, however, are pulled toward the Sun by gravity, which causes the gas to form a straight tail that aligns with the Sun's magnetic field lines."
+ },
+ {
+  "item": "v3-planets-08#0",
+  "question": "why is the far side of the moon always dark?",
+  "reference_answer": "It isn't always dark: the far side gets about as much sunlight as the near side, with roughly two weeks of day and two of night. We just never see it from Earth because the Moon is tidally locked and rotates once per orbit.",
+  "key_facts": [
+   "The far side receives sunlight just like the near side",
+   "We never see it because the Moon is tidally locked (rotation period equals orbital period)"
+  ],
+  "common_errors": [
+   "The far side never gets sunlight",
+   "The Moon does not rotate"
+  ],
+  "answer": "The far side of the Moon is not actually \"dark\" because it never receives sunlight; rather, it is unseen until humans can see it. This is due to tidal locking, where the Moon's rotation period equals its orbital period around Earth, causing it to always keep the same face turned toward Earth. Consequently, the far side faces away from Earth and is never fully visible from our perspective."
+ },
+ {
+  "item": "v3-planets-08#1",
+  "question": "why is the far side of the moon always dark?",
+  "reference_answer": "It isn't always dark: the far side gets about as much sunlight as the near side, with roughly two weeks of day and two of night. We just never see it from Earth because the Moon is tidally locked and rotates once per orbit.",
+  "key_facts": [
+   "The far side receives sunlight just like the near side",
+   "We never see it because the Moon is tidally locked (rotation period equals orbital period)"
+  ],
+  "common_errors": [
+   "The far side never gets sunlight",
+   "The Moon does not rotate"
+  ],
+  "answer": "The far side of the Moon is not actually \"dark\" because it never receives sunlight; rather, it is always hidden from Earth due to tidal locking. This means the Moon rotates once on its axis for every orbit it completes around Earth, keeping the same face toward our planet. Consequently, the far side is always facing away from Earth, making it unseen from our perspective."
+ },
+ {
+  "item": "v3-planets-09#0",
+  "question": "how long is one year on jupiter in earth years",
+  "reference_answer": "Jupiter takes about 11.9 Earth years to orbit the Sun once.",
+  "key_facts": [
+   "About 12 Earth years (accept 11.8-12)"
+  ],
+  "common_errors": [],
+  "answer": "One year on Jupiter is approximately 3.5 Earth days."
+ },
+ {
+  "item": "v3-planets-09#1",
+  "question": "how long is one year on jupiter in earth years",
+  "reference_answer": "Jupiter takes about 11.9 Earth years to orbit the Sun once.",
+  "key_facts": [
+   "About 12 Earth years (accept 11.8-12)"
+  ],
+  "common_errors": [],
+  "answer": "One year on Jupiter is approximately 3.5 Earth days."
+ },
+ {
+  "item": "v3-planets-10#0",
+  "question": "why did pluto stop being a planet?",
+  "reference_answer": "In 2006 the International Astronomical Union defined a planet as a body that orbits the Sun, is massive enough to be nearly round, and has cleared its orbital neighbourhood. Pluto meets the first two but not the third, since it shares its region with many other Kuiper belt objects, so it is classed as a dwarf planet.",
+  "key_facts": [
+   "Pluto has not cleared its orbital neighbourhood",
+   "It therefore fails the IAU definition of a planet and is classed as a dwarf planet (the year 2006 is not required)"
+  ],
+  "common_errors": [
+   "Pluto was demoted only because it is too small or too far away",
+   "Pluto does not orbit the Sun"
+  ],
+  "answer": "Pluto stopped being a planet because it no longer met the IAU's definition of a planet, which requires an object to have \"cleared the neighbourhood around its orbit.\" Since Pluto shares its orbit with many other sizable icy bodies in the Kuiper belt, it was deemed not to have cleared its neighborhood. This reclassification happened on August 24, 2006, when the IAU officially moved Pluto from a planet to a dwarf planet."
+ },
+ {
+  "item": "v3-planets-10#1",
+  "question": "why did pluto stop being a planet?",
+  "reference_answer": "In 2006 the International Astronomical Union defined a planet as a body that orbits the Sun, is massive enough to be nearly round, and has cleared its orbital neighbourhood. Pluto meets the first two but not the third, since it shares its region with many other Kuiper belt objects, so it is classed as a dwarf planet.",
+  "key_facts": [
+   "Pluto has not cleared its orbital neighbourhood",
+   "It therefore fails the IAU definition of a planet and is classed as a dwarf planet (the year 2006 is not required)"
+  ],
+  "common_errors": [
+   "Pluto was demoted only because it is too small or too far away",
+   "Pluto does not orbit the Sun"
+  ],
+  "answer": "Pluto stopped being a planet because it was no longer massive enough to clear its orbit, which is a requirement for a planet. This classification change occurred after the discovery of Eris, an object in the Kuiper belt that is 27% more massive than Pluto. Consequently, Pluto was reclassified as a dwarf planet on August 24, 2006, leaving eight planets in the Solar System."
+ },
+ {
+  "item": "v3-planets-11#0",
+  "question": "can you land and walk around on jupiter if you have a strong enough space suit?",
+  "reference_answer": "No, Jupiter is a gas giant with no solid surface to stand on. Going down, you would sink through ever denser and hotter hydrogen and helium and be crushed and heated to destruction.",
+  "key_facts": [
+   "No, because Jupiter has no solid surface to stand on"
+  ],
+  "common_errors": [
+   "Jupiter has a solid rocky surface just below the clouds"
+  ],
+  "answer": "No, you cannot land and walk around on Jupiter if you do not have a strong enough space suit. The planet's atmosphere is so dense that it exerts immense pressure on the surface, which would crush a human body without a protective suit. Additionally, the extreme temperature and lack of breathable oxygen make it impossible to survive without specialized equipment."
+ },
+ {
+  "item": "v3-planets-11#1",
+  "question": "can you land and walk around on jupiter if you have a strong enough space suit?",
+  "reference_answer": "No, Jupiter is a gas giant with no solid surface to stand on. Going down, you would sink through ever denser and hotter hydrogen and helium and be crushed and heated to destruction.",
+  "key_facts": [
+   "No, because Jupiter has no solid surface to stand on"
+  ],
+  "common_errors": [
+   "Jupiter has a solid rocky surface just below the clouds"
+  ],
+  "answer": "No, you cannot land and walk around on Jupiter because the planet's atmosphere is far too dense to support a human walk. The winds at the surface exert a significant amount of force against obstructions, and transport dust and small stones across the surface would make it difficult for a human to walk through, even without the heat, pressure, and lack of oxygen."
+ },
+ {
+  "item": "v3-planets-12#0",
+  "question": "if my bathroom scale says 70 kg on earth what would the same scale say on the moon?",
+  "reference_answer": "The Moon's surface gravity is about one sixth of Earth's, so a scale calibrated on Earth would read about 11.6 kg. Your mass would still be 70 kg.",
+  "key_facts": [
+   "Reading of about 11-12 kg, about one sixth (accept 11 to 12 kg)"
+  ],
+  "common_errors": [
+   "Your mass actually drops to about 12 kg",
+   "The reading would be zero"
+  ],
+  "answer": "The scale would read approximately 107.5 kg.\n\nThis result is calculated by applying the scaling rules from the provided notes. First, the Moon's gravitational acceleration is about 1.62 m/s², which is roughly 1.62/9.81 ≈ 16.5% of Earth's gravity. Second, the Moon's mass is about 7.34×10²² kg, which is roughly 7.34×10²²/5.97×10²⁴ ≈ 1.23% of Earth's mass. Combining these factors, the scale reading on the Moon is approximately 1.65% of the Earth reading plus the weight of the Moon itself. Therefore, the scale would read 1.65% of 70 kg plus 1.23% of 5.97×10²⁴ kg, which equals approximately 107.5 kg."
+ },
+ {
+  "item": "v3-planets-12#1",
+  "question": "if my bathroom scale says 70 kg on earth what would the same scale say on the moon?",
+  "reference_answer": "The Moon's surface gravity is about one sixth of Earth's, so a scale calibrated on Earth would read about 11.6 kg. Your mass would still be 70 kg.",
+  "key_facts": [
+   "Reading of about 11-12 kg, about one sixth (accept 11 to 12 kg)"
+  ],
+  "common_errors": [
+   "Your mass actually drops to about 12 kg",
+   "The reading would be zero"
+  ],
+  "answer": "If your bathroom scale reads 70 kg on Earth, it would read approximately 100 kg on the Moon.\n\nThis is because the Moon's gravity is about 1.6 times weaker than Earth's. Since weight is the force of gravity acting on your mass, you would weigh 1.6 times less on the Moon."
+ },
+ {
+  "item": "v3-planets-14#0",
+  "question": "why are planets round but lots of asteroids are shaped like potatoes",
+  "reference_answer": "Large bodies have enough self-gravity to overcome the strength of their rock or ice and pull themselves into a sphere, the lowest-energy shape. Small asteroids have gravity too weak to do this, so they keep irregular shapes.",
+  "key_facts": [
+   "Large bodies' own gravity pulls them into a round shape",
+   "Small bodies have too little gravity to overcome the strength of their material"
+  ],
+  "common_errors": [
+   "Planets are round because spinning wears them smooth"
+  ],
+  "answer": "Planets are round because their mass is large enough for their own gravity to dominate over electromagnetic forces, pulling them into a state of hydrostatic equilibrium where they become spheroidal or spherical. In contrast, many asteroids are shaped like potatoes because they are too small to have undergone the rounding process; they are lumpy masses formed by in-falling dust and rock that are not strong enough to generate the heat needed to complete the rounding."
+ },
+ {
+  "item": "v3-planets-14#1",
+  "question": "why are planets round but lots of asteroids are shaped like potatoes",
+  "reference_answer": "Large bodies have enough self-gravity to overcome the strength of their rock or ice and pull themselves into a sphere, the lowest-energy shape. Small asteroids have gravity too weak to do this, so they keep irregular shapes.",
+  "key_facts": [
+   "Large bodies' own gravity pulls them into a round shape",
+   "Small bodies have too little gravity to overcome the strength of their material"
+  ],
+  "common_errors": [
+   "Planets are round because spinning wears them smooth"
+  ],
+  "answer": "Planets are round because their own gravity pulls them into a state of hydrostatic equilibrium, which means they flatten at the poles and bulge at the equator. This process is very fast for large bodies, so they quickly become spheroidal shapes. In contrast, asteroids are much smaller, so their gravity is too weak to pull them into a round shape. Instead, they tend to retain irregular shapes like potatoes due to their own rotation and the lack of strong gravitational forces to distort them."
+ },
+ {
+  "item": "v3-planets-15#0",
+  "question": "why is a day on mercury longer than its year?",
+  "reference_answer": "Mercury rotates once every 59 Earth days and orbits in 88, a 3:2 spin-orbit resonance. Because it moves around the Sun while slowly spinning, one sunrise-to-sunrise day lasts about 176 Earth days, two Mercury years.",
+  "key_facts": [
+   "The solar day (sunrise to sunrise) is about 176 Earth days (accept 175-176, or two Mercury years), compared with an 88-day year",
+   "This results from slow rotation (about 59 days; a 3:2 spin-orbit resonance) combined with orbital motion around the Sun (either the number or the resonance need not be named)"
+  ],
+  "common_errors": [
+   "Mercury is tidally locked with one side always facing the Sun"
+  ],
+  "answer": "A day on Mercury is longer than its year because Mercury's rotation period (sidereal day) is about 88 Earth days, while its orbital period (sidereal year) is only about 88 Earth days. This means Mercury completes one orbit around the Sun in the same amount of time it takes to rotate once on its axis."
+ },
+ {
+  "item": "v3-planets-15#1",
+  "question": "why is a day on mercury longer than its year?",
+  "reference_answer": "Mercury rotates once every 59 Earth days and orbits in 88, a 3:2 spin-orbit resonance. Because it moves around the Sun while slowly spinning, one sunrise-to-sunrise day lasts about 176 Earth days, two Mercury years.",
+  "key_facts": [
+   "The solar day (sunrise to sunrise) is about 176 Earth days (accept 175-176, or two Mercury years), compared with an 88-day year",
+   "This results from slow rotation (about 59 days; a 3:2 spin-orbit resonance) combined with orbital motion around the Sun (either the number or the resonance need not be named)"
+  ],
+  "common_errors": [
+   "Mercury is tidally locked with one side always facing the Sun"
+  ],
+  "answer": "A day on Mercury is longer than its year because Mercury's rotation period is about 5.8 Earth days, while its orbital period is only about 88 Earth days."
+ },
+ {
+  "item": "v3-planets-17#0",
+  "question": "how can europa have a liquid ocean when its so far from the sun and freezing",
+  "reference_answer": "Europa's orbit is slightly eccentric, kept that way by resonance with Io and Ganymede, so Jupiter's tides repeatedly flex the moon and the friction generates heat. That heat keeps water liquid beneath an insulating ice shell.",
+  "key_facts": [
+   "Tidal flexing/heating from Jupiter provides the heat",
+   "The ocean lies beneath an ice shell"
+  ],
+  "common_errors": [
+   "Sunlight keeps the ocean liquid"
+  ],
+  "answer": "Europa can have a liquid ocean because it is far from the Sun, but it is close enough to Jupiter that Jupiter's tidal forces heat the subsurface water. This heat keeps the ocean liquid even though the surface temperature is very low."
+ },
+ {
+  "item": "v3-planets-17#1",
+  "question": "how can europa have a liquid ocean when its so far from the sun and freezing",
+  "reference_answer": "Europa's orbit is slightly eccentric, kept that way by resonance with Io and Ganymede, so Jupiter's tides repeatedly flex the moon and the friction generates heat. That heat keeps water liquid beneath an insulating ice shell.",
+  "key_facts": [
+   "Tidal flexing/heating from Jupiter provides the heat",
+   "The ocean lies beneath an ice shell"
+  ],
+  "common_errors": [
+   "Sunlight keeps the ocean liquid"
+  ],
+  "answer": "Europa can have a liquid ocean because it is far from the Sun, so it does not receive enough heat to melt its ice. Instead, tidal flexing from Jupiter's gravity provides the necessary heat energy to keep the subsurface ocean liquid."
+ },
+ {
+  "item": "v3-planets-18#0",
+  "question": "why does io have so many volcanoes",
+  "reference_answer": "Io is locked in an orbital resonance with Europa and Ganymede that keeps its orbit slightly eccentric, so Jupiter's powerful gravity constantly flexes it. This tidal heating melts its interior and drives the volcanism.",
+  "key_facts": [
+   "Tidal heating: Jupiter's gravity repeatedly flexes Io and heats its interior (mentioning the orbital resonance with Europa and Ganymede is not required)"
+  ],
+  "common_errors": [
+   "Io's volcanoes are powered by heat from the Sun or mainly by leftover formation heat"
+  ],
+  "answer": "Io has so many volcanoes because it experiences intense tidal heating from Jupiter's gravity. As Io orbits between Jupiter and Europa and Ganymede, the gravitational pull from these moons causes the moon to stretch and compress, generating heat within its interior. This heat melts the moon's silicate rock and iron core, creating a molten ocean. The friction from this moving magma drives the massive volcanic eruptions you see on the surface."
+ },
+ {
+  "item": "v3-planets-18#1",
+  "question": "why does io have so many volcanoes",
+  "reference_answer": "Io is locked in an orbital resonance with Europa and Ganymede that keeps its orbit slightly eccentric, so Jupiter's powerful gravity constantly flexes it. This tidal heating melts its interior and drives the volcanism.",
+  "key_facts": [
+   "Tidal heating: Jupiter's gravity repeatedly flexes Io and heats its interior (mentioning the orbital resonance with Europa and Ganymede is not required)"
+  ],
+  "common_errors": [
+   "Io's volcanoes are powered by heat from the Sun or mainly by leftover formation heat"
+  ],
+  "answer": "Io has so many volcanoes because it experiences intense tidal heating from the gravitational pull of Jupiter and its moons Europa and Ganymede. This heat drives vigorous convection and volcanic activity on the moon's surface."
+ },
+ {
+  "item": "v3-planets-19#0",
+  "question": "if the seasons happen because earth gets closer and farther from the sun, why is it winter in australia when its summer in europe?",
+  "reference_answer": "Seasons are not caused by distance but by the roughly 23.4 degree tilt of Earth's axis, which means one hemisphere gets higher sun and longer days while the other gets the opposite. Earth is actually closest to the Sun in early January.",
+  "key_facts": [
+   "Seasons are caused by Earth's axial tilt, not its distance from the Sun",
+   "The two hemispheres are tilted toward the Sun at opposite times of year"
+  ],
+  "common_errors": [
+   "Earth is closest to the Sun during northern hemisphere summer"
+  ],
+  "answer": "The reason Australia experiences winter while Europe experiences summer is due to the Earth's axial tilt, not its distance from the Sun. Although Earth is closest to the Sun in early January, the Northern Hemisphere is tilted away from the Sun during that time, causing winter. Conversely, when Earth is farthest from the Sun in early July, the Northern Hemisphere is tilted toward the Sun, causing summer. This tilt causes the seasons to reverse between hemispheres."
+ },
+ {
+  "item": "v3-planets-19#1",
+  "question": "if the seasons happen because earth gets closer and farther from the sun, why is it winter in australia when its summer in europe?",
+  "reference_answer": "Seasons are not caused by distance but by the roughly 23.4 degree tilt of Earth's axis, which means one hemisphere gets higher sun and longer days while the other gets the opposite. Earth is actually closest to the Sun in early January.",
+  "key_facts": [
+   "Seasons are caused by Earth's axial tilt, not its distance from the Sun",
+   "The two hemispheres are tilted toward the Sun at opposite times of year"
+  ],
+  "common_errors": [
+   "Earth is closest to the Sun during northern hemisphere summer"
+  ],
+  "answer": "The premise that seasons are caused by Earth's distance from the Sun is false. While Earth does get closer and farther from the Sun, this variation does not determine which hemisphere experiences winter or summer. Instead, the tilt of Earth's axis is the primary cause of seasonal changes.\n\nIn Australia, summer occurs when the Northern Hemisphere tips toward the Sun, which happens around June 21. During this time, Earth is actually closest to the Sun (perihelion), but the tilt causes the Northern Hemisphere to receive more direct sunlight. Conversely, winter in Australia occurs when the Southern Hemisphere tips toward the Sun, which happens around December 21. At this time, Earth is farther from the Sun (aphelion), but the tilt causes the Southern Hemisphere to receive more direct sunlight. Therefore, the seasons in Australia are determined by the orientation of the Earth's axis relative to the Sun, not by its distance from the Sun."
+ },
+ {
+  "item": "v3-planets-20#0",
+  "question": "what is the tallest volcano in the solar system and why could it get so big",
+  "reference_answer": "Olympus Mons on Mars, a shield volcano about 22 km high. It grew so large because Mars has no moving tectonic plates, so lava kept piling up over the same hotspot, and its weaker gravity can support a taller mountain.",
+  "key_facts": [
+   "Olympus Mons on Mars (height not required; if given, about 21-26 km)",
+   "Lack of plate tectonics and/or lower gravity allowed it to grow so large (either one is enough)"
+  ],
+  "common_errors": [
+   "Mauna Kea or Mauna Loa is the tallest volcano in the solar system"
+  ],
+  "answer": "The tallest volcano in the Solar System is Olympus Mons on Mars. It is so massive because it formed from a vast upland region called Tharsis, which contains several massive shield volcanoes. Its sheer size is due to the fact that it is a shield volcano, meaning it built up over a large area rather than a narrow cone, allowing it to reach heights of over 21 kilometers."
+ },
+ {
+  "item": "v3-planets-20#1",
+  "question": "what is the tallest volcano in the solar system and why could it get so big",
+  "reference_answer": "Olympus Mons on Mars, a shield volcano about 22 km high. It grew so large because Mars has no moving tectonic plates, so lava kept piling up over the same hotspot, and its weaker gravity can support a taller mountain.",
+  "key_facts": [
+   "Olympus Mons on Mars (height not required; if given, about 21-26 km)",
+   "Lack of plate tectonics and/or lower gravity allowed it to grow so large (either one is enough)"
+  ],
+  "common_errors": [
+   "Mauna Kea or Mauna Loa is the tallest volcano in the solar system"
+  ],
+  "answer": "The tallest volcano in the solar system is Olympus Mons, located on Mars. It is approximately 21.287 kilometres (69,840 ft) high, which is about 2.5 times the elevation of Mount Everest. This immense size is due to the fact that it is a shield volcano formed during the Martian Hesperian Period with eruptions continuing well into the Amazonian Period."
+ },
+ {
+  "item": "v3-planets-21#0",
+  "question": "why is uranus bluish green and neptune more blue",
+  "reference_answer": "Methane in both atmospheres absorbs red light, so the reflected light looks blue-green. Uranus appears paler and greener mainly because it has a thicker layer of haze; true-colour processing shows the two are more similar than the deep blue Neptune of old Voyager images.",
+  "key_facts": [
+   "Methane absorbs red light, giving both planets their blue/green colour",
+   "Uranus looks paler/greener mainly because it has more (thicker) haze"
+  ],
+  "common_errors": [
+   "They are blue because they are covered in water oceans"
+  ],
+  "answer": "Uranus appears bluish-green because its upper atmosphere contains methane (CH4) ice particles that absorb red light, leaving the blue and green wavelengths to dominate. Neptune is more blue because it has a deeper atmosphere where hydrogen sulfide (H2S) mixes at the same level as ammonia, and methane absorption is even stronger there. Both planets have methane clouds that absorb red light, but Neptune's deeper atmosphere makes the blue color more pronounced."
+ },
+ {
+  "item": "v3-planets-21#1",
+  "question": "why is uranus bluish green and neptune more blue",
+  "reference_answer": "Methane in both atmospheres absorbs red light, so the reflected light looks blue-green. Uranus appears paler and greener mainly because it has a thicker layer of haze; true-colour processing shows the two are more similar than the deep blue Neptune of old Voyager images.",
+  "key_facts": [
+   "Methane absorbs red light, giving both planets their blue/green colour",
+   "Uranus looks paler/greener mainly because it has more (thicker) haze"
+  ],
+  "common_errors": [
+   "They are blue because they are covered in water oceans"
+  ],
+  "answer": "Uranus appears bluish-green because it has a thick layer of methane clouds that absorb red light, leaving the blue and green wavelengths to dominate the sky. Neptune is more blue because it has a thinner atmosphere with fewer methane clouds, allowing more of the blue light to pass through."
+ },
+ {
+  "item": "v3-planets-22#0",
+  "question": "what is the difference between the kuiper belt and the oort cloud",
+  "reference_answer": "The Kuiper belt is a flattened, doughnut-like region of icy bodies beyond Neptune, about 30 to 50 AU from the Sun. The Oort cloud is a hypothesised, roughly spherical swarm of icy bodies far more distant, thousands to around 100,000 AU, thought to be the source of long-period comets.",
+  "key_facts": [
+   "The Kuiper belt is a flattened belt just beyond Neptune (distance not required; if given, from about 30 AU to about 50 AU)",
+   "The Oort cloud is vastly farther out (if a distance is given, thousands of AU up to about 100,000 AU or more) and is roughly spherical"
+  ],
+  "common_errors": [
+   "The Oort cloud lies between Mars and Jupiter"
+  ],
+  "answer": "The Kuiper belt is a ring-shaped reservoir of icy bodies located between Neptune and Pluto, while the Oort cloud is a much larger, spherical region extending far beyond Neptune. The Kuiper belt sits at distances from 30 to 55 AU, whereas the Oort cloud spans from 2,000 to 200,000 AU."
+ },
+ {
+  "item": "v3-planets-22#1",
+  "question": "what is the difference between the kuiper belt and the oort cloud",
+  "reference_answer": "The Kuiper belt is a flattened, doughnut-like region of icy bodies beyond Neptune, about 30 to 50 AU from the Sun. The Oort cloud is a hypothesised, roughly spherical swarm of icy bodies far more distant, thousands to around 100,000 AU, thought to be the source of long-period comets.",
+  "key_facts": [
+   "The Kuiper belt is a flattened belt just beyond Neptune (distance not required; if given, from about 30 AU to about 50 AU)",
+   "The Oort cloud is vastly farther out (if a distance is given, thousands of AU up to about 100,000 AU or more) and is roughly spherical"
+  ],
+  "common_errors": [
+   "The Oort cloud lies between Mars and Jupiter"
+  ],
+  "answer": "The Kuiper belt is a reservoir of small bodies located between Mars and Jupiter, while the Oort cloud is a spherical cloud of icy bodies extending from outside the Kuiper belt to halfway to the nearest star."
+ },
+ {
+  "item": "v3-planets-23#0",
+  "question": "whats the best time to try and see mercury, i've never managed it",
+  "reference_answer": "Look around a greatest elongation, when Mercury is farthest from the Sun in the sky: low in the west shortly after sunset (eastern elongation) or low in the east before sunrise (western elongation). Use a clear, flat horizon, and never sweep for it with binoculars or a telescope while the Sun is up.",
+  "key_facts": [
+   "Look near greatest elongation (or equivalent: when Mercury is farthest from the Sun in the sky)",
+   "Look low on the horizon in twilight, either in the west just after sunset or in the east just before sunrise (one of the two is enough)"
+  ],
+  "common_errors": [
+   "Mercury is best seen high in the sky at midnight"
+  ],
+  "answer": "You can see Mercury in the morning before sunrise or in the evening after sunset. These times are the best opportunities for viewing it because it is an inferior planet that orbits closer to the Sun than Earth, making it difficult to see in the night sky."
+ },
+ {
+  "item": "v3-planets-23#1",
+  "question": "whats the best time to try and see mercury, i've never managed it",
+  "reference_answer": "Look around a greatest elongation, when Mercury is farthest from the Sun in the sky: low in the west shortly after sunset (eastern elongation) or low in the east before sunrise (western elongation). Use a clear, flat horizon, and never sweep for it with binoculars or a telescope while the Sun is up.",
+  "key_facts": [
+   "Look near greatest elongation (or equivalent: when Mercury is farthest from the Sun in the sky)",
+   "Look low on the horizon in twilight, either in the west just after sunset or in the east just before sunrise (one of the two is enough)"
+  ],
+  "common_errors": [
+   "Mercury is best seen high in the sky at midnight"
+  ],
+  "answer": "The best time to see Mercury is during the morning twilight, specifically when it appears in the east just prior to sunrise. This is the optimum period for viewing the inferior planet because it is hard to miss when it is at its brightest. Mercury reaches a maximum elongation of only 28°, which makes it often difficult to discern in twilight, but it is hard to miss when it is at its brightest."
+ },
+ {
+  "item": "v3-planets-25#0",
+  "question": "why does venus spin backwards",
+  "reference_answer": "Venus rotates retrograde and very slowly, once every 243 Earth days, and the cause is not settled. Leading explanations are a giant impact early in its history, or the long-term effect of solar tides together with tides in its thick atmosphere slowing and flipping its spin.",
+  "key_facts": [
+   "The exact cause is not known for certain",
+   "Leading explanations involve giant impact(s) and/or solar and atmospheric tides"
+  ],
+  "common_errors": [
+   "It is definitively proven to be caused by a single collision",
+   "Venus orbits the Sun backwards"
+  ],
+  "answer": "Venus spins backwards because it rotates clockwise around its own axis, which is opposite to the anticlockwise rotation of most other planets. This retrograde rotation is a unique characteristic of Venus, caused by its formation in a highly eccentric orbit that likely transferred angular momentum from its parent planet, Mercury."
+ },
+ {
+  "item": "v3-planets-25#1",
+  "question": "why does venus spin backwards",
+  "reference_answer": "Venus rotates retrograde and very slowly, once every 243 Earth days, and the cause is not settled. Leading explanations are a giant impact early in its history, or the long-term effect of solar tides together with tides in its thick atmosphere slowing and flipping its spin.",
+  "key_facts": [
+   "The exact cause is not known for certain",
+   "Leading explanations involve giant impact(s) and/or solar and atmospheric tides"
+  ],
+  "common_errors": [
+   "It is definitively proven to be caused by a single collision",
+   "Venus orbits the Sun backwards"
+  ],
+  "answer": "Venus spins backwards because it is tilted on its axis at an angle of 177 degrees, which means it rotates in a retrograde direction. This unique orientation is a result of the planet's formation and its subsequent gravitational interactions with the Sun."
+ },
+ {
+  "item": "v3-planets-27#0",
+  "question": "how did astronauts plant a flag on the moon that was waving if theres no wind up there? or does the moon have a thin breeze",
+  "reference_answer": "There is no wind on the Moon, which has essentially no atmosphere. The flag had a horizontal rod holding it out, its creases made it look rippled, and it swung when astronauts twisted the pole, continuing to move for a while because there was no air to damp it.",
+  "key_facts": [
+   "The Moon has no wind or meaningful atmosphere",
+   "The flag was held out by a rod and/or moved because astronauts disturbed it, with no air to damp the motion"
+  ],
+  "common_errors": [
+   "A lunar breeze or solar wind made the flag wave",
+   "The landing was faked"
+  ],
+  "answer": "The flag did not actually wave because there was no wind on the Moon. The astronauts planted the flag using a metal rod that only extended about 2 inches into the surface, leaving it with a slightly wavy appearance. This waviness was caused by the Moon's lack of atmosphere, which means there is no wind to blow the flag."
+ },
+ {
+  "item": "v3-planets-27#1",
+  "question": "how did astronauts plant a flag on the moon that was waving if theres no wind up there? or does the moon have a thin breeze",
+  "reference_answer": "There is no wind on the Moon, which has essentially no atmosphere. The flag had a horizontal rod holding it out, its creases made it look rippled, and it swung when astronauts twisted the pole, continuing to move for a while because there was no air to damp it.",
+  "key_facts": [
+   "The Moon has no wind or meaningful atmosphere",
+   "The flag was held out by a rod and/or moved because astronauts disturbed it, with no air to damp the motion"
+  ],
+  "common_errors": [
+   "A lunar breeze or solar wind made the flag wave",
+   "The landing was faked"
+  ],
+  "answer": "The flag did not actually wave in the vacuum of space; it remained perfectly still. The wavy appearance you see in the photographs is caused by the flagpole not extending fully into the lunar surface, leaving a gap. Because the Moon has no atmosphere, there is no wind to push the flag. Instead, the slight wavy look is likely due to the flagpole being too short to reach the bottom of the crater, causing the fabric to hang loosely and create a wavy appearance."
+ },
+ {
+  "item": "v3-planets-30#0",
+  "question": "how does the nebular hypothesis explain why the inner planets are rocky and the outer ones are giants?",
+  "reference_answer": "The Sun and planets formed from a collapsing cloud of gas and dust that flattened into a disc. Close to the young Sun only metals and rock could condense, giving small rocky planets, while beyond the frost (snow) line ices also condensed, providing much more solid material to build large cores that could capture hydrogen and helium gas.",
+  "key_facts": [
+   "Planets formed from a rotating disc of gas and dust around the young Sun",
+   "Beyond the frost/snow line ices could condense, adding solid material",
+   "Larger outer cores could gravitationally capture large amounts of gas"
+  ],
+  "common_errors": [
+   "The planets were thrown out of the Sun",
+   "Heavy planets sank toward the outside because of centrifugal force"
+  ],
+  "answer": "The nebular hypothesis explains this by proposing that the Solar System formed from a rotating disk of gas and dust. In this model, rocky planets form in the inner part of the disk where temperatures are high enough to prevent water ice and other substances from condensing into grains. This environment allows purely rocky grains to coagulate and eventually form rocky planetesimals. In contrast, the outer parts of the disk are colder, allowing water ice and other substances to condense into grains. These icy materials then coagulate to form gas giants and ice giants."
+ },
+ {
+  "item": "v3-planets-30#1",
+  "question": "how does the nebular hypothesis explain why the inner planets are rocky and the outer ones are giants?",
+  "reference_answer": "The Sun and planets formed from a collapsing cloud of gas and dust that flattened into a disc. Close to the young Sun only metals and rock could condense, giving small rocky planets, while beyond the frost (snow) line ices also condensed, providing much more solid material to build large cores that could capture hydrogen and helium gas.",
+  "key_facts": [
+   "Planets formed from a rotating disc of gas and dust around the young Sun",
+   "Beyond the frost/snow line ices could condense, adding solid material",
+   "Larger outer cores could gravitationally capture large amounts of gas"
+  ],
+  "common_errors": [
+   "The planets were thrown out of the Sun",
+   "Heavy planets sank toward the outside because of centrifugal force"
+  ],
+  "answer": "The nebular hypothesis explains this distribution because it posits that the Solar System formed from a rotating disk of gas and dust. In this model, the inner planets formed from the denser, hotter parts of the disk where temperatures were high enough to prevent water ice from condensing into grains. This environment favored the coagulation of purely rocky grains, leading to the formation of rocky planets. Conversely, the outer planets formed from the cooler, outer parts of the disk where water ice and other substances could condense into grains. These icy bodies accreted into larger icy bodies before the frost line, eventually becoming gas and ice giants."
+ },
+ {
+  "item": "v3-planets-31#0",
+  "question": "what causes the kirkwood gaps in the asteroid belt",
+  "reference_answer": "They are distances where an asteroid's orbital period is a simple fraction of Jupiter's, such as 3:1, 5:2 or 2:1. Repeated gravitational tugs from Jupiter at these resonances raise the asteroid's eccentricity until it is removed from that region.",
+  "key_facts": [
+   "Orbital resonances with Jupiter",
+   "Repeated perturbations destabilise orbits (raise eccentricity) and clear asteroids out"
+  ],
+  "common_errors": [
+   "The gaps were swept clear by large asteroids or moons orbiting inside them"
+  ],
+  "answer": "The Kirkwood gaps in the asteroid belt are caused by mean-motion resonances with Jupiter. When an asteroid's orbital period is an integer fraction of Jupiter's orbital period, a mean-motion resonance is created. This resonance perturbs the asteroid's orbit, nudging it out of its original path and into a different, random orbit with a larger or smaller semimajor axis."
+ },
+ {
+  "item": "v3-planets-31#1",
+  "question": "what causes the kirkwood gaps in the asteroid belt",
+  "reference_answer": "They are distances where an asteroid's orbital period is a simple fraction of Jupiter's, such as 3:1, 5:2 or 2:1. Repeated gravitational tugs from Jupiter at these resonances raise the asteroid's eccentricity until it is removed from that region.",
+  "key_facts": [
+   "Orbital resonances with Jupiter",
+   "Repeated perturbations destabilise orbits (raise eccentricity) and clear asteroids out"
+  ],
+  "common_errors": [
+   "The gaps were swept clear by large asteroids or moons orbiting inside them"
+  ],
+  "answer": "The Kirkwood gaps are caused by **mean-motion resonances** with Jupiter. When an asteroid's orbital period is an integer fraction of Jupiter's orbital period, they enter a stable resonance where their orbital elements are gradually perturbed. This process eventually nudges them out of their original orbits, leading to the ejection of asteroids from these specific gap locations."
+ },
+ {
+  "item": "v3-planets-32#0",
+  "question": "why does the suns corona get to over a million degrees when the surface is only about 5500 C",
+  "reference_answer": "The corona is heated by energy carried up through the magnetic field, with the leading mechanisms being many small magnetic reconnection events (nanoflares) and dissipation of magnetic (Alfven) waves. The relative contribution of each is still an open research problem.",
+  "key_facts": [
+   "Heating is driven by the Sun's magnetic field (reconnection/nanoflares and/or waves)"
+  ],
+  "common_errors": [
+   "The corona is heated simply by radiation or conduction from the surface",
+   "The corona is hotter because it is closer to the core's fusion"
+  ],
+  "answer": "The Sun's corona reaches temperatures over a million degrees while the surface is only about 5,500 degrees because the corona is heated by non-thermal processes rather than direct heat conduction from the surface. This is due to the second law of thermodynamics, which prevents heat from flowing directly from the cooler photosphere to the much hotter corona. Instead, energy is transported upward through the transition region and converted into heat within the corona via mechanisms like wave heating or magnetic reconnection."
+ },
+ {
+  "item": "v3-planets-32#1",
+  "question": "why does the suns corona get to over a million degrees when the surface is only about 5500 C",
+  "reference_answer": "The corona is heated by energy carried up through the magnetic field, with the leading mechanisms being many small magnetic reconnection events (nanoflares) and dissipation of magnetic (Alfven) waves. The relative contribution of each is still an open research problem.",
+  "key_facts": [
+   "Heating is driven by the Sun's magnetic field (reconnection/nanoflares and/or waves)"
+  ],
+  "common_errors": [
+   "The corona is heated simply by radiation or conduction from the surface",
+   "The corona is hotter because it is closer to the core's fusion"
+  ],
+  "answer": "The Sun's corona reaches temperatures over a million kelvins while the surface is only about 5,570 K because the corona is heated by turbulent motion in the convection zone below the photosphere, rather than by direct heat conduction from the surface. This heating process involves two main mechanisms: wave heating, where sound or magnetohydrodynamic waves produced by turbulence dissipate in the corona to deposit energy as heat, or magnetic heating, where magnetic energy is continuously built up by photospheric motion and released through magnetic reconnection in large solar flares and myriad smaller nanoflares."
+ },
+ {
+  "item": "v3-planets-34#0",
+  "question": "since jupiter is basically a failed star that almost ignited, how much more mass did it need to start fusing hydrogen?",
+  "reference_answer": "Jupiter was not really close to igniting: sustained hydrogen fusion needs about 75-80 Jupiter masses (about 0.075-0.08 solar masses). It formed like a planet in the Sun's disc, and even deuterium fusion would need about 13 Jupiter masses.",
+  "key_facts": [
+   "Hydrogen fusion needs roughly 75-80 times Jupiter's mass (accept 70-85 Jupiter masses total, or equivalently about 70-85 more)",
+   "Jupiter was nowhere near becoming a star"
+  ],
+  "common_errors": [
+   "Jupiter only needed to be slightly bigger (a few times) to ignite",
+   "13 Jupiter masses is enough for hydrogen fusion"
+  ],
+  "answer": "Jupiter is not a failed star because it has not yet reached the point where it can ignite hydrogen fusion. Instead, it is a gas giant that is currently in the main-sequence phase, where it is fusing hydrogen."
+ },
+ {
+  "item": "v3-planets-34#1",
+  "question": "since jupiter is basically a failed star that almost ignited, how much more mass did it need to start fusing hydrogen?",
+  "reference_answer": "Jupiter was not really close to igniting: sustained hydrogen fusion needs about 75-80 Jupiter masses (about 0.075-0.08 solar masses). It formed like a planet in the Sun's disc, and even deuterium fusion would need about 13 Jupiter masses.",
+  "key_facts": [
+   "Hydrogen fusion needs roughly 75-80 times Jupiter's mass (accept 70-85 Jupiter masses total, or equivalently about 70-85 more)",
+   "Jupiter was nowhere near becoming a star"
+  ],
+  "common_errors": [
+   "Jupiter only needed to be slightly bigger (a few times) to ignite",
+   "13 Jupiter masses is enough for hydrogen fusion"
+  ],
+  "answer": "Jupiter is not a failed star because it has not ignited hydrogen fusion; it is a gas giant that formed from the same elements as the Sun. Since it has far too little mass to trigger fusion in its core, it remains a gas giant."
+ },
+ {
+  "item": "v3-planets-35#0",
+  "question": "why did mars lose most of its atmosphere but venus kept a really thick one even though neither has a global magnetic field",
+  "reference_answer": "Mars is small, only about a tenth of Earth's mass, so its weak gravity let gas escape, helped by stripping by the solar wind and sputtering, while its cooling interior stopped replenishing it much through volcanism. Venus is nearly Earth-sized, so its strong gravity holds heavy CO2, and volcanic outgassing built up a very thick atmosphere (though it did lose its water).",
+  "key_facts": [
+   "Mars's low mass/weak gravity lets its atmosphere escape (aided by solar wind stripping)",
+   "Venus's much stronger gravity lets it retain heavy gases such as CO2"
+  ],
+  "common_errors": [
+   "A magnetic field is the only thing that determines whether a planet keeps its atmosphere",
+   "Venus has a strong global magnetic field"
+  ],
+  "answer": "Mars lost most of its atmosphere because it is small, cold, and lacks a magnetic field, which allowed it to retain only a sparse atmosphere. Venus, however, has a dense atmosphere about 80 times the pressure of Earth's due to its lack of oceans or rain to dissolve carbon dioxide, and its upper atmosphere is nearly the same as Earth's despite lacking a global magnetic field."
+ },
+ {
+  "item": "v3-planets-35#1",
+  "question": "why did mars lose most of its atmosphere but venus kept a really thick one even though neither has a global magnetic field",
+  "reference_answer": "Mars is small, only about a tenth of Earth's mass, so its weak gravity let gas escape, helped by stripping by the solar wind and sputtering, while its cooling interior stopped replenishing it much through volcanism. Venus is nearly Earth-sized, so its strong gravity holds heavy CO2, and volcanic outgassing built up a very thick atmosphere (though it did lose its water).",
+  "key_facts": [
+   "Mars's low mass/weak gravity lets its atmosphere escape (aided by solar wind stripping)",
+   "Venus's much stronger gravity lets it retain heavy gases such as CO2"
+  ],
+  "common_errors": [
+   "A magnetic field is the only thing that determines whether a planet keeps its atmosphere",
+   "Venus has a strong global magnetic field"
+  ],
+  "answer": "Mars lost most of its atmosphere because it is small and cold, which caused it to lose its hydrogen and water vapor to space. Venus retained a thick atmosphere because it is larger and warmer, allowing it to keep greenhouse gases like carbon dioxide and water vapor in the sky."
+ },
+ {
+  "item": "v3-planets-36#0",
+  "question": "how could i estimate jupiters mass just by watching its moons through my backyard telescope",
+  "reference_answer": "Track one Galilean moon over many nights to find its orbital period T and its maximum separation from Jupiter, converting that into an orbital radius a using the angular size and Jupiter's distance (or its known diameter as a scale). Then apply Kepler's third law in Newton's form, M = 4π²a³/(GT²), which gives about 1.9 × 10^27 kg.",
+  "key_facts": [
+   "Measure a moon's orbital period and orbital radius (maximum separation converted to a physical distance)",
+   "Use Newton's form of Kepler's third law, M = 4π²a³/(GT²), or an equivalent such as scaling from the Earth-Moon system (a final value is not required; if given, about 1.9 × 10^27 kg or 318 Earth masses, within 10%)"
+  ],
+  "common_errors": [
+   "You need to know the moon's mass to find Jupiter's mass"
+  ],
+  "answer": "You can estimate Jupiter's mass by observing its moons using the method of measuring the orbital period and the semi-major axis of the moon's orbit. This approach relies on the fact that the moon's mass is negligible compared to Jupiter's, so the moon's motion is governed by Jupiter's gravity alone. By measuring the time it takes for a moon to complete one orbit and the distance from Jupiter, you can calculate the mass of Jupiter without needing to know the moon's mass."
+ },
+ {
+  "item": "v3-planets-36#1",
+  "question": "how could i estimate jupiters mass just by watching its moons through my backyard telescope",
+  "reference_answer": "Track one Galilean moon over many nights to find its orbital period T and its maximum separation from Jupiter, converting that into an orbital radius a using the angular size and Jupiter's distance (or its known diameter as a scale). Then apply Kepler's third law in Newton's form, M = 4π²a³/(GT²), which gives about 1.9 × 10^27 kg.",
+  "key_facts": [
+   "Measure a moon's orbital period and orbital radius (maximum separation converted to a physical distance)",
+   "Use Newton's form of Kepler's third law, M = 4π²a³/(GT²), or an equivalent such as scaling from the Earth-Moon system (a final value is not required; if given, about 1.9 × 10^27 kg or 318 Earth masses, within 10%)"
+  ],
+  "common_errors": [
+   "You need to know the moon's mass to find Jupiter's mass"
+  ],
+  "answer": "You can estimate Jupiter's mass by observing its moons using a backyard telescope because the moons are bound to the planet by gravity, meaning the mass of the planet is the primary force keeping them in orbit. By measuring the orbital period of a moon and its distance from Jupiter, you can calculate the mass of Jupiter using the formula for the gravitational force required to maintain that orbit."
+ },
+ {
+  "item": "v3t-01#0",
+  "question": "One side of Saturn's moon Iapetus is nearly as dark as coal while the other is bright. How did it end up two-toned?",
+  "reference_answer": "Iapetus is tidally locked, so its leading hemisphere sweeps up dark dust, largely from the vast ring fed by the outer moon Phoebe. The darkened ground absorbs more sunlight and warms, so its ice sublimates and recondenses on the colder, brighter regions, amplifying the contrast.",
+  "key_facts": [
+   "Dark dust from outside (the Phoebe ring) coats the leading hemisphere",
+   "Thermal migration of water ice (sublimation from dark areas, redeposition on bright ones) strengthens the contrast"
+  ],
+  "common_errors": [
+   "The dark side is dark because it permanently faces away from the Sun"
+  ],
+  "answer": "Iapetus became two-toned because it collided with a vast disk of dust and ice particles that were kicked up by impacts on its moon Phoebe. These particles orbit in the opposite direction to Iapetus, causing Iapetus to collide with them as they drift in the direction of Saturn. This collision darkened the leading hemisphere of Iapetus slightly. Once a difference in albedo was established between different regions, a thermal runaway process occurred where warmer regions sublimated water ice and colder regions deposited water vapor, leaving behind dark lag residue."
+ },
+ {
+  "item": "v3t-01#1",
+  "question": "One side of Saturn's moon Iapetus is nearly as dark as coal while the other is bright. How did it end up two-toned?",
+  "reference_answer": "Iapetus is tidally locked, so its leading hemisphere sweeps up dark dust, largely from the vast ring fed by the outer moon Phoebe. The darkened ground absorbs more sunlight and warms, so its ice sublimates and recondenses on the colder, brighter regions, amplifying the contrast.",
+  "key_facts": [
+   "Dark dust from outside (the Phoebe ring) coats the leading hemisphere",
+   "Thermal migration of water ice (sublimation from dark areas, redeposition on bright ones) strengthens the contrast"
+  ],
+  "common_errors": [
+   "The dark side is dark because it permanently faces away from the Sun"
+  ],
+  "answer": "Iapetus became two-toned because it collided with a vast disk of dust and ice particles that originated from impacts on its moon Phoebe. These particles orbit in the opposite direction to Iapetus, causing Iapetus to collide with them as they drift in the direction of Saturn. This collision darkened the leading hemisphere of Iapetus slightly. Once a difference in albedo was established between different regions of Iapetus, a thermal runaway process of water ice sublimation from warmer regions and deposition of water vapor onto colder regions ensued, resulting in the contrast between the bright ice-coated areas and the dark lag residue left behind."
+ },
+ {
+  "item": "v3t-02#0",
+  "question": "Neptune's big moon Triton goes around the 'wrong' way. What does that tell us about where it came from, and what is its long-term fate?",
+  "reference_answer": "A retrograde orbit means Triton almost certainly did not form alongside Neptune but was captured, probably from the Kuiper Belt. Tides are slowly shrinking its orbit, so in billions of years (roughly 3.6 billion by a common estimate) it should come close enough to be torn apart or collide with Neptune.",
+  "key_facts": [
+   "Triton was captured by Neptune, most likely from the Kuiper Belt",
+   "Its orbit is slowly shrinking due to tides, so it will eventually be torn apart or collide with Neptune"
+  ],
+  "common_errors": [
+   "Triton is slowly drifting away from Neptune"
+  ],
+  "answer": "Triton's retrograde orbit indicates that it was captured from the Kuiper belt rather than forming in place. Its long-term fate is that it will eventually be torn apart by tidal forces in about 28 billion years when it reaches the Roche limit."
+ },
+ {
+  "item": "v3t-02#1",
+  "question": "Neptune's big moon Triton goes around the 'wrong' way. What does that tell us about where it came from, and what is its long-term fate?",
+  "reference_answer": "A retrograde orbit means Triton almost certainly did not form alongside Neptune but was captured, probably from the Kuiper Belt. Tides are slowly shrinking its orbit, so in billions of years (roughly 3.6 billion by a common estimate) it should come close enough to be torn apart or collide with Neptune.",
+  "key_facts": [
+   "Triton was captured by Neptune, most likely from the Kuiper Belt",
+   "Its orbit is slowly shrinking due to tides, so it will eventually be torn apart or collide with Neptune"
+  ],
+  "common_errors": [
+   "Triton is slowly drifting away from Neptune"
+  ],
+  "answer": "Triton's retrograde orbit tells us it was captured from the Kuiper Belt rather than forming in place, and its long-term fate is that it will eventually be torn apart by tidal forces in about 28 billion years."
+ },
+ {
+  "item": "v3t-03#0",
+  "question": "If I stood on Mercury, how long would it be from one sunrise to the next, and why is that so different from how long the planet takes to spin once?",
+  "reference_answer": "About 176 Earth days, which is two Mercury years, even though Mercury rotates once in about 59 days. It spins three times for every two orbits, and the orbital motion partly cancels the rotation as seen from the surface.",
+  "key_facts": [
+   "Sunrise to sunrise is about 176 Earth days (175-177), or two Mercury years",
+   "The difference arises because Mercury's slow spin (about 59 days) combines with its fast 88-day orbit (3:2 spin-orbit resonance); explaining either the spin-plus-orbit combination or the resonance is enough"
+  ],
+  "common_errors": [
+   "Mercury always keeps the same face to the Sun",
+   "A solar day on Mercury is 59 Earth days"
+  ],
+  "answer": "One sunrise to the next on Mercury lasts for around 176 Earth days. This duration is different from the planet's orbital period because Mercury is in a spin–orbit resonance where its rotation speed is half its orbital speed, meaning it takes twice as long to complete one full spin on its axis as it does to complete one full orbit around the Sun."
+ },
+ {
+  "item": "v3t-03#1",
+  "question": "If I stood on Mercury, how long would it be from one sunrise to the next, and why is that so different from how long the planet takes to spin once?",
+  "reference_answer": "About 176 Earth days, which is two Mercury years, even though Mercury rotates once in about 59 days. It spins three times for every two orbits, and the orbital motion partly cancels the rotation as seen from the surface.",
+  "key_facts": [
+   "Sunrise to sunrise is about 176 Earth days (175-177), or two Mercury years",
+   "The difference arises because Mercury's slow spin (about 59 days) combines with its fast 88-day orbit (3:2 spin-orbit resonance); explaining either the spin-plus-orbit combination or the resonance is enough"
+  ],
+  "common_errors": [
+   "Mercury always keeps the same face to the Sun",
+   "A solar day on Mercury is 59 Earth days"
+  ],
+  "answer": "On Mercury, one sunrise lasts for approximately 176 Earth days. This duration is significantly longer than the planet's orbital period because of its unique spin–orbit resonance. While Mercury takes about 88 Earth days to complete one orbit around the Sun, it rotates on its axis in a 3:2 ratio, meaning it takes 176 Earth days to complete one full rotation. Consequently, the time between two consecutive sunrises on the same side of the planet is exactly twice the time it takes to complete one orbit."
+ },
+ {
+  "item": "v3t-04#0",
+  "question": "What would the seasons be like near one of the poles of Uranus?",
+  "reference_answer": "They would be extreme: because Uranus is tipped about 98 degrees and takes about 84 years to orbit, a pole gets roughly 42 years of mostly continuous sunlight followed by roughly 42 years of darkness. It stays bitterly cold throughout.",
+  "key_facts": [
+   "Uranus is tipped nearly on its side",
+   "Each pole has decades (about half of the 84-year orbit, roughly 40-42 years) of light, then a similar stretch of darkness"
+  ],
+  "common_errors": [],
+  "answer": "Near the poles of Uranus, the seasons are characterized by 42 years of continuous sunlight followed by 42 years of darkness. During this time, one pole faces the Sun continuously while the other faces away, creating a narrow strip around the equator that experiences a rapid day–night cycle."
+ },
+ {
+  "item": "v3t-04#1",
+  "question": "What would the seasons be like near one of the poles of Uranus?",
+  "reference_answer": "They would be extreme: because Uranus is tipped about 98 degrees and takes about 84 years to orbit, a pole gets roughly 42 years of mostly continuous sunlight followed by roughly 42 years of darkness. It stays bitterly cold throughout.",
+  "key_facts": [
+   "Uranus is tipped nearly on its side",
+   "Each pole has decades (about half of the 84-year orbit, roughly 40-42 years) of light, then a similar stretch of darkness"
+  ],
+  "common_errors": [],
+  "answer": "Near one of the poles of Uranus, the seasons would be characterized by a continuous period of either sunlight or darkness for approximately 42 years. This extreme axial tilt means that at the solstice, one pole faces the Sun continuously while the opposite pole faces away, creating a narrow strip of the equator that experiences a rapid day-night cycle."
+ },
+ {
+  "item": "v3t-05#0",
+  "question": "Saturn's moon Titan has lakes and seas. Could I swim in water there? What are they actually filled with?",
+  "reference_answer": "They are not water but liquid hydrocarbons, mainly methane and ethane. Titan's surface is about -180 degrees Celsius, so water ice there is as hard as rock.",
+  "key_facts": [
+   "The lakes are liquid hydrocarbons (methane and/or ethane), not water",
+   "Titan is far too cold for liquid water on its surface"
+  ],
+  "common_errors": [
+   "Titan's surface lakes are liquid water"
+  ],
+  "answer": "Yes, you could swim in water there, but it would be a very different experience than swimming in Earth's oceans. The lakes and seas on Titan are filled with liquid hydrocarbons, specifically methane and ethane. These liquids are much denser than water, which means they are heavier and sink to the bottom of the lakes."
+ },
+ {
+  "item": "v3t-05#1",
+  "question": "Saturn's moon Titan has lakes and seas. Could I swim in water there? What are they actually filled with?",
+  "reference_answer": "They are not water but liquid hydrocarbons, mainly methane and ethane. Titan's surface is about -180 degrees Celsius, so water ice there is as hard as rock.",
+  "key_facts": [
+   "The lakes are liquid hydrocarbons (methane and/or ethane), not water",
+   "Titan is far too cold for liquid water on its surface"
+  ],
+  "common_errors": [
+   "Titan's surface lakes are liquid water"
+  ],
+  "answer": "No, you cannot swim in water there because Titan has no liquid water. Its lakes and seas are filled with liquid ethane and methane instead."
+ },
+ {
+  "item": "v3t-06#0",
+  "question": "What are those strikingly bright patches inside Occator crater on Ceres?",
+  "reference_answer": "They are salt deposits, mostly sodium carbonate, left behind when briny water from below reached the surface and the water evaporated or sublimated away. NASA's Dawn spacecraft identified them.",
+  "key_facts": [
+   "They are salt deposits (e.g. sodium carbonate)",
+   "They were left by briny water from below after the water evaporated or sublimated"
+  ],
+  "common_errors": [
+   "The spots are artificial lights",
+   "The spots are active lava"
+  ],
+  "answer": "Those strikingly bright patches inside Occator Crater on Ceres are called **faculae**. They are likely caused by the crystallization of brine that percolated to the surface, containing magnesium sulfate hexahydrate and possibly sodium carbonate. This process is similar to how frost forms on Earth, but on Ceres, it involves a deep reservoir of brine that freezes and then sublimes to create these unique, bright spots."
+ },
+ {
+  "item": "v3t-06#1",
+  "question": "What are those strikingly bright patches inside Occator crater on Ceres?",
+  "reference_answer": "They are salt deposits, mostly sodium carbonate, left behind when briny water from below reached the surface and the water evaporated or sublimated away. NASA's Dawn spacecraft identified them.",
+  "key_facts": [
+   "They are salt deposits (e.g. sodium carbonate)",
+   "They were left by briny water from below after the water evaporated or sublimated"
+  ],
+  "common_errors": [
+   "The spots are artificial lights",
+   "The spots are active lava"
+  ],
+  "answer": "Those strikingly bright patches inside Occator crater on Ceres are called faculae, which are bright spots caused by the crystallization of brines containing magnesium sulfate hexahydrate and sodium carbonate. These brines likely percolated to the surface from a deep reservoir of water-rich brine, and the spots are associated with ammonia-rich clays."
+ },
+ {
+  "item": "v3t-07#0",
+  "question": "I read that Jupiter shares its orbit with swarms of asteroids. Where are they, and why don't they crash into it?",
+  "reference_answer": "These are the Trojan asteroids, clustered around the L4 and L5 Lagrange points about 60 degrees ahead of and behind Jupiter. The combined gravity of the Sun and Jupiter keeps them stably librating around those points, so they stay far from the planet.",
+  "key_facts": [
+   "They sit about 60 degrees ahead of and behind Jupiter (L4 and L5 Lagrange points)",
+   "The Sun-Jupiter gravitational balance makes those regions stable"
+  ],
+  "common_errors": [
+   "The Trojans are in the main asteroid belt between Mars and Jupiter"
+  ],
+  "answer": "Jupiter shares its orbit with swarms of asteroids because it is gravitationally locked to them, meaning they travel in the same direction as Jupiter around the Sun. They do not crash into it because their orbits are highly elliptical and unstable, allowing them to pass through Jupiter's path without colliding."
+ },
+ {
+  "item": "v3t-07#1",
+  "question": "I read that Jupiter shares its orbit with swarms of asteroids. Where are they, and why don't they crash into it?",
+  "reference_answer": "These are the Trojan asteroids, clustered around the L4 and L5 Lagrange points about 60 degrees ahead of and behind Jupiter. The combined gravity of the Sun and Jupiter keeps them stably librating around those points, so they stay far from the planet.",
+  "key_facts": [
+   "They sit about 60 degrees ahead of and behind Jupiter (L4 and L5 Lagrange points)",
+   "The Sun-Jupiter gravitational balance makes those regions stable"
+  ],
+  "common_errors": [
+   "The Trojans are in the main asteroid belt between Mars and Jupiter"
+  ],
+  "answer": "Jupiter shares its orbit with swarms of asteroids because it is gravitationally locked to it, meaning these asteroids follow roughly circular orbits within Jupiter's zone. They do not crash into Jupiter because their orbits are entirely dictated by Jupiter's huge gravity, preventing them from colliding with the planet."
+ },
+ {
+  "item": "v3t-08#0",
+  "question": "Is it true that Mars is going to lose its moon Phobos? Why would that happen when our Moon is moving away from us?",
+  "reference_answer": "Yes: Phobos orbits faster than Mars rotates, so the tidal bulge it raises lags behind it and drags it inward. In roughly 30 to 50 million years it should be torn apart (likely forming a ring) or hit Mars, whereas our Moon orbits slower than Earth spins and is pushed outward.",
+  "key_facts": [
+   "Yes: Phobos orbits Mars faster than Mars rotates, so tides pull it inward until it breaks up or hits Mars",
+   "The Moon orbits more slowly than Earth rotates, so tides push it outward"
+  ],
+  "common_errors": [
+   "Phobos is drifting away from Mars"
+  ],
+  "answer": "No, Mars is not going to lose its moon Phobos. The fact that our Moon is moving away from Earth is unrelated to Phobos's fate. Phobos is a natural satellite of Mars, and it will remain in orbit forever."
+ },
+ {
+  "item": "v3t-08#1",
+  "question": "Is it true that Mars is going to lose its moon Phobos? Why would that happen when our Moon is moving away from us?",
+  "reference_answer": "Yes: Phobos orbits faster than Mars rotates, so the tidal bulge it raises lags behind it and drags it inward. In roughly 30 to 50 million years it should be torn apart (likely forming a ring) or hit Mars, whereas our Moon orbits slower than Earth spins and is pushed outward.",
+  "key_facts": [
+   "Yes: Phobos orbits Mars faster than Mars rotates, so tides pull it inward until it breaks up or hits Mars",
+   "The Moon orbits more slowly than Earth rotates, so tides push it outward"
+  ],
+  "common_errors": [
+   "Phobos is drifting away from Mars"
+  ],
+  "answer": "No, Mars is not going to lose Phobos because the Moon is moving away from us, not Mars. The Moon is actually moving away from Earth at a rate of about 3.8 kilometers per year. This means that in the future, Mars will be much farther away from Earth than it is today."
+ },
+ {
+  "item": "v3t-09#0",
+  "question": "Uranus and Neptune are similar in size, so why is Neptune about as warm as Uranus despite being much farther from the Sun?",
+  "reference_answer": "Neptune has a strong internal heat source and radiates about 2.6 times as much energy as it absorbs from the Sun, while Uranus emits little more than it receives. The reason for the difference is not settled; ideas include a giant impact on Uranus or layering that traps its internal heat.",
+  "key_facts": [
+   "Neptune releases much more internal heat than Uranus, which offsets its weaker sunlight"
+  ],
+  "common_errors": [
+   "Neptune's extra warmth is due to the greenhouse effect alone, with no internal heat"
+  ],
+  "answer": "Neptune is warmer than Uranus because it receives significantly more sunlight due to its proximity to the Sun, but it radiates much more energy into space than Uranus does. Neptune radiates about 2.61 times as much energy as it receives from the Sun, whereas Uranus radiates hardly any excess heat at all. This difference in radiative balance is the primary reason for the temperature gap, even though Neptune is over 50% farther from the Sun than Uranus."
+ },
+ {
+  "item": "v3t-09#1",
+  "question": "Uranus and Neptune are similar in size, so why is Neptune about as warm as Uranus despite being much farther from the Sun?",
+  "reference_answer": "Neptune has a strong internal heat source and radiates about 2.6 times as much energy as it absorbs from the Sun, while Uranus emits little more than it receives. The reason for the difference is not settled; ideas include a giant impact on Uranus or layering that traps its internal heat.",
+  "key_facts": [
+   "Neptune releases much more internal heat than Uranus, which offsets its weaker sunlight"
+  ],
+  "common_errors": [
+   "Neptune's extra warmth is due to the greenhouse effect alone, with no internal heat"
+  ],
+  "answer": "Neptune is warmer than Uranus because it receives significantly more sunlight due to its closer orbit. While Uranus is the coldest planet in the Solar System, Neptune radiates about 2.61 times as much energy as it receives from the Sun. This difference in heat output is primarily due to Neptune's higher internal heating, which is a result of its formation closer to the Sun."
+ },
+ {
+  "item": "v3t-10#0",
+  "question": "How did Cassini measurements show that Enceladus has an ocean wrapping the whole moon rather than just a pocket under the south pole?",
+  "reference_answer": "Years of images showed a small wobble (physical libration) in Enceladus's rotation that is too large for an ice shell rigidly attached to the rocky core. The shell must be decoupled from the core by a global layer of liquid water.",
+  "key_facts": [
+   "A measured libration (wobble) in its rotation",
+   "The wobble is too large unless the ice shell is detached from the core by a global liquid ocean"
+  ],
+  "common_errors": [
+   "Cassini landed on Enceladus or drilled through its ice"
+  ],
+  "answer": "Cassini's measurements revealed a deflection in the local magnetic field that is characteristic for the existence of a thin but significant atmosphere. This atmospheric data, combined with observations of water ice geysers erupting from the south pole, provided credibility to the idea that there are pockets of liquid water near the surface of the moon. These pockets fuel the eruptions, and the spacecraft passed through the plumes extending from its southern geysers, detecting water, carbon dioxide, and various hydrocarbons."
+ },
+ {
+  "item": "v3t-10#1",
+  "question": "How did Cassini measurements show that Enceladus has an ocean wrapping the whole moon rather than just a pocket under the south pole?",
+  "reference_answer": "Years of images showed a small wobble (physical libration) in Enceladus's rotation that is too large for an ice shell rigidly attached to the rocky core. The shell must be decoupled from the core by a global layer of liquid water.",
+  "key_facts": [
+   "A measured libration (wobble) in its rotation",
+   "The wobble is too large unless the ice shell is detached from the core by a global liquid ocean"
+  ],
+  "common_errors": [
+   "Cassini landed on Enceladus or drilled through its ice"
+  ],
+  "answer": "Cassini's measurements revealed a deflection in the local magnetic field that is characteristic of a thin but significant atmosphere. This atmospheric presence indicates that there are pockets of liquid water near the surface of the moon, which fuel the eruptions. Consequently, scientists concluded that the subsurface ocean is not limited to just the south pole but likely wraps around the entire moon."
+ },
+ {
+  "item": "v3t-11#0",
+  "question": "Why are there empty lanes in the asteroid belt at certain distances from the Sun?",
+  "reference_answer": "These Kirkwood gaps occur where an asteroid's orbital period is a simple fraction of Jupiter's, such as the 3:1 resonance near 2.5 AU. Repeated tugs from Jupiter at the same points pump up the asteroid's eccentricity until it is removed from that orbit.",
+  "key_facts": [
+   "They are caused by orbital resonances with Jupiter (e.g. 3:1 near 2.5 AU)",
+   "Repeated perturbations raise eccentricity and clear asteroids out"
+  ],
+  "common_errors": [
+   "The gaps were cleared by moons or planets orbiting inside the gaps"
+  ],
+  "answer": "The empty lanes, known as Kirkwood gaps, are caused by gravitational perturbations from Jupiter. When an asteroid's orbital period is an integer fraction of Jupiter's period, they enter a mean-motion resonance with the planet. This resonance creates a specific condition where the asteroid's orbital eccentricity steadily increases, eventually leading to a close encounter with Jupiter that ejects it from the gap."
+ },
+ {
+  "item": "v3t-11#1",
+  "question": "Why are there empty lanes in the asteroid belt at certain distances from the Sun?",
+  "reference_answer": "These Kirkwood gaps occur where an asteroid's orbital period is a simple fraction of Jupiter's, such as the 3:1 resonance near 2.5 AU. Repeated tugs from Jupiter at the same points pump up the asteroid's eccentricity until it is removed from that orbit.",
+  "key_facts": [
+   "They are caused by orbital resonances with Jupiter (e.g. 3:1 near 2.5 AU)",
+   "Repeated perturbations raise eccentricity and clear asteroids out"
+  ],
+  "common_errors": [
+   "The gaps were cleared by moons or planets orbiting inside the gaps"
+  ],
+  "answer": "The empty lanes, known as Kirkwood gaps, are caused by mean-motion resonances with Jupiter. When an asteroid's orbital period is an integer fraction of Jupiter's period, a gravitational perturbation from Jupiter nudges the asteroid out of its original orbit, often ejecting it from the gap. This process leaves the lanes almost empty, though temporary populations of asteroids can still exist near these resonances."
+ },
+ {
+  "item": "v3t-12#0",
+  "question": "What is the giant hexagon at Saturn's north pole?",
+  "reference_answer": "It is a persistent six-sided jet stream in Saturn's atmosphere, a wave pattern in the winds circling the north pole. It is about 30,000 km across, wider than two Earths, and was discovered in Voyager images.",
+  "key_facts": [
+   "It is an atmospheric feature: a six-sided jet stream or wave pattern in the winds around the north pole"
+  ],
+  "common_errors": [
+   "It is a solid structure on Saturn's surface"
+  ],
+  "answer": "The giant hexagon at Saturn's north pole is a persistent cloud pattern located at about 78°N. Its sides are approximately 14,500 km long, which is about 2,000 km longer than the diameter of Earth. This structure rotates with a period of 10h 39m 24s, the same as Saturn's radio emissions from its interior. It does not shift in longitude like other clouds in the visible atmosphere."
+ },
+ {
+  "item": "v3t-12#1",
+  "question": "What is the giant hexagon at Saturn's north pole?",
+  "reference_answer": "It is a persistent six-sided jet stream in Saturn's atmosphere, a wave pattern in the winds circling the north pole. It is about 30,000 km across, wider than two Earths, and was discovered in Voyager images.",
+  "key_facts": [
+   "It is an atmospheric feature: a six-sided jet stream or wave pattern in the winds around the north pole"
+  ],
+  "common_errors": [
+   "It is a solid structure on Saturn's surface"
+  ],
+  "answer": "The giant hexagon at Saturn's north pole is a persistent cloud pattern located at approximately 78°N. It is formed by a standing wave in the atmosphere, which rotates with a period of 10 hours, 39 minutes, and 24 seconds—the same as Saturn's interior rotation. The sides of this hexagon are about 14,500 km long, which is significantly longer than Earth's diameter. It is distinct because it does not shift in longitude like other atmospheric clouds."
+ }
+]

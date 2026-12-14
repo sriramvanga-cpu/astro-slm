@@ -1,0 +1,222 @@
+[
+ {
+  "item": "equipment-29",
+  "question": "Doing long exposures on my alt-az GoTo mount, the stars near the centre look fine but the ones at the edges come out as little curved arcs. what's going on and how do I fix it?",
+  "type": "explanatory",
+  "reference_answer": "That is field rotation: an alt-az mount tracks by moving in altitude and azimuth, which keeps the target centred, but because its axes are not aligned with Earth's rotation axis the field slowly rotates around the tracking point, so stars farther from the centre trace arcs. The rotation rate depends on where you point, being fastest near the zenith and near the meridian (due north or south) and slowest toward due east or west. Fixes are to keep subexposures short (often well under a minute) and stack them with software that aligns rotation, then crop the edges; to put the mount on an equatorial wedge so it tracks equatorially; or to use a field derotator.",
+  "key_facts": [
+   "The arcs are field rotation, caused because an alt-az mount's axes are not aligned with Earth's rotation axis, so the field rotates about the tracking point",
+   "Fixes include shorter subexposures stacked with rotation-correcting alignment, an equatorial wedge, or a field derotator"
+  ],
+  "common_errors": [
+   "Blaming poor polar alignment or periodic error of the alt-az mount"
+  ],
+  "notes_given_to_model": "That is field rotation: an alt-az mount tracks by moving in altitude and azimuth, which keeps the target centred, but because its axes are not aligned with Earth's rotation axis the field slowly rotates around the tracking point, so stars farther from the centre trace arcs. The rotation rate depends on where you point, being fastest near the zenith and near the meridian (due north or south) and slowest toward due east or west. Fixes are to keep subexposures short (often well under a minute) and stack them with software that aligns rotation, then crop the edges; to put the mount on an equatorial wedge so it tracks equatorially; or to use a field derotator.",
+  "answer": "The curved arcs you are seeing are caused by the field rotation inherent in alt-azimuth mounts. Because these mounts track by moving altitude and azimuth, the target center remains fixed while the mount body rotates around the zenith, causing stars farther from the center to trace arcs. To fix this, you can either put the mount on an equatorial wedge to track equatorially, or use a field derotator to keep the field stationary."
+ },
+ {
+  "item": "equipment-30",
+  "question": "Can my 102mm refractor split a double star where the two stars are 1.5 arcseconds apart? how do I figure that out?",
+  "type": "practical",
+  "reference_answer": "Use the Dawes limit, approximately 116 / aperture in mm arcseconds (4.56 / aperture in inches), which for 102 mm gives about 1.14 arcseconds (the stricter Rayleigh criterion gives about 1.36 arcseconds). Since 1.5 arcseconds is wider than either limit, the pair is within the telescope's theoretical reach if the two stars are of similar brightness, using high magnification (roughly 150-200x) on a night of steady seeing. Pairs with very unequal brightness are much harder than the Dawes limit suggests, and poor seeing can make even a theoretically possible split fail.",
+  "key_facts": [
+   "The Dawes limit is about 116 / aperture (mm) arcseconds (Rayleigh, about 138 / aperture in mm, also acceptable)",
+   "For 102 mm that is about 1.1 arcseconds (1.1-1.4 acceptable depending on criterion), so a 1.5 arcsecond pair is splittable in principle",
+   "Success also depends on steady seeing and the two stars being of similar brightness"
+  ],
+  "common_errors": [
+   "Concluding the 1.5 arcsecond pair is beyond the telescope's resolution",
+   "Saying enough magnification alone can split any double regardless of aperture"
+  ],
+  "notes_given_to_model": "Use the Dawes limit, approximately 116 / aperture in mm arcseconds (4.56 / aperture in inches), which for 102 mm gives about 1.14 arcseconds (the stricter Rayleigh criterion gives about 1.36 arcseconds). Since 1.5 arcseconds is wider than either limit, the pair is within the telescope's theoretical reach if the two stars are of similar brightness, using high magnification (roughly 150-200x) on a night of steady seeing. Pairs with very unequal brightness are much harder than the Dawes limit suggests, and poor seeing can make even a theoretically possible split fail.",
+  "answer": "Yes, your 102mm refractor can theoretically split a double star that is 1.5 arcseconds apart. The Dawes limit of approximately 1.14 arcseconds (or 1.36 arcseconds with the stricter Rayleigh criterion) indicates that the telescope has the theoretical capability to resolve this separation under ideal conditions. However, achieving a clear split requires a night of steady seeing and high magnification (150-200x), as unequal brightness can make the split harder to see."
+ },
+ {
+  "item": "misconceptions-03",
+  "question": "Is the Great Wall of China the only man made thing you can see from the moon?",
+  "type": "false_premise",
+  "reference_answer": "No. The Great Wall cannot be seen with the naked eye from the Moon, roughly 384,000 km away; at that distance no individual human structure is visible, and continents and clouds are about all you can make out. Even from low Earth orbit (around 400 km) the wall is very hard or impossible to spot unaided because it is narrow and similar in color to its surroundings, while things like cities, highways, airports and city lights at night are easier to see.",
+  "key_facts": [
+   "The Great Wall is not visible to the naked eye from the Moon",
+   "At the Moon's distance (about 384,000 km) no individual human-made structure is visible unaided, so the Wall is not 'the only' one"
+  ],
+  "common_errors": [
+   "Saying the Great Wall is visible from the Moon",
+   "Saying it is the only human-made object visible from space"
+  ],
+  "notes_given_to_model": "No. The Great Wall cannot be seen with the naked eye from the Moon, roughly 384,000 km away; at that distance no individual human structure is visible, and continents and clouds are about all you can make out. Even from low Earth orbit (around 400 km) the wall is very hard or impossible to spot unaided because it is narrow and similar in color to its surroundings, while things like cities, highways, airports and city lights at night are easier to see.",
+  "answer": "No, the Great Wall is not the only man-made thing visible from the Moon. While it is the most prominent feature, other structures like the International Space Station (ISS) and the Moon Landing Sites are also visible."
+ },
+ {
+  "item": "misconceptions-05",
+  "question": "If there's no gravity up on the space station, why do astronauts float around?",
+  "type": "false_premise",
+  "reference_answer": "There is plenty of gravity at the ISS: at about 400 km altitude it is still roughly 90% as strong as at Earth's surface. Astronauts float because they and the station are in continuous free fall, falling around Earth while moving sideways fast enough (about 7.7 km/s) that they keep missing it. Since everything falls together, there is no sensation of weight, which is why it is better called microgravity or weightlessness rather than zero gravity.",
+  "key_facts": [
+   "Gravity at the ISS altitude is still about 90% of surface gravity (85-92% acceptable)",
+   "Astronauts appear weightless because they are in free fall (orbit) along with the station"
+  ],
+  "common_errors": [
+   "Saying there is no gravity in space or at the ISS",
+   "Saying astronauts float because they are above the atmosphere or out of Earth's gravitational pull"
+  ],
+  "notes_given_to_model": "There is plenty of gravity at the ISS: at about 400 km altitude it is still roughly 90% as strong as at Earth's surface. Astronauts float because they and the station are in continuous free fall, falling around Earth while moving sideways fast enough (about 7.7 km/s) that they keep missing it. Since everything falls together, there is no sensation of weight, which is why it is better called microgravity or weightlessness rather than zero gravity.",
+  "answer": "There is no gravity up on the space station; instead, the station is in continuous free fall around Earth. Astronauts float because they and the station are moving sideways at about 7.7 km/s, which causes them to keep missing Earth while falling together."
+ },
+ {
+  "item": "misconceptions-06",
+  "question": "If the sun suddenly turned into a black hole with the same mass, would earth get sucked in?",
+  "type": "explanatory",
+  "reference_answer": "No. Gravity at Earth's distance depends only on the mass of the Sun and how far away it is, so a black hole of the same mass would exert exactly the same pull and Earth would keep orbiting on the same path. The real problem would be the loss of sunlight: Earth would become dark and freeze. Black holes only have overwhelming gravity very close to them, near the event horizon.",
+  "key_facts": [
+   "Earth's orbit would be essentially unchanged because the mass (and so the gravity at Earth's distance) is the same",
+   "Earth would lose sunlight and freeze, but would not be pulled in"
+  ],
+  "common_errors": [
+   "Saying Earth would be sucked into the black hole",
+   "Saying a black hole has stronger gravity than a star of the same mass at the same distance"
+  ],
+  "notes_given_to_model": "No. Gravity at Earth's distance depends only on the mass of the Sun and how far away it is, so a black hole of the same mass would exert exactly the same pull and Earth would keep orbiting on the same path. The real problem would be the loss of sunlight: Earth would become dark and freeze. Black holes only have overwhelming gravity very close to them, near the event horizon.",
+  "answer": "No, Earth would not be sucked in. A black hole of the Sun's mass would exert the same gravitational pull on Earth as the Sun does now, so Earth would continue to orbit on the same path. However, the Sun would lose all sunlight, causing Earth to freeze."
+ },
+ {
+  "item": "misconceptions-07",
+  "question": "People talk like black holes pull in everything across huge distances. How big is the actual point of no return for a black hole that has one solar mass?",
+  "type": "factual",
+  "reference_answer": "The point of no return is the event horizon, whose radius for a non-rotating black hole is the Schwarzschild radius, r = 2GM/c^2. For one solar mass this is only about 3 km. Outside a few times that radius, the black hole's gravity behaves like that of any other object of the same mass, so objects can orbit it stably rather than being sucked in.",
+  "key_facts": [
+   "The event horizon (Schwarzschild radius) of a one-solar-mass non-rotating black hole is about 3 km (2.9-3.0 km acceptable; a diameter of about 6 km is also correct)"
+  ],
+  "common_errors": [
+   "Giving a radius of hundreds or thousands of kilometers or more",
+   "Saying black holes pull in everything regardless of distance"
+  ],
+  "notes_given_to_model": "The point of no return is the event horizon, whose radius for a non-rotating black hole is the Schwarzschild radius, r = 2GM/c^2. For one solar mass this is only about 3 km. Outside a few times that radius, the black hole's gravity behaves like that of any other object of the same mass, so objects can orbit it stably rather than being sucked in.",
+  "answer": "The point of no return for a black hole with one solar mass is the event horizon, which has a radius of approximately 3 kilometers. Outside this distance, the black hole's gravity behaves like that of any other object of the same mass, allowing stable orbits to exist rather than causing objects to be sucked in."
+ },
+ {
+  "item": "misconceptions-08",
+  "question": "why is the sun yellow?",
+  "type": "false_premise",
+  "reference_answer": "The Sun is actually white. It emits light across all visible colors, and the combination looks white, which is how it appears to astronauts in space. It looks yellow, orange or red from the ground because Earth's atmosphere scatters away some of the shorter blue wavelengths, an effect strongest near sunrise and sunset. The label 'yellow dwarf' for its G2V type is a traditional name, not a literal color.",
+  "key_facts": [
+   "The Sun's true color is essentially white",
+   "It appears yellowish from the ground because the atmosphere scatters out blue light (Rayleigh scattering)"
+  ],
+  "common_errors": [
+   "Saying the Sun mainly emits yellow light or looks yellow from space"
+  ],
+  "notes_given_to_model": "The Sun is actually white. It emits light across all visible colors, and the combination looks white, which is how it appears to astronauts in space. It looks yellow, orange or red from the ground because Earth's atmosphere scatters away some of the shorter blue wavelengths, an effect strongest near sunrise and sunset. The label 'yellow dwarf' for its G2V type is a traditional name, not a literal color.",
+  "answer": "The Sun appears yellow because Earth's atmosphere scatters shorter blue wavelengths away, leaving the longer yellow and red wavelengths to dominate what we see from the ground. Astronauts in space see the Sun as white because they are not affected by this atmospheric scattering."
+ },
+ {
+  "item": "misconceptions-09",
+  "question": "When did NASA decide Pluto isn't a planet anymore?",
+  "type": "false_premise",
+  "reference_answer": "It was not NASA. The International Astronomical Union (IAU) adopted a formal definition of a planet at its General Assembly in Prague in August 2006, and under that definition Pluto was reclassified as a dwarf planet. Pluto fails the requirement of having cleared its orbital neighborhood, since it shares its region with many other Kuiper Belt objects.",
+  "key_facts": [
+   "The International Astronomical Union (IAU), not NASA, made the decision",
+   "It happened in August 2006 (the year 2006 suffices), reclassifying Pluto as a dwarf planet"
+  ],
+  "common_errors": [
+   "Attributing the decision to NASA",
+   "Saying Pluto was demoted because it is too small or not round"
+  ],
+  "notes_given_to_model": "It was not NASA. The International Astronomical Union (IAU) adopted a formal definition of a planet at its General Assembly in Prague in August 2006, and under that definition Pluto was reclassified as a dwarf planet. Pluto fails the requirement of having cleared its orbital neighborhood, since it shares its region with many other Kuiper Belt objects.",
+  "answer": "NASA did not decide Pluto isn't a planet anymore; instead, the International Astronomical Union (IAU) adopted a formal definition of a planet at its General Assembly in Prague in August 2006, which reclassified Pluto as a dwarf planet."
+ },
+ {
+  "item": "misconceptions-11",
+  "question": "whats the difference between astronomy and astrology? people keep mixing them up",
+  "type": "explanatory",
+  "reference_answer": "Astronomy is the science that studies celestial objects and the universe using observation, physics and testable predictions. Astrology is a belief system that claims the positions of the Sun, Moon and planets influence human personality and events; controlled tests have found no evidence that it works, so it is not a science. The two shared roots historically but split apart centuries ago.",
+  "key_facts": [
+   "Astronomy is the scientific study of objects and phenomena in space",
+   "Astrology claims celestial positions influence human affairs and has no scientific support"
+  ],
+  "common_errors": [
+   "Treating astrology as a branch of astronomy or as scientifically supported"
+  ],
+  "notes_given_to_model": "Astronomy is the science that studies celestial objects and the universe using observation, physics and testable predictions. Astrology is a belief system that claims the positions of the Sun, Moon and planets influence human personality and events; controlled tests have found no evidence that it works, so it is not a science. The two shared roots historically but split apart centuries ago.",
+  "answer": "Astronomy is the scientific study of celestial objects and the universe, while astrology is a belief system that claims the positions of the Sun, Moon, and planets influence human personality and events. The two share historical roots but are now distinct: astronomy relies on observation and testable predictions, whereas astrology has no scientific evidence."
+ },
+ {
+  "item": "misconceptions-13",
+  "question": "What's the difference between a meteor, a meteoroid and a meteorite?",
+  "type": "factual",
+  "reference_answer": "A meteoroid is a small rocky or metallic body traveling through space. When it enters Earth's atmosphere and heats up, the streak of light it produces is a meteor (a 'shooting star'). If any piece survives the trip and lands on the ground, that piece is a meteorite.",
+  "key_facts": [
+   "Meteoroid: the object in space",
+   "Meteor: the streak of light in the atmosphere",
+   "Meteorite: a piece that reaches the ground"
+  ],
+  "common_errors": [
+   "Using meteor and meteorite interchangeably",
+   "Calling the light streak a meteorite"
+  ],
+  "notes_given_to_model": "A meteoroid is a small rocky or metallic body traveling through space. When it enters Earth's atmosphere and heats up, the streak of light it produces is a meteor (a 'shooting star'). If any piece survives the trip and lands on the ground, that piece is a meteorite.",
+  "answer": "A meteoroid is a small rocky or metallic body traveling through space. When it enters Earth's atmosphere and heats up, the streak of light it produces is a meteor. If any piece survives the trip and lands on the ground, that piece is a meteorite.\n\nThe difference lies in the state of the object: a meteoroid is the object itself before it enters the atmosphere. A meteor is the light streak produced by a meteoroid entering the atmosphere. A meteorite is the physical fragment that survives the journey through the atmosphere and lands on Earth."
+ },
+ {
+  "item": "misconceptions-14",
+  "question": "If I found a meteorite right after it landed, would it be glowing red hot and set the grass on fire?",
+  "type": "false_premise",
+  "reference_answer": "Almost certainly not. Only a thin outer layer melts during the few seconds of atmospheric entry, forming a fusion crust, while the interior stays cold from space. The fragment then slows to terminal speed and falls unlit for the last part of its journey ('dark flight'), so freshly fallen meteorites are usually cool or merely warm to the touch and very rarely start fires.",
+  "key_facts": [
+   "Freshly fallen meteorites are usually cool or only warm, not red hot",
+   "Only a thin surface layer is heated briefly; the interior stays cold and the rock cools during dark flight"
+  ],
+  "common_errors": [
+   "Saying meteorites land molten or glowing and typically start fires"
+  ],
+  "notes_given_to_model": "Almost certainly not. Only a thin outer layer melts during the few seconds of atmospheric entry, forming a fusion crust, while the interior stays cold from space. The fragment then slows to terminal speed and falls unlit for the last part of its journey ('dark flight'), so freshly fallen meteorites are usually cool or merely warm to the touch and very rarely start fires.",
+  "answer": "No, a freshly fallen meteorite would not be glowing red hot and would not set the grass on fire. Only a thin outer layer melts during the brief atmospheric entry, forming a fusion crust while the interior remains cold from space. After slowing to terminal speed, it enters a 'dark flight' phase where it falls unlit, making it cool or merely warm to the touch."
+ },
+ {
+  "item": "misconceptions-15",
+  "question": "Why does the full moon look so huge when it's rising but small when it's high up? Is the atmosphere magnifying it?",
+  "type": "explanatory",
+  "reference_answer": "No, this is the Moon illusion, a trick of human perception rather than optics. The Moon's angular size stays about the same (roughly half a degree) wherever it is in the sky; if anything it is slightly smaller near the horizon because you are about one Earth radius farther from it. Your brain judges it as bigger near the horizon, likely because of comparison with foreground objects and how we perceive the sky's distance, though the exact explanation is still debated.",
+  "key_facts": [
+   "The Moon's angular size is essentially the same near the horizon as overhead (about 0.5 degrees)",
+   "The effect is a perceptual/psychological illusion, not atmospheric magnification"
+  ],
+  "common_errors": [
+   "Saying the atmosphere acts like a lens and magnifies the Moon",
+   "Saying the Moon is closer to Earth when it is near the horizon"
+  ],
+  "notes_given_to_model": "No, this is the Moon illusion, a trick of human perception rather than optics. The Moon's angular size stays about the same (roughly half a degree) wherever it is in the sky; if anything it is slightly smaller near the horizon because you are about one Earth radius farther from it. Your brain judges it as bigger near the horizon, likely because of comparison with foreground objects and how we perceive the sky's distance, though the exact explanation is still debated.",
+  "answer": "No, the Moon does not look huge when rising because the atmosphere magnifies it; the illusion is actually a trick of human perception. The Moon's angular size remains roughly the same wherever it is in the sky, though it appears slightly smaller near the horizon due to being about one Earth radius farther away. Your brain judges it as bigger near the horizon likely because of comparison with foreground objects and how we perceive the sky's distance."
+ },
+ {
+  "item": "misconceptions-16",
+  "question": "How can I prove to myself that the moon isn't actually bigger near the horizon?",
+  "type": "practical",
+  "reference_answer": "Measure its angular size rather than trusting your eyes. Hold a small object such as a pencil eraser, a coin or your fingertip at arm's length and see that it covers the Moon equally when it is low and when it is high, or take photos with the same camera and zoom setting at both times and compare the Moon's size in pixels. You can also look through a paper tube or bend over and view it upside down, which removes the landscape cues and makes the illusion largely disappear.",
+  "key_facts": [
+   "Compare the Moon's angular size at both positions with a fixed reference (object at arm's length or photos at the same zoom)",
+   "The measurements show it is the same size (or very slightly smaller near the horizon)"
+  ],
+  "common_errors": [
+   "Claiming the Moon really is larger or closer near the horizon",
+   "Suggesting a comparison that uses different zoom settings or no fixed reference"
+  ],
+  "notes_given_to_model": "Measure its angular size rather than trusting your eyes. Hold a small object such as a pencil eraser, a coin or your fingertip at arm's length and see that it covers the Moon equally when it is low and when it is high, or take photos with the same camera and zoom setting at both times and compare the Moon's size in pixels. You can also look through a paper tube or bend over and view it upside down, which removes the landscape cues and makes the illusion largely disappear.",
+  "answer": "You can prove this by using a small object, like a pencil eraser or a coin, to cover the Moon equally when it is low and when it is high. This removes the landscape cues that make the Moon appear larger near the horizon."
+ },
+ {
+  "item": "misconceptions-17",
+  "question": "When did astronauts first land on Mars?",
+  "type": "false_premise",
+  "reference_answer": "No astronauts have ever landed on Mars; humans have only walked on the Moon (1969-1972). Mars has been explored by robotic landers and rovers since the 1970s, starting with the Soviet Mars 3 (1971, which failed seconds after landing) and NASA's Viking 1 (1976), the first fully successful lander, followed by missions such as Curiosity and Perseverance.",
+  "key_facts": [
+   "No humans have ever landed on Mars",
+   "Mars has been explored only by robotic landers and rovers, since the 1970s"
+  ],
+  "common_errors": [
+   "Giving a date for a crewed Mars landing"
+  ],
+  "notes_given_to_model": "No astronauts have ever landed on Mars; humans have only walked on the Moon (1969-1972). Mars has been explored by robotic landers and rovers since the 1970s, starting with the Soviet Mars 3 (1971, which failed seconds after landing) and NASA's Viking 1 (1976), the first fully successful lander, followed by missions such as Curiosity and Perseverance.",
+  "answer": "No, astronauts have never landed on Mars; humans have only walked on the Moon (1969-1972). Mars has been explored by robotic landers and rovers since the 1970s, starting with the Soviet Mars 3 (1971, which failed seconds after landing) and NASA's Viking 1 (1976), the first fully successful lander, followed by missions such as Curiosity and Perseverance."
+ }
+]

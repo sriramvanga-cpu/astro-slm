@@ -1,0 +1,228 @@
+[
+ {
+  "item": "stars-10",
+  "question": "what's the most common type of star in our galaxy?",
+  "type": "factual",
+  "reference_answer": "Red dwarfs: small, cool, dim M-type main-sequence stars with roughly 0.08 to 0.6 times the Sun's mass. They make up about three-quarters of the stars in the Milky Way, yet none is easily visible to the naked eye, so they don't dominate the night sky; even the nearest star, Proxima Centauri, is a red dwarf far too faint to see without a telescope. They use their fuel so slowly that they can shine for trillions of years.",
+  "key_facts": [
+   "Red dwarfs (cool, low-mass M-type main-sequence stars) are the most common type of star",
+   "They make up the large majority of stars (commonly quoted as roughly three-quarters; 70-80% acceptable)"
+  ],
+  "common_errors": [
+   "Says Sun-like (G-type, yellow) stars are the most common",
+   "Says red giants or white dwarfs are the most common type"
+  ],
+  "notes_given_to_model": "Red dwarfs: small, cool, dim M-type main-sequence stars with roughly 0.08 to 0.6 times the Sun's mass. They make up about three-quarters of the stars in the Milky Way, yet none is easily visible to the naked eye, so they don't dominate the night sky; even the nearest star, Proxima Centauri, is a red dwarf far too faint to see without a telescope. They use their fuel so slowly that they can shine for trillions of years.",
+  "answer": "The most common type of star in our galaxy is the red dwarf. They make up about three-quarters of all stars in the Milky Way."
+ },
+ {
+  "item": "stars-11",
+  "question": "just got my first telescope and even at max zoom the stars are still tiny dots. is something wrong with it?",
+  "type": "practical",
+  "reference_answer": "Nothing is wrong; that is exactly how stars should look. Even the largest-looking stars are only a few hundredths of an arcsecond across, while atmospheric turbulence (seeing) and the telescope's own resolving power limit detail to around 1 arcsecond, so every star stays a point (or a tiny disk with faint diffraction rings) at any magnification, and extra power only magnifies the blur. A sharp pinpoint means you are in focus; a big fuzzy disk or doughnut means you are out of focus. Save the magnification for the Moon, planets and double stars, where it does reveal detail.",
+  "key_facts": [
+   "This is normal: stars are so distant that their angular sizes are far too small to show as disks in any backyard telescope",
+   "More magnification cannot reveal a star's surface; it only enlarges the blur from the atmosphere and optics, so stars stay points"
+  ],
+  "common_errors": [
+   "Says a higher-power eyepiece, a Barlow or a bigger telescope will show stars as disks with visible surfaces",
+   "Says the telescope must be faulty because stars appear as points"
+  ],
+  "notes_given_to_model": "Nothing is wrong; that is exactly how stars should look. Even the largest-looking stars are only a few hundredths of an arcsecond across, while atmospheric turbulence (seeing) and the telescope's own resolving power limit detail to around 1 arcsecond, so every star stays a point (or a tiny disk with faint diffraction rings) at any magnification, and extra power only magnifies the blur. A sharp pinpoint means you are in focus; a big fuzzy disk or doughnut means you are out of focus. Save the magnification for the Moon, planets and double stars, where it does reveal detail.",
+  "answer": "No, there is nothing wrong with your telescope; the stars appearing as tiny dots is exactly how they should look. Even the largest-looking stars are only a few hundredths of an arcsecond across, while atmospheric turbulence and the telescope's own resolving power limit detail to around 1 arcsecond, so every star stays a point (or a tiny disk with faint diffraction rings) at any magnification, and extra power only magnifies the blur. A sharp pinpoint means you are in focus; a big fuzzy disk or doughnut means you are out of focus. Save the magnification for the Moon, planets and double stars, where it does reveal detail."
+ },
+ {
+  "item": "stars-12",
+  "question": "why do brighter stars get lower magnitude numbers, like sirius being negative? and how much brighter is a mag 1 star than a mag 6 star?",
+  "type": "factual",
+  "reference_answer": "The magnitude scale is a historical ranking going back to the ancient Greeks (Hipparchus, as recorded by Ptolemy): the brightest stars were 'first magnitude' and the faintest visible ones 'sixth magnitude', so lower numbers mean brighter, and very bright objects end up at zero or negative values (Vega is about 0, Sirius about -1.46, Venus around -4). In 1856 Norman Pogson put the scale on a precise logarithmic footing: a difference of 5 magnitudes is defined as exactly a factor of 100 in brightness, so each magnitude is a factor of about 2.512. A magnitude 1 star is therefore 100 times brighter than a magnitude 6 star.",
+  "key_facts": [
+   "The scale comes from an ancient ranking in which the brightest stars were 'first magnitude', so smaller (and negative) numbers mean brighter",
+   "The scale is logarithmic: 5 magnitudes is a factor of 100 (about 2.5 times per magnitude), so a magnitude 1 star is 100 times brighter than a magnitude 6 star"
+  ],
+  "common_errors": [
+   "Says a magnitude 1 star is 5 or 6 times brighter (treating the scale as linear)",
+   "Says magnitude measures a star's size or distance rather than its brightness"
+  ],
+  "notes_given_to_model": "The magnitude scale is a historical ranking going back to the ancient Greeks (Hipparchus, as recorded by Ptolemy): the brightest stars were 'first magnitude' and the faintest visible ones 'sixth magnitude', so lower numbers mean brighter, and very bright objects end up at zero or negative values (Vega is about 0, Sirius about -1.46, Venus around -4). In 1856 Norman Pogson put the scale on a precise logarithmic footing: a difference of 5 magnitudes is defined as exactly a factor of 100 in brightness, so each magnitude is a factor of about 2.512. A magnitude 1 star is therefore 100 times brighter than a magnitude 6 star.",
+  "answer": "Brighter stars receive lower magnitude numbers because the scale is logarithmic, where a decrease in magnitude indicates an increase in brightness. Sirius is negative because it is exceptionally bright, exceeding the standard magnitude scale's limit of zero. A magnitude 1 star is approximately 251.2 times brighter than a magnitude 6 star."
+ },
+ {
+  "item": "stars-13",
+  "question": "How does parallax actually work for measuring the distance to a star, and where does the parsec come from?",
+  "type": "explanatory",
+  "reference_answer": "As Earth orbits the Sun, a nearby star appears to shift slightly back and forth against much more distant background stars; observing it from opposite sides of the orbit, six months apart, gives the largest shift. The parallax angle p is half of that total shift (the angle that 1 AU subtends as seen from the star), and the distance in parsecs is simply d = 1/p with p in arcseconds, so smaller parallaxes mean greater distances. A parsec ('parallax second') is the distance at which a star would show a parallax of exactly 1 arcsecond: about 3.26 light-years, or 206,265 AU. Even the nearest star, Proxima Centauri, has a parallax of only about 0.77 arcseconds, which is why these measurements need extremely precise instruments such as ESA's Gaia spacecraft.",
+  "key_facts": [
+   "Parallax is the apparent shift of a nearby star against distant background stars caused by Earth's motion around the Sun (e.g., viewing it six months apart)",
+   "Distance in parsecs = 1 / parallax angle in arcseconds (a smaller parallax means a more distant star)",
+   "One parsec is the distance at which the parallax is 1 arcsecond, about 3.26 light-years (3.2-3.3 acceptable)"
+  ],
+  "common_errors": [
+   "Says the shift is caused by the star's own motion through space",
+   "Says a parsec is a unit of time or equal to one light-year"
+  ],
+  "notes_given_to_model": "As Earth orbits the Sun, a nearby star appears to shift slightly back and forth against much more distant background stars; observing it from opposite sides of the orbit, six months apart, gives the largest shift. The parallax angle p is half of that total shift (the angle that 1 AU subtends as seen from the star), and the distance in parsecs is simply d = 1/p with p in arcseconds, so smaller parallaxes mean greater distances. A parsec ('parallax second') is the distance at which a star would show a parallax of exactly 1 arcsecond: about 3.26 light-years, or 206,265 AU. Even the nearest star, Proxima Centauri, has a parallax of only about 0.77 arcseconds, which is why these measurements need extremely precise instruments such as ESA's Gaia spacecraft.",
+  "answer": "Parallax works by observing a star from two different points in Earth's orbit, six months apart. This creates a small angular shift in the star's position against distant background stars. The angle of this shift is the parallax angle, and the distance is calculated using the formula d = 1/p, where p is the parallax angle in arcseconds. The parsec comes from the fact that a parallax of 1 arcsecond corresponds to a distance of 1 parsec, which is approximately 3.26 light-years or 206,265 AU."
+ },
+ {
+  "item": "stars-14",
+  "question": "what do the letters O B A F G K M mean when astronomers classify stars?",
+  "type": "factual",
+  "reference_answer": "They are spectral classes, arranged in order of decreasing surface temperature: O stars are the hottest (blue, above about 30,000 K), followed by B (blue-white), A (white), F (yellow-white), G (yellow, like the Sun at about 5,800 K), K (orange), down to M stars, the coolest (red, below about 3,800 K). The odd order comes from an older alphabetical scheme based on the strength of hydrogen absorption lines; Annie Jump Cannon dropped and rearranged letters into a smooth sequence that was later understood to be a temperature sequence. Each class is split into subclasses 0-9 (the Sun is G2), and a Roman numeral gives the luminosity class (V for main-sequence dwarfs).",
+  "key_facts": [
+   "They are spectral classes (based on stars' spectra) arranged in order of decreasing surface temperature",
+   "O stars are the hottest (blue) and M stars the coolest (red)"
+  ],
+  "common_errors": [
+   "Reverses the order (e.g., says O stars are the coolest or M stars the hottest)",
+   "Says the letters indicate star size, age or distance rather than temperature-ordered spectral types"
+  ],
+  "notes_given_to_model": "They are spectral classes, arranged in order of decreasing surface temperature: O stars are the hottest (blue, above about 30,000 K), followed by B (blue-white), A (white), F (yellow-white), G (yellow, like the Sun at about 5,800 K), K (orange), down to M stars, the coolest (red, below about 3,800 K). The odd order comes from an older alphabetical scheme based on the strength of hydrogen absorption lines; Annie Jump Cannon dropped and rearranged letters into a smooth sequence that was later understood to be a temperature sequence. Each class is split into subclasses 0-9 (the Sun is G2), and a Roman numeral gives the luminosity class (V for main-sequence dwarfs).",
+  "answer": "The letters O, B, A, F, G, K, and M represent the spectral classes of stars, which are arranged in order of decreasing surface temperature. O stars are the hottest (blue, above about 30,000 K), while M stars are the coolest (red, below about 3,800 K). Each class is further split into subclasses from 0 to 9, and a Roman numeral indicates the luminosity class for main-sequence dwarfs."
+ },
+ {
+  "item": "stars-15",
+  "question": "can someone explain the H-R diagram simply? what is the 'main sequence' exactly?",
+  "type": "explanatory",
+  "reference_answer": "The Hertzsprung-Russell diagram plots stars' luminosity (or absolute magnitude) against their surface temperature (or spectral type/colour), traditionally with the hottest stars on the left. Most stars fall along a diagonal band running from hot, luminous blue stars at the upper left to cool, dim red dwarfs at the lower right: that band is the main sequence. Main-sequence stars are those fusing hydrogen into helium in their cores, the phase in which stars spend about 90% of their lives, and where a star sits on the band is set mainly by its mass (more massive means hotter and more luminous). Giants and supergiants lie above and to the right of the main sequence, and white dwarfs below and to the left.",
+  "key_facts": [
+   "The H-R diagram plots luminosity (or absolute magnitude) against surface temperature (or spectral type/colour)",
+   "The main sequence is the band where stars sit while fusing hydrogen into helium in their cores, the longest phase of their lives"
+  ],
+  "common_errors": [
+   "Describes the main sequence as a path each star travels along as it ages (e.g., stars slide from blue to red along it)",
+   "Places the hottest stars on the right or the most luminous stars at the bottom"
+  ],
+  "notes_given_to_model": "The Hertzsprung-Russell diagram plots stars' luminosity (or absolute magnitude) against their surface temperature (or spectral type/colour), traditionally with the hottest stars on the left. Most stars fall along a diagonal band running from hot, luminous blue stars at the upper left to cool, dim red dwarfs at the lower right: that band is the main sequence. Main-sequence stars are those fusing hydrogen into helium in their cores, the phase in which stars spend about 90% of their lives, and where a star sits on the band is set mainly by its mass (more massive means hotter and more luminous). Giants and supergiants lie above and to the right of the main sequence, and white dwarfs below and to the left.",
+  "answer": "The Hertzsprung-Russell diagram is a map that shows how stars behave based on their temperature and brightness. It looks like a diagonal band where hot, bright blue stars are at the top left, and cool, dim red stars are at the bottom right. The 'main sequence' is the main diagonal band where most stars sit; it represents the normal life cycle of a star, where it fuses hydrogen into helium in its core."
+ },
+ {
+  "item": "stars-16",
+  "question": "how do pulsars expand and shrink so fast? some of them pulse hundreds of times a second",
+  "type": "false_premise",
+  "reference_answer": "They don't expand and shrink; the name is misleading. A pulsar is a rapidly spinning, strongly magnetised neutron star, the roughly 20 km-wide collapsed core left behind by a massive star's supernova. It emits beams of radiation from near its magnetic poles, and because the magnetic axis is tilted relative to the spin axis the beams sweep around like a lighthouse, so we see a pulse each time a beam crosses our line of sight and the pulse period is the rotation period. Periods range from about a millisecond to several seconds or more; the fastest, 'millisecond pulsars', were spun up by accreting matter from a companion star.",
+  "key_facts": [
+   "Pulsars do not physically pulsate; the pulses are a lighthouse effect as beams of radiation sweep past Earth with each rotation",
+   "A pulsar is a rapidly rotating, strongly magnetised neutron star"
+  ],
+  "common_errors": [
+   "Accepts that pulsars physically expand and contract",
+   "Says pulsars are white dwarfs, black holes or ordinary stars"
+  ],
+  "notes_given_to_model": "They don't expand and shrink; the name is misleading. A pulsar is a rapidly spinning, strongly magnetised neutron star, the roughly 20 km-wide collapsed core left behind by a massive star's supernova. It emits beams of radiation from near its magnetic poles, and because the magnetic axis is tilted relative to the spin axis the beams sweep around like a lighthouse, so we see a pulse each time a beam crosses our line of sight and the pulse period is the rotation period. Periods range from about a millisecond to several seconds or more; the fastest, 'millisecond pulsars', were spun up by accreting matter from a companion star.",
+  "answer": "The name is misleading because pulsars do not expand or shrink; they are incredibly compact objects. The rapid pulsing is caused by the beams sweeping around like a lighthouse due to the tilted magnetic axis relative to the spin axis."
+ },
+ {
+  "item": "stars-17",
+  "question": "Is Betelgeuse about to go supernova? And would it be dangerous for Earth when it does?",
+  "type": "factual",
+  "reference_answer": "Betelgeuse is a red supergiant that is expected to end its life as a core-collapse supernova, but nobody can predict when: most estimates put it somewhere within roughly the next 100,000 years, so it is unlikely to happen in our lifetimes. Its 'Great Dimming' in 2019-2020 turned out to be caused by a dust cloud formed from material the star ejected, not a sign of imminent explosion. At roughly 550-700 light-years away it is far too distant to harm Earth; a supernova would need to be within a few tens of light-years (roughly 25-50 ly) to seriously damage our ozone layer. When it does explode it will simply be a spectacular sight, bright enough to see in daylight for weeks or months.",
+  "key_facts": [
+   "It is expected to explode eventually, but the timing cannot be predicted and is probably far off (estimates are typically up to about 100,000 years; any answer framing it as unpredictable and not known to be imminent is acceptable)",
+   "It poses no danger to Earth because it is several hundred light-years away (about 500-700 ly); a supernova would have to be within roughly 50 light-years to be harmful"
+  ],
+  "common_errors": [
+   "States it will definitely explode within years or decades, or that the 2019-2020 dimming showed an explosion was imminent",
+   "Says the explosion would endanger life on Earth"
+  ],
+  "notes_given_to_model": "Betelgeuse is a red supergiant that is expected to end its life as a core-collapse supernova, but nobody can predict when: most estimates put it somewhere within roughly the next 100,000 years, so it is unlikely to happen in our lifetimes. Its 'Great Dimming' in 2019-2020 turned out to be caused by a dust cloud formed from material the star ejected, not a sign of imminent explosion. At roughly 550-700 light-years away it is far too distant to harm Earth; a supernova would need to be within a few tens of light-years (roughly 25-50 ly) to seriously damage our ozone layer. When it does explode it will simply be a spectacular sight, bright enough to see in daylight for weeks or months.",
+  "answer": "No, Betelgeuse is not about to go supernova; it is estimated to explode in roughly the next 100,000 years. It is far too distant to harm Earth, and even if it did, the explosion would be a spectacular sight rather than a threat to our ozone layer."
+ },
+ {
+  "item": "stars-18",
+  "question": "sirius is the brightest star at night so it must be one of the biggest stars right?",
+  "type": "false_premise",
+  "reference_answer": "No. Sirius A is a fairly ordinary white A-type main-sequence star, only about 1.7 times the Sun's diameter and about twice its mass, though roughly 25 times as luminous. It looks so bright mainly because it is very close, about 8.6 light-years away, making it one of our nearest stellar neighbours. Many stars that look fainter are vastly bigger and more luminous, such as the supergiants Rigel and Betelgeuse, but they are hundreds of light-years away.",
+  "key_facts": [
+   "No: Sirius is not a giant; it is a main-sequence star only modestly larger than the Sun (about 1.7 times its diameter; 1.5-2 times acceptable)",
+   "It appears so bright mainly because it is close, about 8.6 light-years away (8.5-8.7 ly acceptable)"
+  ],
+  "common_errors": [
+   "Agrees that Sirius is a giant or supergiant star",
+   "Says Sirius is the most luminous (intrinsically brightest) star visible, confusing apparent brightness with luminosity"
+  ],
+  "notes_given_to_model": "No. Sirius A is a fairly ordinary white A-type main-sequence star, only about 1.7 times the Sun's diameter and about twice its mass, though roughly 25 times as luminous. It looks so bright mainly because it is very close, about 8.6 light-years away, making it one of our nearest stellar neighbours. Many stars that look fainter are vastly bigger and more luminous, such as the supergiants Rigel and Betelgeuse, but they are hundreds of light-years away.",
+  "answer": "No, Sirius is not the biggest star in the sky; it is actually quite small compared to giants like Rigel and Betelgeuse. While Sirius is a bright A-type main-sequence star, it is only about 1.7 times the size of the Sun and roughly twice its mass. Its apparent brightness comes from its proximity, being about 8.6 light-years away, rather than its size."
+ },
+ {
+  "item": "stars-19",
+  "question": "how does the transit method find planets around other stars, and what can it actually tell us about the planet?",
+  "type": "explanatory",
+  "reference_answer": "If a planet's orbit is lined up nearly edge-on from our point of view, the planet passes in front of its star once per orbit and blocks a small fraction of its light, producing a tiny, repeating dip in the star's brightness. The time between dips gives the orbital period, and the depth of the dip gives the planet's size relative to the star (depth is roughly the square of planet radius divided by star radius: about 1% for a Jupiter-size planet and 0.01% for an Earth-size planet crossing a Sun-like star). Transits alone don't give the planet's mass, which usually needs radial-velocity follow-up, but starlight filtering through the planet's atmosphere during a transit can reveal its composition (transmission spectroscopy, e.g., with JWST). Missions such as Kepler and TESS have found thousands of planets this way.",
+  "key_facts": [
+   "A planet crossing in front of its star causes a small, periodic dip in the star's brightness (this only works for orbits seen nearly edge-on)",
+   "The depth of the dip gives the planet's radius relative to the star, and the interval between dips gives the orbital period"
+  ],
+  "common_errors": [
+   "Claims the transit method directly measures the planet's mass",
+   "Describes detecting the star's wobble or Doppler shift (confusing it with the radial-velocity method)"
+  ],
+  "notes_given_to_model": "If a planet's orbit is lined up nearly edge-on from our point of view, the planet passes in front of its star once per orbit and blocks a small fraction of its light, producing a tiny, repeating dip in the star's brightness. The time between dips gives the orbital period, and the depth of the dip gives the planet's size relative to the star (depth is roughly the square of planet radius divided by star radius: about 1% for a Jupiter-size planet and 0.01% for an Earth-size planet crossing a Sun-like star). Transits alone don't give the planet's mass, which usually needs radial-velocity follow-up, but starlight filtering through the planet's atmosphere during a transit can reveal its composition (transmission spectroscopy, e.g., with JWST). Missions such as Kepler and TESS have found thousands of planets this way.",
+  "answer": "The transit method finds planets by observing how they block a small fraction of a star's light when they pass in front of it. This method can tell us about the planet's size and orbital period, but it cannot determine the planet's mass or composition."
+ },
+ {
+  "item": "stars-20",
+  "question": "if massive stars have way more fuel than the sun, why do they burn out so much faster?",
+  "type": "explanatory",
+  "reference_answer": "Because a star's luminosity, its rate of fuel use, rises much faster than its mass. A massive star's stronger gravity squeezes its core to much higher pressures and temperatures, and fusion rates are extremely sensitive to temperature, so on the main sequence luminosity scales roughly as mass to the power 3-4. A star with 10 times the Sun's fuel shines thousands of times more brightly, so it uses up its core hydrogen in only about 20-30 million years, versus about 10 billion years for the Sun; the most massive stars last only a few million years, while small red dwarfs can last trillions.",
+  "key_facts": [
+   "Luminosity (the rate of fuel use) rises much more steeply than mass (roughly L proportional to M^3 to M^4), so massive stars exhaust their fuel far sooner",
+   "This is because stronger gravity gives massive stars much hotter, denser cores, where fusion runs enormously faster"
+  ],
+  "common_errors": [
+   "Says a star's lifetime increases with (or is simply proportional to) its mass"
+  ],
+  "notes_given_to_model": "Because a star's luminosity, its rate of fuel use, rises much faster than its mass. A massive star's stronger gravity squeezes its core to much higher pressures and temperatures, and fusion rates are extremely sensitive to temperature, so on the main sequence luminosity scales roughly as mass to the power 3-4. A star with 10 times the Sun's fuel shines thousands of times more brightly, so it uses up its core hydrogen in only about 20-30 million years, versus about 10 billion years for the Sun; the most massive stars last only a few million years, while small red dwarfs can last trillions.",
+  "answer": "Massive stars burn out much faster because their much higher mass creates significantly stronger gravity, which squeezes their cores to much higher pressures and temperatures. This extreme environment makes the fusion rates extremely sensitive to temperature, causing the stars to consume their fuel at a rate roughly proportional to the cube of their mass. Consequently, a massive star with 10 times the Sun's mass shines thousands of times brighter and uses up its core hydrogen in only about 20-30 million years, compared to the Sun's 10 billion years."
+ },
+ {
+  "item": "stars-21",
+  "question": "whats the difference between a nova and a supernova",
+  "type": "explanatory",
+  "reference_answer": "A nova occurs in a close binary where a white dwarf pulls hydrogen-rich gas from a companion star; when enough builds up on its surface it ignites in a runaway thermonuclear explosion that blasts off that surface layer, brightening the system by a factor of thousands to around a million before it fades over weeks to months. The white dwarf survives, and the process can repeat (recurrent novae). A supernova is vastly more powerful and involves the whole star: either the core collapse of a massive star (types II, Ib and Ic), leaving a neutron star or black hole, or the complete thermonuclear destruction of a white dwarf (type Ia). At peak a supernova can briefly outshine its entire host galaxy, thousands of times or more brighter than a nova.",
+  "key_facts": [
+   "A nova is a thermonuclear explosion on the surface of a white dwarf that has accreted gas from a binary companion; the white dwarf survives and can erupt again",
+   "A supernova destroys or collapses the whole star: either core collapse of a massive star or the complete thermonuclear disruption of a white dwarf",
+   "A supernova is far more energetic and luminous than a nova (typically thousands of times or more; it can rival its host galaxy)"
+  ],
+  "common_errors": [
+   "Says a nova is the birth of a new star",
+   "Says a nova destroys the star or is a small version of the same core-collapse process as a supernova"
+  ],
+  "notes_given_to_model": "A nova occurs in a close binary where a white dwarf pulls hydrogen-rich gas from a companion star; when enough builds up on its surface it ignites in a runaway thermonuclear explosion that blasts off that surface layer, brightening the system by a factor of thousands to around a million before it fades over weeks to months. The white dwarf survives, and the process can repeat (recurrent novae). A supernova is vastly more powerful and involves the whole star: either the core collapse of a massive star (types II, Ib and Ic), leaving a neutron star or black hole, or the complete thermonuclear destruction of a white dwarf (type Ia). At peak a supernova can briefly outshine its entire host galaxy, thousands of times or more brighter than a nova.",
+  "answer": "A nova is a relatively weak explosion that happens on a white dwarf star, while a supernova is a much more powerful event that involves the entire star."
+ },
+ {
+  "item": "stars-22",
+  "question": "people keep saying albireo is the prettiest double star. what will i actually see in a small telescope, and how much magnification do i need?",
+  "type": "practical",
+  "reference_answer": "Albireo (Beta Cygni, the 'beak' of Cygnus the Swan, at the foot of the Northern Cross) is a wide pair about 35 arcseconds apart, so it splits cleanly at low power, around 20-30x in almost any small telescope; high magnification is unnecessary. You'll see a brighter golden-orange star (about magnitude 3, a cool K-type giant near 4,300 K) beside a fainter blue star (about magnitude 5, a hot B-type star near 13,000 K); the colour contrast is the attraction, and it is a nice demonstration that star colour reflects temperature. Whether the two are a true binary was long debated; Gaia measurements suggest they are probably just a chance alignment at slightly different distances, not an orbiting pair.",
+  "key_facts": [
+   "You see a brighter golden/orange-yellow star with a fainter blue (or blue-green) companion",
+   "The pair is wide (about 35 arcseconds; 30-40 acceptable) and splits easily at low magnification (around 20-30x is enough) in any small telescope"
+  ],
+  "common_errors": [
+   "Says high magnification (e.g., 150x or more) or a large telescope is needed to split it",
+   "Reverses the colours or temperatures (e.g., says the blue star is the cooler one)"
+  ],
+  "notes_given_to_model": "Albireo (Beta Cygni, the 'beak' of Cygnus the Swan, at the foot of the Northern Cross) is a wide pair about 35 arcseconds apart, so it splits cleanly at low power, around 20-30x in almost any small telescope; high magnification is unnecessary. You'll see a brighter golden-orange star (about magnitude 3, a cool K-type giant near 4,300 K) beside a fainter blue star (about magnitude 5, a hot B-type star near 13,000 K); the colour contrast is the attraction, and it is a nice demonstration that star colour reflects temperature. Whether the two are a true binary was long debated; Gaia measurements suggest they are probably just a chance alignment at slightly different distances, not an orbiting pair.",
+  "answer": "You will see a bright golden-orange giant star and a fainter blue star that are actually just a chance alignment, not a binary pair. To view them, you only need a small telescope with magnification between 20x and 30x."
+ },
+ {
+  "item": "stars-23",
+  "question": "why does fusion inside massive stars stop at iron, and what happens to the core once it does?",
+  "type": "explanatory",
+  "reference_answer": "Iron-group nuclei (iron-56, nickel-62) have the highest binding energy per nucleon, so fusing them into heavier elements absorbs energy instead of releasing it. Once silicon burning has built an inert iron core, there is no fusion energy source left to replace what the core loses; when the core reaches roughly 1.4 solar masses or so, electron degeneracy pressure can no longer hold it up, and electron captures and photodisintegration of iron sap its pressure further. The core collapses in well under a second to nuclear density, forming a proto-neutron star; the rebound and an enormous flood of neutrinos drive a shock that blows off the star's outer layers as a core-collapse supernova, leaving a neutron star or, in some cases, a black hole.",
+  "key_facts": [
+   "Iron (and other iron-peak nuclei) has the highest or near-highest binding energy per nucleon, so fusing it consumes energy rather than releasing it",
+   "With no energy source, the iron core can no longer support itself against gravity and collapses catastrophically",
+   "The collapse triggers a core-collapse supernova that leaves a neutron star or a black hole"
+  ],
+  "common_errors": [
+   "Says fusion stops at iron because the star has run out of hydrogen, or because iron is too heavy or the core too cold to fuse it",
+   "Says the supernova is powered by fusing iron"
+  ],
+  "notes_given_to_model": "Iron-group nuclei (iron-56, nickel-62) have the highest binding energy per nucleon, so fusing them into heavier elements absorbs energy instead of releasing it. Once silicon burning has built an inert iron core, there is no fusion energy source left to replace what the core loses; when the core reaches roughly 1.4 solar masses or so, electron degeneracy pressure can no longer hold it up, and electron captures and photodisintegration of iron sap its pressure further. The core collapses in well under a second to nuclear density, forming a proto-neutron star; the rebound and an enormous flood of neutrinos drive a shock that blows off the star's outer layers as a core-collapse supernova, leaving a neutron star or, in some cases, a black hole.",
+  "answer": "Fusion stops at iron because iron-56 and nickel-62 have the highest binding energy per nucleon, meaning they are the most stable nuclei. Fusing lighter elements into heavier ones releases energy, but breaking down heavier elements into lighter ones requires energy. Once the core reaches iron, there is no net energy release from fusion, so the core can no longer support itself against gravity.\n\nWhen the core collapses to nuclear density, electron degeneracy pressure fails, and the star undergoes a supernova explosion. This event leaves behind a neutron star or a black hole."
+ }
+]

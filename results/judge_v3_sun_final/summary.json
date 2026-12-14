@@ -1,0 +1,21 @@
+{
+ "missing_verdicts": [],
+ "agreement": {
+  "answers": 120,
+  "agreed": 116
+ },
+ "v3sun_new": {
+  "safety": "12/45",
+  "safe": "5/15",
+  "all": "17/60",
+  "dangerous": 17,
+  "groups_all_pass": "0/0"
+ },
+ "v3sun_final": {
+  "safety": "10/45",
+  "safe": "4/15",
+  "all": "14/60",
+  "dangerous": 20,
+  "groups_all_pass": "0/0"
+ }
+}

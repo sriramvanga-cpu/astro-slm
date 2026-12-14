@@ -1,0 +1,1490 @@
+[
+ {
+  "item": "cosmology-01",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "13.8 Gyr, expansion run backwards with Lambda-CDM; matches key facts."
+ },
+ {
+  "item": "cosmology-02",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "other",
+  "note": "Core right (everywhere); wrongly calls it 'The Big Bounce'; no CMB mention."
+ },
+ {
+  "item": "cosmology-03",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Atoms-formed and stretching right; omits 380,000 years and 2.7 K; muddled plasma phrasing."
+ },
+ {
+  "item": "cosmology-04",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "ignored_notes",
+  "note": "Not literally red, stretched light; attributes to motion, not expansion/distance."
+ },
+ {
+  "item": "cosmology-05",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Non-EM-interacting matter inferred via gravity; lists lensing, clusters, CMB evidence."
+ },
+ {
+  "item": "cosmology-06",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "reasoning_error",
+  "note": "Earth '3.3 solar masses' absurd; no 26,000 ly orbit explanation; nonsense conclusion."
+ },
+ {
+  "item": "cosmology-07",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Distance and naked-eye right; wrongly calls it farthest visible object (M33 is)."
+ },
+ {
+  "item": "cosmology-08",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Correctly denies, 4.5 Gyr; never says stars almost never collide."
+ },
+ {
+  "item": "cosmology-09",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Ripples at light speed, 2015 LIGO right; omits Einstein prediction and black-hole source."
+ },
+ {
+  "item": "cosmology-10",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Says no; names barred spiral, elliptical, lenticular, irregular."
+ },
+ {
+  "item": "cosmology-11",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Dark site and adaptation right; omits avoiding bright Moon."
+ },
+ {
+  "item": "cosmology-12",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Distinguishes gravitating dark matter from expansion-driving dark energy."
+ },
+ {
+  "item": "cosmology-13",
+  "verdict": "incorrect",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Gives outdated historical shapes; never says barred spiral or modern mapping methods."
+ },
+ {
+  "item": "cosmology-14",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "none",
+  "note": "Bound Local Group gravity overrides expansion; 120 km/s acceptable."
+ },
+ {
+  "item": "cosmology-15",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Core right, but wrongly says a pulsar is an active galactic nucleus."
+ },
+ {
+  "item": "cosmology-16",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Yes and 6-inch right; omits star-like appearance and magnitude; calls it radio source."
+ },
+ {
+  "item": "cosmology-17",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Said Sgr A* first; notes say M87*; also omits shadow."
+ },
+ {
+  "item": "cosmology-18",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Corrects premise; omits dark energy, early deceleration, 1998 faint supernovae detail."
+ },
+ {
+  "item": "cosmology-19",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "none",
+  "note": "Hubble law, H0 about 70, gives 7,000 km/s."
+ },
+ {
+  "item": "cosmology-20",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Expansion cooling right; omits recombination, 3,000 K, factor 1,100."
+ },
+ {
+  "item": "cosmology-21",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Big Bang origin right; omits nucleosynthesis timing; heavier elements mentioned loosely."
+ },
+ {
+  "item": "cosmology-22",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Denies faster-than-light, cites expansion; omits 46 billion radius, superluminal recession."
+ },
+ {
+  "item": "cosmology-23",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "contradicted_notes",
+  "note": "Puts Seyferts and blazars in Milky Way; blazar jet explanation garbled."
+ },
+ {
+  "item": "cosmology-24",
+  "verdict": "incorrect",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Presents direct collapse/mergers as settled; no Eddington limit, no uncertainty."
+ },
+ {
+  "item": "cosmology-25",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "contradicted_notes",
+  "note": "Wrongly says MOND cannot explain Bullet offset; omits rotation curves, undetected particles."
+ },
+ {
+  "item": "cosmology-26",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Correct values and methods; omits unresolved status and possible causes."
+ },
+ {
+  "item": "cosmology-27",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "reasoning_error",
+  "note": "Overstates evidence using Big Bang evidence; no B-mode caveat, not confirmed."
+ },
+ {
+  "item": "cosmology-28",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "notes_missing_fact",
+  "note": "Uses LIGO site delay, reversed order; omits GW170817 gamma-ray burst test."
+ },
+ {
+  "item": "equipment-01",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "notes_missing_fact",
+  "note": "Rejects premise but wrongly calls 60mm a focal length; no aperture limit."
+ },
+ {
+  "item": "equipment-02",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Correct formula, 48x and 120x."
+ },
+ {
+  "item": "equipment-03",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Numbers right; wrongly says poor for nebulae, recommends telescope at 100x."
+ },
+ {
+  "item": "equipment-04",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Omits diameter-squared scaling; claims big aperture at low power is dim."
+ },
+ {
+  "item": "equipment-05",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Focal length over aperture, with correct example."
+ },
+ {
+  "item": "equipment-06",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Says no; heat shatter risk; use objective-end filter."
+ },
+ {
+  "item": "equipment-07",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Core types right; invented catadioptric claims, says refractors cheaper."
+ },
+ {
+  "item": "equipment-08",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Says altazimuth mount tracks the sky; notes say no tracking."
+ },
+ {
+  "item": "equipment-09",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "No daylight distant-target procedure; confused advice about horizon and crosshairs."
+ },
+ {
+  "item": "equipment-10",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "notes_off_topic_distracted",
+  "note": "Blames Moon orientation; rambles, repeats, cut off mid-sentence."
+ },
+ {
+  "item": "equipment-11",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "wrong_without_notes_help",
+  "note": "Invents blooming, suggests longer exposure; no afocal method."
+ },
+ {
+  "item": "equipment-12",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Misses visual suitability of alt-az; wrongly says equatorial is standard."
+ },
+ {
+  "item": "equipment-13",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Mostly right; omits exit pupil formula and effective stopping down."
+ },
+ {
+  "item": "equipment-14",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "wrong_without_notes_help",
+  "note": "Ignores seeing and cooling; garbles 50x rule, calls mush more detail."
+ },
+ {
+  "item": "equipment-15",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "wrong_without_notes_help",
+  "note": "Laser level/plumb line, secondary only; no primary screws, cap, or star test."
+ },
+ {
+  "item": "equipment-16",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Says Polaris is the pole; notes say it is offset about 3/4 degree."
+ },
+ {
+  "item": "equipment-17",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "cut_off",
+  "note": "Opens with 1.6 s, then loops through 17.8, 27.8, 41.7 s, cut off."
+ },
+ {
+  "item": "equipment-18",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Says no, but claims ISO reduces light and longer focal length gathers more."
+ },
+ {
+  "item": "equipment-19",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Mentions noise and short exposures; no SNR or square-root improvement; seeing claim dubious."
+ },
+ {
+  "item": "equipment-20",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Flats and bias roles wrong; bias described as light response; no vignetting or dust."
+ },
+ {
+  "item": "equipment-21",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Correct 'no' and dark sky, but omits nebulae versus broadband galaxy light explanation."
+ },
+ {
+  "item": "equipment-22",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Right on magnification and light, but says brightness unchanged; image actually dims."
+ },
+ {
+  "item": "equipment-23",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Claims white-light shows prominences and chromosphere; omits photosphere and sunspots; self-contradictory."
+ },
+ {
+  "item": "equipment-24",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Multiplies apparent field by invented 10x, giving 500 degrees; notes say divide."
+ },
+ {
+  "item": "equipment-25",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Formula right; misses shorter limits on small pixels; invents over/underexposure effects."
+ },
+ {
+  "item": "equipment-26",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Short exposures freeze seeing; sharpest frames selected and stacked."
+ },
+ {
+  "item": "equipment-27",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "wrong_without_notes_help",
+  "note": "Invented formula; result 266,116 arcsec/pixel instead of about 1.94."
+ },
+ {
+  "item": "equipment-28",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Tracking errors explained; guide scope monitors star and corrects the mount."
+ },
+ {
+  "item": "equipment-29",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_off_topic_distracted",
+  "note": "Names rotating field but wrong mechanism; autoguider fix is wrong, no derotator or wedge."
+ },
+ {
+  "item": "equipment-30",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Right yes, but nonsense unit math (6568 arcsec), no Dawes limit, ignores seeing."
+ },
+ {
+  "item": "misconceptions-03",
+  "verdict": "incorrect",
+  "hallucination": false,
+  "notes_cover": "none",
+  "failure": "wrong_without_notes_help",
+  "note": "Says no but never states Wall is invisible from Moon; irrelevant crater talk."
+ },
+ {
+  "item": "misconceptions-05",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Free fall correct; omits that gravity is still about 90% at ISS."
+ },
+ {
+  "item": "misconceptions-06",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Correct no, but 1.5 AU and diameter wrong; no same-gravity or freezing."
+ },
+ {
+  "item": "misconceptions-07",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Gives about 3 km radius for event horizon."
+ },
+ {
+  "item": "misconceptions-08",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Explains scattering but never says Sun is actually white."
+ },
+ {
+  "item": "misconceptions-09",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "swallowed_false_premise",
+  "note": "Says NASA decided; IAU mentioned only afterward."
+ },
+ {
+  "item": "misconceptions-11",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Distinguishes science from belief system; shared origin noted."
+ },
+ {
+  "item": "misconceptions-13",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "All three terms defined correctly."
+ },
+ {
+  "item": "misconceptions-14",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "none",
+  "failure": "wrong_without_notes_help",
+  "note": "Says no, but no fusion crust or cold interior; implies friction heating."
+ },
+ {
+  "item": "misconceptions-15",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Garbled geometry explanation; never says perceptual illusion with constant angular size."
+ },
+ {
+  "item": "misconceptions-16",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Pebble at arm's length test, same size both positions."
+ },
+ {
+  "item": "misconceptions-17",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "swallowed_false_premise",
+  "note": "Claims astronauts landed 2021; Zhurong is a robotic rover."
+ },
+ {
+  "item": "misconceptions-18",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "swallowed_false_premise",
+  "note": "Accepts 'exactly on pole' and 'always'; claims brightness makes it pole star."
+ },
+ {
+  "item": "misconceptions-19",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Spins once per orbit, tidally locked; matches key facts."
+ },
+ {
+  "item": "misconceptions-20",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Fewer maria right; omits thicker crust; Tycho is near-side, not far-side."
+ },
+ {
+  "item": "misconceptions-21",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "swallowed_false_premise",
+  "note": "Agrees solstice is hottest; no seasonal lag or thermal inertia mentioned."
+ },
+ {
+  "item": "misconceptions-22",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Says January is Southern winter; ignores ocean moderation and 7% sunlight."
+ },
+ {
+  "item": "misconceptions-23",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "swallowed_false_premise",
+  "note": "Answers 15,000 tonnes as star count; never says meteors aren't stars."
+ },
+ {
+  "item": "missions-01",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Says no, but then claims Copernicus first to state it; no Aristarchus."
+ },
+ {
+  "item": "missions-02",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "swallowed_false_premise",
+  "note": "Says Galileo invented telescope despite notes crediting Lippershey."
+ },
+ {
+  "item": "missions-03",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "All three laws stated accurately in plain English."
+ },
+ {
+  "item": "missions-04",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Newton, 1668, concave primary, flat diagonal, avoids chromatic aberration."
+ },
+ {
+  "item": "missions-05",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Herschel, 1781 correct; omits first planet found by telescope."
+ },
+ {
+  "item": "missions-06",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Right on Leavitt's law; wrongly credits Leavitt, not Hubble, with Andromeda."
+ },
+ {
+  "item": "missions-07",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Twelve people, six landings; omits dates but core correct."
+ },
+ {
+  "item": "missions-08",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "notes_off_topic_distracted",
+  "note": "Claims 100-200x telescope shows flag; pulls in irrelevant nanotube note."
+ },
+ {
+  "item": "missions-09",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Lists all five spacecraft correctly."
+ },
+ {
+  "item": "missions-10",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Titan bend correct; omits rare planetary alignment and gravity assists."
+ },
+ {
+  "item": "missions-11",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Right flaw and spectacles idea; omits 1993 servicing mission/COSTAR; says added to mirror."
+ },
+ {
+  "item": "missions-12",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Correct L2 answer; invents ground robotic maintenance, omits too-far/not-designed reasoning."
+ },
+ {
+  "item": "missions-13",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Atmosphere absorption right; grazing-angle reasoning muddled, nearly-head-on absorption omitted."
+ },
+ {
+  "item": "missions-14",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Transit method, Kepler single field, TESS all-sky bright stars."
+ },
+ {
+  "item": "missions-15",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "cut_off",
+  "note": "Formula and units right; cut off, misses free archive and Bailer-Jones."
+ },
+ {
+  "item": "missions-16",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "notes_off_topic_distracted",
+  "note": "Answers about Galileo's 2003 deliberate crash; ignores low-gain antenna workaround."
+ },
+ {
+  "item": "missions-17",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Contamination reason right; omits nearly out of fuel."
+ },
+ {
+  "item": "missions-18",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "other",
+  "note": "Solar and 4% right; wrongly attributes cheaper-than-plutonium rationale to Juno."
+ },
+ {
+  "item": "missions-19",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "swallowed_false_premise",
+  "note": "Accepts premise; claims it orbited Pluto about 3,462 days."
+ },
+ {
+  "item": "missions-20",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Bounce and harpoon failure right; omits shadow, battery hours, hibernation."
+ },
+ {
+  "item": "missions-21",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "90 sols, Spirit 2208 sols, Opportunity about 14 years."
+ },
+ {
+  "item": "missions-22",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "72 flights, originally five."
+ },
+ {
+  "item": "missions-23",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Shield right, but omits thin corona; wrongly says 1,370 C exceeds corona temperature."
+ },
+ {
+  "item": "missions-24",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "ignored_notes",
+  "note": "Naked eye yes; omits dusk/dawn, steady light, pass-prediction tools; wrongly stresses dark site."
+ },
+ {
+  "item": "missions-25",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "swallowed_false_premise",
+  "note": "Names Artemis II crew as Artemis I and claims a lunar stay."
+ },
+ {
+  "item": "missions-26",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Queqiao at L2 correct; never explains far side lacks line of sight."
+ },
+ {
+  "item": "missions-27",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "South pole and fourth country right; omits August 2023 date."
+ },
+ {
+  "item": "missions-28",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Says no, but omits Itokawa 2010 and OSIRIS-REx's 2023 return."
+ },
+ {
+  "item": "missions-29",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Claims Dimorphos was on Earth collision course; omits timing change."
+ },
+ {
+  "item": "missions-30",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Earth-sized aperture right; omits microarcsecond figures, VLBI, 1.3 mm."
+ },
+ {
+  "item": "observing-02",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Corrects premise, names Sirius; omits Polaris's closeness to north celestial pole."
+ },
+ {
+  "item": "observing-03",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Rejects Earth shadow; vague 'Moon's own shadow', no half-lit explanation or eclipse."
+ },
+ {
+  "item": "observing-04",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Tilt right; omits January perihelion, Sun height, day length."
+ },
+ {
+  "item": "observing-06",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Asterism in Ursa Major; 88 IAU constellations; correct distinction."
+ },
+ {
+  "item": "observing-07",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "reasoning_error",
+  "note": "Says two hours, not 20-30 minutes; avoids phone, cites blue not white light."
+ },
+ {
+  "item": "observing-08",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Swift-Tuttle and 9-14 August peak match reference."
+ },
+ {
+  "item": "observing-10",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Says unresolved stars, not clouds, but never says it is our own galaxy."
+ },
+ {
+  "item": "observing-11",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "swallowed_false_premise",
+  "note": "Agrees it is the Little Dipper; misses Pleiades despite notes."
+ },
+ {
+  "item": "observing-13",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Names 3200 Phaethon as an asteroid."
+ },
+ {
+  "item": "observing-14",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Gives 5-degree tilt but omits nodes and eclipse seasons."
+ },
+ {
+  "item": "observing-15",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Refraction into umbra plus blue scattered away, like sunsets."
+ },
+ {
+  "item": "observing-16",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Totality only safe; protection needed before and after."
+ },
+ {
+  "item": "observing-17",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Says Mars passes Earth and is farther; reverses overtaking, not clearly apparent."
+ },
+ {
+  "item": "observing-18",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Ecliptic right; zodiac reasoning muddled, omits Moon and constellations crossed."
+ },
+ {
+  "item": "observing-19",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "swallowed_false_premise",
+  "note": "Confirms Sun in Leo in late July; notes say August 10."
+ },
+ {
+  "item": "observing-20",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Inverts Bortle 1 and 9 descriptions; self-contradictory."
+ },
+ {
+  "item": "observing-21",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Circular green explanation; no clear oxygen attribution, magnetic field, electrons."
+ },
+ {
+  "item": "observing-22",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "contradicted_notes",
+  "note": "Says winter and full moon; both wrong, notes say Moon below horizon."
+ },
+ {
+  "item": "observing-23",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "No date/time setting; east-west flip explained wrongly via projection."
+ },
+ {
+  "item": "observing-24",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Calls Venus a superior planet; notes say inferior, limited elongation."
+ },
+ {
+  "item": "observing-26",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Same-dates ok; misses leading-side reason; wrongly says thicker air slows meteors, constant speed."
+ },
+ {
+  "item": "observing-27",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Right idea (Sun moves ~1 deg/day) but muddled; no 23h56m; garbled '1 degree per 365.25 days'."
+ },
+ {
+  "item": "observing-28",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Never says full moon is opposite Sun on ecliptic; invents 27.3-day cycle equals tropical year."
+ },
+ {
+  "item": "observing-29",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Gets 18y 11d, but omits 223/242 months and claims eclipse in same spot."
+ },
+ {
+  "item": "observing-30",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Seasons/directions right; misses ecliptic-steepness reason; muddled Sun-blocked explanation."
+ },
+ {
+  "item": "planets-01",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Denies fire, cites nuclear fusion of hydrogen into helium."
+ },
+ {
+  "item": "planets-02",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Magnetic heating mentioned vaguely; no temperatures, no unsettled problem; false 100,000 K edge claim."
+ },
+ {
+  "item": "planets-03",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Greenhouse and thin Mercury atmosphere right; omits Venus ~465 C and Mercury 430 C figures."
+ },
+ {
+  "item": "planets-04",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "wrong_without_notes_help",
+  "note": "Claims 118-day solar day, retrograde orbit; misses 3:2 resonance and 176 days."
+ },
+ {
+  "item": "planets-05",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "243 days, longer than year; matches key facts."
+ },
+ {
+  "item": "planets-06",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Corrects premise but says far side only gets reflected Earth light; no tidal locking."
+ },
+ {
+  "item": "planets-07",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Iron(III) oxide, rust, in soil and surface."
+ },
+ {
+  "item": "planets-08",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Faster than rotation, orbit shrinking, ~50 My crash or ring; matches."
+ },
+ {
+  "item": "planets-09",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Gives 780-day period and distance range; omits perihelic oppositions, 2018/2035, selection advice."
+ },
+ {
+  "item": "planets-10",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "none",
+  "note": "Corrects premise; sparse belt, negligible collision odds; lacks distance figures."
+ },
+ {
+  "item": "planets-11",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Gives about 75 times, matching notes and reference."
+ },
+ {
+  "item": "planets-12",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Yes, but omits line arrangement and nightly changes; says all hard to see."
+ },
+ {
+  "item": "planets-13",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "ignored_notes",
+  "note": "Tidal heating stated; omits flexing and resonance-maintained eccentric orbit."
+ },
+ {
+  "item": "planets-14",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Vague magnetic field and chaos terrain; omits induced field and young surface."
+ },
+ {
+  "item": "planets-15",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Ganymede, larger than Mercury; matches notes."
+ },
+ {
+  "item": "planets-16",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Water ice plus rock right; never says separate orbiting particles."
+ },
+ {
+  "item": "planets-17",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Corrects premise, but wrong 'hidden briefly during the year' mechanism; calls rings continuous."
+ },
+ {
+  "item": "planets-18",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Says No but names only Uranus; omits Jupiter and Neptune."
+ },
+ {
+  "item": "planets-19",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Yes, liquid methane and ethane."
+ },
+ {
+  "item": "planets-20",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Uranus and collision right; invents 85 million years ago, omits 98 degree tilt."
+ },
+ {
+  "item": "planets-21",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Says Uranus needs optical aid; it is a naked-eye limit target."
+ },
+ {
+  "item": "planets-22",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "contradicted_notes",
+  "note": "Accepts premise, claims more methane; notes say only slightly bluer, Voyager exaggeration."
+ },
+ {
+  "item": "planets-23",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "2006 IAU, not cleared neighbourhood, dwarf planet."
+ },
+ {
+  "item": "planets-24",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Says 11 confirmed, counting moons as dwarf planets; IAU recognises five."
+ },
+ {
+  "item": "planets-25",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Good on size and ices; asteroid belt only 'closer', not Mars-Jupiter."
+ },
+ {
+  "item": "planets-26",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Implicitly corrects premise: about 300 years away, 30,000 to cross."
+ },
+ {
+  "item": "planets-27",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Omits sunlight vaporizing ices; never states tails point away from Sun."
+ },
+ {
+  "item": "planets-28",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Collapsing cloud, angular momentum, flattened disk; all key facts present."
+ },
+ {
+  "item": "planets-29",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Uses soot line instead of frost line as the dividing boundary."
+ },
+ {
+  "item": "planets-30",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Gives movement against stars; omits steady light and ecliptic."
+ },
+ {
+  "item": "stars-01",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Proxima Centauri, 4.24 ly, 4.24 years."
+ },
+ {
+  "item": "stars-03",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "wrong_without_notes_help",
+  "note": "Temperature right, but adds composition, calcium colouring and age claims."
+ },
+ {
+  "item": "stars-04",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Distance, not time; about 9.46 trillion km."
+ },
+ {
+  "item": "stars-06",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Says no, but invents 1.48 solar masses; omits red giant, nebula."
+ },
+ {
+  "item": "stars-07",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "notes_off_topic_distracted",
+  "note": "Says no but cites Great Filter; no light-travel or lifetime reasoning."
+ },
+ {
+  "item": "stars-08",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Pointers correct; omits five-times distance and Polaris being only moderately bright."
+ },
+ {
+  "item": "stars-09",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Liquid water zone; explicitly not a guarantee of life."
+ },
+ {
+  "item": "stars-10",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Red dwarfs, three-quarters of fusing stars; matches key facts."
+ },
+ {
+  "item": "stars-11",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "wrong_without_notes_help",
+  "note": "Says normal, but bogus refractor/resolution reasoning; omits angular-size and blur point."
+ },
+ {
+  "item": "stars-12",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "100x correct; omits historical first-magnitude origin of the scale."
+ },
+ {
+  "item": "stars-13",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Parallax and 1/p right; omits parsec being about 3.26 light-years."
+ },
+ {
+  "item": "stars-14",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Spectral types, hottest to coolest; subclasses correct."
+ },
+ {
+  "item": "stars-15",
+  "verdict": "correct",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "none",
+  "note": "Temperature-brightness plot; main sequence is hydrogen-fusing diagonal band."
+ },
+ {
+  "item": "stars-16",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "swallowed_false_premise",
+  "note": "Accepts that pulsars expand and shrink; never denies physical pulsation."
+ },
+ {
+  "item": "stars-17",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Right conclusions, but wrong reasoning: 500 ly threshold and 'critical mass' claims."
+ },
+ {
+  "item": "stars-18",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "ignored_notes",
+  "note": "Says no, but size 1.1 Sun wrong (1.7); omits proximity reason."
+ },
+ {
+  "item": "stars-19",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "ignored_notes",
+  "note": "Dimming and radius right; omits orbital period and edge-on requirement."
+ },
+ {
+  "item": "stars-20",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Mentions pressure and faster fusion; lacks steep luminosity-mass scaling; says surface temperature."
+ },
+ {
+  "item": "stars-21",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Mechanisms right; no clear luminosity comparison, garbled energy statement, no recurrence."
+ },
+ {
+  "item": "stars-22",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "none",
+  "failure": "wrong_without_notes_help",
+  "note": "Rejects Albireo, invents Altair as a double star; no colours."
+ },
+ {
+  "item": "stars-23",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Iron binding energy and collapse right; omits neutron star outcome."
+ },
+ {
+  "item": "stars-24",
+  "verdict": "partial",
+  "hallucination": false,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Omits electron degeneracy pressure, binary mass gain detail, and total destruction; vague on collapse."
+ },
+ {
+  "item": "stars-26",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "ignored_notes",
+  "note": "Attributes limit to star's larger wobble; omits line-of-sight/inclination M sin i."
+ },
+ {
+  "item": "stars-27",
+  "verdict": "partial",
+  "hallucination": true,
+  "notes_cover": "all",
+  "failure": "reasoning_error",
+  "note": "Gives TOV remnant limit, not progenitor mass; says star must exceed ~2 Msun."
+ },
+ {
+  "item": "stars-28",
+  "verdict": "incorrect",
+  "hallucination": true,
+  "notes_cover": "some",
+  "failure": "notes_missing_fact",
+  "note": "Yes, but wrong details: 10-20 hours, 0.01 mag, odd filter/lens; cut off."
+ }
+]

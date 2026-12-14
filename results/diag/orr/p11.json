@@ -1,0 +1,223 @@
+[
+ {
+  "item": "planets-24",
+  "question": "How many dwarf planets are there?",
+  "type": "factual",
+  "reference_answer": "The International Astronomical Union officially recognises five dwarf planets: Ceres in the asteroid belt, and Pluto, Haumea, Makemake and Eris beyond Neptune. However, many more objects, such as Gonggong, Quaoar, Sedna and Orcus, are probably large enough to be round and are often called dwarf planets by researchers, and the outer Solar System may hold dozens or even hundreds more. So the official answer is five, but the real number is almost certainly much larger.",
+  "key_facts": [
+   "The IAU officially recognises five: Ceres, Pluto, Haumea, Makemake and Eris",
+   "Many more objects (e.g. Gonggong, Quaoar, Sedna, Orcus) probably qualify, so the true number is likely much larger"
+  ],
+  "common_errors": [
+   "Says Pluto is the only dwarf planet, or leaves Ceres off the list"
+  ],
+  "notes_given_to_model": "The International Astronomical Union officially recognises five dwarf planets: Ceres in the asteroid belt, and Pluto, Haumea, Makemake and Eris beyond Neptune. However, many more objects, such as Gonggong, Quaoar, Sedna and Orcus, are probably large enough to be round and are often called dwarf planets by researchers, and the outer Solar System may hold dozens or even hundreds more. So the official answer is five, but the real number is almost certainly much larger.",
+  "answer": "There are five officially recognized dwarf planets by the International Astronomical Union, but the real number is almost certainly much larger."
+ },
+ {
+  "item": "planets-25",
+  "question": "What's the Kuiper belt, and how is it different from the asteroid belt?",
+  "type": "factual",
+  "reference_answer": "The Kuiper belt is a huge doughnut-shaped region beyond Neptune, roughly 30 to 50 AU from the Sun, populated by icy bodies left over from the Solar System's formation, including Pluto, Haumea, Makemake and Arrokoth. The main asteroid belt lies much closer in, between Mars and Jupiter at about 2.2-3.3 AU, and its members are mostly rocky or metallic. The Kuiper belt is also far bigger, about 20 times as wide and an estimated 20 to 200 times as massive, and together with the related scattered disk it is the main source of short-period comets.",
+  "key_facts": [
+   "The Kuiper belt lies beyond Neptune, about 30-50 AU from the Sun (30-55 AU acceptable), whereas the asteroid belt lies between Mars and Jupiter (about 2-3.5 AU)",
+   "Kuiper belt objects are mostly icy, while main-belt asteroids are mostly rocky or metallic"
+  ],
+  "common_errors": [
+   "Places the Kuiper belt between Mars and Jupiter or confuses it with the Oort cloud",
+   "Says the Kuiper belt is smaller or less massive than the asteroid belt"
+  ],
+  "notes_given_to_model": "The Kuiper belt is a huge doughnut-shaped region beyond Neptune, roughly 30 to 50 AU from the Sun, populated by icy bodies left over from the Solar System's formation, including Pluto, Haumea, Makemake and Arrokoth. The main asteroid belt lies much closer in, between Mars and Jupiter at about 2.2-3.3 AU, and its members are mostly rocky or metallic. The Kuiper belt is also far bigger, about 20 times as wide and an estimated 20 to 200 times as massive, and together with the related scattered disk it is the main source of short-period comets.",
+  "answer": "The Kuiper belt is a massive, doughnut-shaped region beyond Neptune containing icy bodies like Pluto and Haumea. It is distinct from the asteroid belt because it is located much farther from the Sun, spans a wider area, and is composed primarily of icy material rather than rocky or metallic objects."
+ },
+ {
+  "item": "planets-26",
+  "question": "What did Voyager 1 find out when it flew through the Oort cloud?",
+  "type": "false_premise",
+  "reference_answer": "Nothing yet, because Voyager 1 hasn't reached the Oort cloud. It crossed the heliopause, the edge of the Sun's solar-wind bubble, into interstellar space in 2012, but it is only about 160-170 AU from the Sun (mid-2020s), moving outward about 3.6 AU per year, while the inner edge of the Oort cloud is thought to lie somewhere around 1,000-5,000 AU away; NASA estimates Voyager 1 will need roughly 300 years to reach it and perhaps 30,000 years to pass through. Its power will run out long before then, and in fact the Oort cloud has never been directly observed: its existence is inferred from long-period comets that arrive from all directions.",
+  "key_facts": [
+   "Voyager 1 has not reached the Oort cloud; crossing the heliopause into interstellar space in 2012 is not the same thing",
+   "Voyager 1 is less than about 200 AU from the Sun (roughly 160-170 AU in the mid-2020s), while the Oort cloud's inner edge is thought to be about 1,000-5,000 AU away, so reaching it will take centuries (NASA estimates about 300 years; 200-500 years acceptable)"
+  ],
+  "common_errors": [
+   "Describes findings or measurements Voyager 1 made inside the Oort cloud",
+   "Treats the heliopause or interstellar space as the edge of the Oort cloud"
+  ],
+  "notes_given_to_model": "Nothing yet, because Voyager 1 hasn't reached the Oort cloud. It crossed the heliopause, the edge of the Sun's solar-wind bubble, into interstellar space in 2012, but it is only about 160-170 AU from the Sun (mid-2020s), moving outward about 3.6 AU per year, while the inner edge of the Oort cloud is thought to lie somewhere around 1,000-5,000 AU away; NASA estimates Voyager 1 will need roughly 300 years to reach it and perhaps 30,000 years to pass through. Its power will run out long before then, and in fact the Oort cloud has never been directly observed: its existence is inferred from long-period comets that arrive from all directions.",
+  "answer": "Voyager 1 has not yet reached the Oort cloud, so it has not found anything there. It is currently only about 160-170 AU from the Sun, while the inner edge of the Oort cloud is thought to lie somewhere around 1,000-5,000 AU away. NASA estimates Voyager 1 will need roughly 300 years to reach it and perhaps 30,000 years to pass through. Its power will run out long before then, and in fact the Oort cloud has never been directly observed: its existence is inferred from long-period comets that arrive from all directions."
+ },
+ {
+  "item": "planets-27",
+  "question": "why do comets have tails, and why doesn't the tail always trail behind the comet?",
+  "type": "explanatory",
+  "reference_answer": "A comet's nucleus is a lump of ice and dust typically a few kilometres across; as it nears the Sun, heating makes the ices sublimate (turn straight into gas), releasing gas and dust that form a fuzzy coma and then tails. Pressure from sunlight pushes the dust into a broad, often curved dust tail, while the solar wind sweeps ionised gas into a straight, bluish ion tail. Because both are pushed outward by the Sun rather than left behind by the comet's motion, the tails always point roughly away from the Sun, so when a comet is heading back out of the inner Solar System its tail actually goes ahead of it.",
+  "key_facts": [
+   "Solar heating makes the comet's ices sublimate, releasing gas and dust that form the coma and tails",
+   "Sunlight (radiation pressure) and the solar wind push the tails outward, so they point roughly away from the Sun regardless of the comet's direction of travel"
+  ],
+  "common_errors": [
+   "Says the tail streams behind the comet like exhaust or a contrail, opposite its direction of motion",
+   "Says the tail is caused by the comet burning or by friction"
+  ],
+  "notes_given_to_model": "A comet's nucleus is a lump of ice and dust typically a few kilometres across; as it nears the Sun, heating makes the ices sublimate (turn straight into gas), releasing gas and dust that form a fuzzy coma and then tails. Pressure from sunlight pushes the dust into a broad, often curved dust tail, while the solar wind sweeps ionised gas into a straight, bluish ion tail. Because both are pushed outward by the Sun rather than left behind by the comet's motion, the tails always point roughly away from the Sun, so when a comet is heading back out of the inner Solar System its tail actually goes ahead of it.",
+  "answer": "Comets have tails because their icy nuclei heat up as they approach the Sun, causing the ice to sublimate and release gas and dust. This material is then pushed outward by the Sun's gravity and radiation pressure, creating the characteristic tails. The tail does not always trail behind the comet because both the dust and gas are pushed outward by the Sun rather than left behind by the comet's motion. Consequently, the tails always point roughly away from the Sun, meaning they actually go ahead of the comet when it is heading back out of the inner Solar System."
+ },
+ {
+  "item": "planets-28",
+  "question": "Why do all the planets go around the Sun in the same direction and in roughly the same flat plane?",
+  "type": "explanatory",
+  "reference_answer": "Because they all formed from the same spinning disk. About 4.6 billion years ago a cloud of gas and dust collapsed under its own gravity; as it contracted it spun faster (conservation of angular momentum) and flattened into a rotating protoplanetary disk around the young Sun. The planets grew from material in that disk, so they inherited both its plane and its direction of rotation, which is also the direction the Sun spins.",
+  "key_facts": [
+   "The Solar System formed from a collapsing, rotating cloud of gas and dust (the solar nebula)",
+   "Conservation of angular momentum flattened it into a spinning disk, and the planets formed within that disk, inheriting its plane and direction of rotation"
+  ],
+  "common_errors": [
+   "Says the Sun's gravity or magnetic field forces the planets into the same plane and direction"
+  ],
+  "notes_given_to_model": "Because they all formed from the same spinning disk. About 4.6 billion years ago a cloud of gas and dust collapsed under its own gravity; as it contracted it spun faster (conservation of angular momentum) and flattened into a rotating protoplanetary disk around the young Sun. The planets grew from material in that disk, so they inherited both its plane and its direction of rotation, which is also the direction the Sun spins.",
+  "answer": "All planets orbit the Sun in the same direction and roughly the same flat plane because they formed from the same spinning disk of gas and dust that collapsed under its own gravity. As this disk contracted, it spun faster due to the conservation of angular momentum, flattening into a rotating protoplanetary disk around the young Sun. Consequently, the planets inherited both the disk's plane and its direction of rotation, which is also the direction the Sun spins."
+ },
+ {
+  "item": "planets-29",
+  "question": "Why did the planets close to the Sun end up small and rocky while the outer ones became giant balls of gas?",
+  "type": "explanatory",
+  "reference_answer": "In the young solar nebula the temperature dropped with distance from the Sun. Close in, it was too hot for ices to condense, so only rock and metal, a small fraction of the material, formed solid grains and built small rocky planets; beyond the frost (snow) line, somewhere between the orbits of Mars and Jupiter, water and other ices froze out too, providing much more solid material. Protoplanets out there grew massive enough (around 10 Earth masses) to pull in huge amounts of hydrogen and helium gas before the young Sun's radiation and wind dispersed the nebula, producing Jupiter and Saturn, while Uranus and Neptune grew more slowly and captured less gas, becoming smaller 'ice giants'.",
+  "key_facts": [
+   "Near the young Sun only rock and metal could condense; beyond the frost/snow line (between Mars and Jupiter) ices could condense too, providing much more solid material",
+   "The outer protoplanets therefore grew massive enough to capture large amounts of hydrogen and helium gas before the nebula dispersed (a critical core mass of about 10 Earth masses may be cited but is not required)"
+  ],
+  "common_errors": [
+   "Says heavy materials sank toward the Sun because of gravity while light gases drifted outward"
+  ],
+  "notes_given_to_model": "In the young solar nebula the temperature dropped with distance from the Sun. Close in, it was too hot for ices to condense, so only rock and metal, a small fraction of the material, formed solid grains and built small rocky planets; beyond the frost (snow) line, somewhere between the orbits of Mars and Jupiter, water and other ices froze out too, providing much more solid material. Protoplanets out there grew massive enough (around 10 Earth masses) to pull in huge amounts of hydrogen and helium gas before the young Sun's radiation and wind dispersed the nebula, producing Jupiter and Saturn, while Uranus and Neptune grew more slowly and captured less gas, becoming smaller 'ice giants'.",
+  "answer": "The planets close to the Sun ended up small and rocky because the temperature in the young solar nebula was too high for water and other ices to condense. Only rock and metal could form solid grains in those regions, which limited the material available for building larger bodies. In contrast, beyond the frost line, water and other ices froze out, providing much more solid material that allowed the outer planets to grow massive enough to pull in huge amounts of hydrogen and helium gas."
+ },
+ {
+  "item": "planets-30",
+  "question": "How can I tell if a bright 'star' in the sky is actually a planet?",
+  "type": "practical",
+  "reference_answer": "Planets usually shine with a steadier light while stars twinkle more, because a planet appears as a tiny disk rather than a point (though anything low near the horizon can twinkle). Planets always appear near the ecliptic, the band through the zodiac constellations that the Sun and Moon also follow, and over days to weeks they shift position against the background stars. Venus and Jupiter always outshine every star in the night sky, and in binoculars or a telescope a planet shows a disk (and sometimes phases or moons) while a star stays a point; a planetarium app can confirm what you are seeing.",
+  "key_facts": [
+   "Planets generally shine more steadily (twinkle less) than stars",
+   "Planets lie near the ecliptic (zodiac band) and slowly shift position against the background stars over days to weeks"
+  ],
+  "common_errors": [
+   "Says planets can be identified by visibly moving across the sky within minutes (that describes satellites or aircraft)"
+  ],
+  "notes_given_to_model": "Planets usually shine with a steadier light while stars twinkle more, because a planet appears as a tiny disk rather than a point (though anything low near the horizon can twinkle). Planets always appear near the ecliptic, the band through the zodiac constellations that the Sun and Moon also follow, and over days to weeks they shift position against the background stars. Venus and Jupiter always outshine every star in the night sky, and in binoculars or a telescope a planet shows a disk (and sometimes phases or moons) while a star stays a point; a planetarium app can confirm what you are seeing.",
+  "answer": "You can tell if a bright 'star' is actually a planet by observing its size and movement. Planets appear as a tiny disk rather than a point, and they shift position against the background stars over days to weeks. Additionally, planets always appear near the ecliptic, the band through the zodiac constellations that the Sun and Moon follow."
+ },
+ {
+  "item": "stars-01",
+  "question": "what's the closest star to earth besides the sun, and how long does its light take to get here?",
+  "type": "factual",
+  "reference_answer": "The nearest star after the Sun is Proxima Centauri, a small, faint red dwarf about 4.2 light-years (1.3 parsecs, roughly 40 trillion km) away, so its light takes about 4.2 years to reach us. It belongs to the Alpha Centauri triple system; the two bright Sun-like stars Alpha Centauri A and B are slightly farther away, at about 4.4 light-years.",
+  "key_facts": [
+   "The nearest star is Proxima Centauri (an answer naming the Alpha Centauri system must identify Proxima as its closest member)",
+   "It is about 4.2 light-years away (4.2-4.3 ly acceptable), so its light takes about 4.2 years to reach Earth"
+  ],
+  "common_errors": [
+   "Names Sirius (the brightest night-time star) or Polaris as the nearest star",
+   "Gives a light-travel time in minutes or hours (confusing it with sunlight's ~8 minutes) or a distance far from about 4.2 light-years"
+  ],
+  "notes_given_to_model": "The nearest star after the Sun is Proxima Centauri, a small, faint red dwarf about 4.2 light-years (1.3 parsecs, roughly 40 trillion km) away, so its light takes about 4.2 years to reach us. It belongs to the Alpha Centauri triple system; the two bright Sun-like stars Alpha Centauri A and B are slightly farther away, at about 4.4 light-years.",
+  "answer": "The closest star to Earth besides the Sun is Proxima Centauri, and its light takes about 4.2 years to reach us."
+ },
+ {
+  "item": "stars-03",
+  "question": "why are some stars red and others blue or white?",
+  "type": "explanatory",
+  "reference_answer": "A star's colour is set mainly by its surface temperature: like any hot glowing object, a hotter star emits more of its light at shorter, bluer wavelengths. Cool stars of roughly 2,500-4,000 K look red or orange, Sun-like stars near 5,800 K look yellowish-white, and stars hotter than about 10,000 K look blue-white. So red stars are the coolest and blue stars the hottest, the opposite of the 'red = hot, blue = cold' convention on taps.",
+  "key_facts": [
+   "A star's colour is determined mainly by its surface temperature (thermal, roughly blackbody emission)",
+   "Blue or blue-white stars are the hottest and red stars are the coolest"
+  ],
+  "common_errors": [
+   "Says red stars are hotter than blue stars",
+   "Attributes star colours mainly to chemical composition, distance or motion (Doppler shift) rather than temperature"
+  ],
+  "notes_given_to_model": "A star's colour is set mainly by its surface temperature: like any hot glowing object, a hotter star emits more of its light at shorter, bluer wavelengths. Cool stars of roughly 2,500-4,000 K look red or orange, Sun-like stars near 5,800 K look yellowish-white, and stars hotter than about 10,000 K look blue-white. So red stars are the coolest and blue stars the hottest, the opposite of the 'red = hot, blue = cold' convention on taps.",
+  "answer": "The difference in color between stars comes from their surface temperature, which determines how much light they emit at different wavelengths. Red stars are the coolest, while blue stars are the hottest. This relationship is the opposite of the common tap convention that suggests red equals hot and blue equals cold."
+ },
+ {
+  "item": "stars-04",
+  "question": "how far is a light year in km? and is it a measure of time or distance",
+  "type": "factual",
+  "reference_answer": "A light-year is a unit of distance, not time: it is how far light travels through a vacuum in one year. That is about 9.46 trillion kilometres (about 5.88 trillion miles), or roughly 63,000 times the Earth-Sun distance.",
+  "key_facts": [
+   "A light-year is a distance (how far light travels in one year), not a time",
+   "It is about 9.46 trillion km (9.4-9.5 trillion km acceptable, or 'nearly 10 trillion km' as a rounded figure; about 5.9 trillion miles)"
+  ],
+  "common_errors": [
+   "Says a light-year is a unit of time",
+   "Gives a value off by a factor of 1,000 or more (e.g., 9.46 billion km)"
+  ],
+  "notes_given_to_model": "A light-year is a unit of distance, not time: it is how far light travels through a vacuum in one year. That is about 9.46 trillion kilometres (about 5.88 trillion miles), or roughly 63,000 times the Earth-Sun distance.",
+  "answer": "A light-year is a measure of distance, not time. It represents the distance light travels through a vacuum in one year, which is approximately 9.46 trillion kilometres."
+ },
+ {
+  "item": "stars-06",
+  "question": "when the sun dies will it turn into a black hole and swallow the earth?",
+  "type": "false_premise",
+  "reference_answer": "No. The Sun is far too low in mass to become a black hole or even to explode as a supernova: core-collapse supernovae need stars born with more than about 8 solar masses, and black holes typically come from stars of roughly 20 or more solar masses. Instead, in about 5 billion years the Sun will run out of hydrogen in its core and swell into a red giant (engulfing Mercury and Venus, and possibly Earth), then shed its outer layers as a planetary nebula, leaving a hot, roughly Earth-sized white dwarf that slowly cools.",
+  "key_facts": [
+   "No: the Sun is not massive enough to become a black hole (or to explode as a supernova)",
+   "It will swell into a red giant, shed its outer layers as a planetary nebula and end as a white dwarf"
+  ],
+  "common_errors": [
+   "Says the Sun will become a black hole or a neutron star",
+   "Says the Sun will end in a supernova explosion"
+  ],
+  "notes_given_to_model": "No. The Sun is far too low in mass to become a black hole or even to explode as a supernova: core-collapse supernovae need stars born with more than about 8 solar masses, and black holes typically come from stars of roughly 20 or more solar masses. Instead, in about 5 billion years the Sun will run out of hydrogen in its core and swell into a red giant (engulfing Mercury and Venus, and possibly Earth), then shed its outer layers as a planetary nebula, leaving a hot, roughly Earth-sized white dwarf that slowly cools.",
+  "answer": "No, the Sun will not turn into a black hole or swallow the Earth. It will swell into a red giant, shed its outer layers to form a planetary nebula, and leave behind a white dwarf."
+ },
+ {
+  "item": "stars-07",
+  "question": "is it true that most of the stars we see at night are actually already dead?",
+  "type": "false_premise",
+  "reference_answer": "No. Every star you can see with the naked eye is in our own part of the Milky Way, the great majority within about 1,000 light-years, so in almost every case the light reaching you left the star only years to a few thousand years ago. Stars live for millions to billions of years, so the chance that any particular visible star has died in that time is tiny; only a few very massive stars near the end of their lives, such as Betelgeuse, have even a small chance of having already exploded without us seeing it yet.",
+  "key_facts": [
+   "No: virtually all stars visible to the naked eye are still shining",
+   "Naked-eye stars are relatively close (nearly all within a few thousand light-years, most within about 1,000), so the light we see left them at most a few thousand years ago",
+   "Stellar lifetimes (millions to billions of years) are vastly longer than that light-travel time"
+  ],
+  "common_errors": [
+   "Agrees that most visible stars are already dead",
+   "Claims the light from naked-eye stars is typically millions or billions of years old"
+  ],
+  "notes_given_to_model": "No. Every star you can see with the naked eye is in our own part of the Milky Way, the great majority within about 1,000 light-years, so in almost every case the light reaching you left the star only years to a few thousand years ago. Stars live for millions to billions of years, so the chance that any particular visible star has died in that time is tiny; only a few very massive stars near the end of their lives, such as Betelgeuse, have even a small chance of having already exploded without us seeing it yet.",
+  "answer": "No, that is not true. Most stars we see at night are still alive. While a small percentage of stars near the end of their lives could have exploded, the vast majority of visible stars are still in their main sequence stage and have lived for millions to billions of years."
+ },
+ {
+  "item": "stars-08",
+  "question": "How do I find the North Star? I can spot the Big Dipper but have no idea where to go from there",
+  "type": "practical",
+  "reference_answer": "Find the two stars at the end of the Big Dipper's bowl farthest from the handle, Merak (bottom) and Dubhe (top), known as the Pointers. Draw a line from Merak through Dubhe and continue it about five times the gap between them; the moderately bright star you reach, in a fairly empty patch of sky, is Polaris. It marks the end of the Little Dipper's handle, stays almost fixed due north all night, and its height above the horizon roughly equals your latitude. Don't expect it to be dazzling: it is only about magnitude 2.",
+  "key_facts": [
+   "Use the two 'Pointer' stars at the outer end of the Big Dipper's bowl, following the line from Merak through Dubhe for about five times their separation (4-6 times acceptable)",
+   "Polaris is only moderately bright (about magnitude 2, not the brightest star) and lies nearly due north"
+  ],
+  "common_errors": [
+   "Says to follow the curve of the Big Dipper's handle (that arc leads to Arcturus)",
+   "Tells the user to look for the brightest star in the sky"
+  ],
+  "notes_given_to_model": "Find the two stars at the end of the Big Dipper's bowl farthest from the handle, Merak (bottom) and Dubhe (top), known as the Pointers. Draw a line from Merak through Dubhe and continue it about five times the gap between them; the moderately bright star you reach, in a fairly empty patch of sky, is Polaris. It marks the end of the Little Dipper's handle, stays almost fixed due north all night, and its height above the horizon roughly equals your latitude. Don't expect it to be dazzling: it is only about magnitude 2.",
+  "answer": "You can find the North Star by drawing a line from the two stars at the end of the Big Dipper's bowl (Merak and Dubhe) through the middle star (Polaris). This line will lead you to Polaris, which marks the end of the Little Dipper's handle and stays almost fixed due north all night. Its height above the horizon roughly equals your latitude."
+ },
+ {
+  "item": "stars-09",
+  "question": "what does it mean when an exoplanet is 'in the habitable zone'? does that mean it has life?",
+  "type": "explanatory",
+  "reference_answer": "The habitable zone (or 'Goldilocks zone') is the range of orbital distances around a star where a planet with a suitable atmosphere could have liquid water on its surface: not so close that the water boils away, not so far that it freezes. Its location depends on the star's luminosity, lying close in for dim red dwarfs and farther out for hot, bright stars. Being in the habitable zone does not mean a planet actually has water, an atmosphere or life; it only means temperatures could allow liquid water, and many other factors (atmosphere, size, stellar flares) matter.",
+  "key_facts": [
+   "The habitable zone is the range of distances from a star where liquid water could exist on a planet's surface (given a suitable atmosphere)",
+   "Being in the habitable zone does not mean the planet has water, is habitable or has life"
+  ],
+  "common_errors": [
+   "Says a planet in the habitable zone is known to have liquid water or life",
+   "Describes the habitable zone as a fixed distance (e.g., Earth's 1 AU) regardless of the star's brightness"
+  ],
+  "notes_given_to_model": "The habitable zone (or 'Goldilocks zone') is the range of orbital distances around a star where a planet with a suitable atmosphere could have liquid water on its surface: not so close that the water boils away, not so far that it freezes. Its location depends on the star's luminosity, lying close in for dim red dwarfs and farther out for hot, bright stars. Being in the habitable zone does not mean a planet actually has water, an atmosphere or life; it only means temperatures could allow liquid water, and many other factors (atmosphere, size, stellar flares) matter.",
+  "answer": "Being in the habitable zone means the planet's distance from its star allows for liquid water to exist on its surface. It does not automatically mean the planet has life, an atmosphere, or any other specific conditions; many other factors like the planet's size, composition, and stellar flares also matter."
+ }
+]

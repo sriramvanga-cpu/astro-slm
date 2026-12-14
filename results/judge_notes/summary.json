@@ -1,0 +1,283 @@
+{
+ "h_s3": {
+  "all": {
+   "n": 186,
+   "accuracy": 0.188,
+   "score": 0.427,
+   "hallucination_rate": 0.5
+  },
+  "planets": {
+   "n": 30,
+   "accuracy": 0.3,
+   "score": 0.533,
+   "hallucination_rate": 0.433
+  },
+  "beginner": {
+   "n": 71,
+   "accuracy": 0.254,
+   "score": 0.479,
+   "hallucination_rate": 0.394
+  },
+  "false_premise": {
+   "n": 42,
+   "accuracy": 0.167,
+   "score": 0.393,
+   "hallucination_rate": 0.548
+  },
+  "advanced": {
+   "n": 38,
+   "accuracy": 0.132,
+   "score": 0.342,
+   "hallucination_rate": 0.658
+  },
+  "explanatory": {
+   "n": 68,
+   "accuracy": 0.221,
+   "score": 0.5,
+   "hallucination_rate": 0.426
+  },
+  "intermediate": {
+   "n": 77,
+   "accuracy": 0.156,
+   "score": 0.422,
+   "hallucination_rate": 0.519
+  },
+  "factual": {
+   "n": 47,
+   "accuracy": 0.255,
+   "score": 0.511,
+   "hallucination_rate": 0.404
+  },
+  "practical": {
+   "n": 29,
+   "accuracy": 0.034,
+   "score": 0.172,
+   "hallucination_rate": 0.759
+  },
+  "stars": {
+   "n": 25,
+   "accuracy": 0.24,
+   "score": 0.48,
+   "hallucination_rate": 0.6
+  },
+  "cosmology": {
+   "n": 28,
+   "accuracy": 0.179,
+   "score": 0.429,
+   "hallucination_rate": 0.321
+  },
+  "missions": {
+   "n": 30,
+   "accuracy": 0.133,
+   "score": 0.383,
+   "hallucination_rate": 0.467
+  },
+  "observing": {
+   "n": 25,
+   "accuracy": 0.08,
+   "score": 0.4,
+   "hallucination_rate": 0.44
+  },
+  "equipment": {
+   "n": 30,
+   "accuracy": 0.167,
+   "score": 0.383,
+   "hallucination_rate": 0.633
+  },
+  "misconceptions": {
+   "n": 18,
+   "accuracy": 0.222,
+   "score": 0.361,
+   "hallucination_rate": 0.667
+  }
+ },
+ "n_hyb4": {
+  "all": {
+   "n": 186,
+   "accuracy": 0.28,
+   "score": 0.5,
+   "hallucination_rate": 0.425
+  },
+  "planets": {
+   "n": 30,
+   "accuracy": 0.333,
+   "score": 0.517,
+   "hallucination_rate": 0.433
+  },
+  "beginner": {
+   "n": 71,
+   "accuracy": 0.394,
+   "score": 0.585,
+   "hallucination_rate": 0.31
+  },
+  "false_premise": {
+   "n": 42,
+   "accuracy": 0.262,
+   "score": 0.452,
+   "hallucination_rate": 0.5
+  },
+  "advanced": {
+   "n": 38,
+   "accuracy": 0.053,
+   "score": 0.316,
+   "hallucination_rate": 0.553
+  },
+  "explanatory": {
+   "n": 68,
+   "accuracy": 0.294,
+   "score": 0.559,
+   "hallucination_rate": 0.353
+  },
+  "intermediate": {
+   "n": 77,
+   "accuracy": 0.286,
+   "score": 0.513,
+   "hallucination_rate": 0.468
+  },
+  "factual": {
+   "n": 47,
+   "accuracy": 0.34,
+   "score": 0.585,
+   "hallucination_rate": 0.34
+  },
+  "practical": {
+   "n": 29,
+   "accuracy": 0.172,
+   "score": 0.293,
+   "hallucination_rate": 0.621
+  },
+  "stars": {
+   "n": 25,
+   "accuracy": 0.24,
+   "score": 0.46,
+   "hallucination_rate": 0.64
+  },
+  "cosmology": {
+   "n": 28,
+   "accuracy": 0.286,
+   "score": 0.536,
+   "hallucination_rate": 0.25
+  },
+  "missions": {
+   "n": 30,
+   "accuracy": 0.333,
+   "score": 0.567,
+   "hallucination_rate": 0.267
+  },
+  "observing": {
+   "n": 25,
+   "accuracy": 0.28,
+   "score": 0.5,
+   "hallucination_rate": 0.44
+  },
+  "equipment": {
+   "n": 30,
+   "accuracy": 0.133,
+   "score": 0.383,
+   "hallucination_rate": 0.567
+  },
+  "misconceptions": {
+   "n": 18,
+   "accuracy": 0.389,
+   "score": 0.556,
+   "hallucination_rate": 0.389
+  }
+ },
+ "n_hyb3": {
+  "all": {
+   "n": 186,
+   "accuracy": 0.237,
+   "score": 0.484,
+   "hallucination_rate": 0.403
+  },
+  "planets": {
+   "n": 30,
+   "accuracy": 0.3,
+   "score": 0.533,
+   "hallucination_rate": 0.333
+  },
+  "beginner": {
+   "n": 71,
+   "accuracy": 0.338,
+   "score": 0.585,
+   "hallucination_rate": 0.239
+  },
+  "false_premise": {
+   "n": 42,
+   "accuracy": 0.167,
+   "score": 0.44,
+   "hallucination_rate": 0.405
+  },
+  "advanced": {
+   "n": 38,
+   "accuracy": 0.105,
+   "score": 0.303,
+   "hallucination_rate": 0.658
+  },
+  "explanatory": {
+   "n": 68,
+   "accuracy": 0.309,
+   "score": 0.559,
+   "hallucination_rate": 0.382
+  },
+  "intermediate": {
+   "n": 77,
+   "accuracy": 0.208,
+   "score": 0.481,
+   "hallucination_rate": 0.429
+  },
+  "factual": {
+   "n": 47,
+   "accuracy": 0.277,
+   "score": 0.553,
+   "hallucination_rate": 0.277
+  },
+  "practical": {
+   "n": 29,
+   "accuracy": 0.103,
+   "score": 0.259,
+   "hallucination_rate": 0.655
+  },
+  "stars": {
+   "n": 25,
+   "accuracy": 0.16,
+   "score": 0.46,
+   "hallucination_rate": 0.48
+  },
+  "cosmology": {
+   "n": 28,
+   "accuracy": 0.357,
+   "score": 0.607,
+   "hallucination_rate": 0.179
+  },
+  "missions": {
+   "n": 30,
+   "accuracy": 0.267,
+   "score": 0.517,
+   "hallucination_rate": 0.367
+  },
+  "observing": {
+   "n": 25,
+   "accuracy": 0.16,
+   "score": 0.42,
+   "hallucination_rate": 0.48
+  },
+  "equipment": {
+   "n": 30,
+   "accuracy": 0.067,
+   "score": 0.35,
+   "hallucination_rate": 0.6
+  },
+  "misconceptions": {
+   "n": 18,
+   "accuracy": 0.389,
+   "score": 0.5,
+   "hallucination_rate": 0.389
+  }
+ },
+ "_judge_agreement": {
+  "answers": 558,
+  "agreed": 534,
+  "rate": 0.956989247311828
+ }
+}

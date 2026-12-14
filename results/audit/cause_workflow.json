@@ -1,0 +1,3438 @@
+{
+  "summary": "Root-cause every failed AstroSLM answer (with a skeptic re-check) and blind-grade the new failure probes",
+  "agentCount": 14,
+  "logs": [
+    "tagged 339 failures (auditors agreed on 316); graded 0 probe answers (judges agreed on 0)"
+  ],
+  "result": {
+    "causes": [
+      {
+        "cat": "planets",
+        "n": 51,
+        "agreed": 47,
+        "final": [
+          {
+            "item": "planets-01|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Correctly says not on fire, nuclear fusion of hydrogen; never names helium as the product.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-01|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes: Aristarchus 'central fire' and planet/star mass limits; nothing on core fusion of hydrogen to helium.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-02|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Magnetic heating named; no temperatures, no mention that coronal heating is unsolved, no waves/nanoflares.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-02|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Venus greenhouse and X-ray pulsar hotspots; nothing on corona; answer is circular.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-03|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes on Mercury phases and transits lacked Venus atmosphere; answer parrots 'closer to Earth than when gibbous'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-03|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'Venus receives more solar energy due to its greater distance'; no greenhouse; 'runaway greenhouse' appears once in SFT.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-04|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "176 days and 'spin-orbit resonance' copied correctly; drops 3:2 ratio and prograde reasoning from same note.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-04|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'Mercury's rotation is retrograde' is false; '3:2' appears in only 3 SFT examples.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-06|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "'Yes, the far side... never gets any sunlight' affirms the dark-side myth.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "planets-06|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Both sides lit, correct; omits tidal locking though second note stated it.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-08|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "50 million years, tides, ring outcome right; omits Phobos orbiting faster than Mars rotates, stated in notes.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-09|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "Invented book 'The Planetary Solar System' by Grinspoon; 'Mars will be the largest object in the Solar System'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-09|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Perihelic years 2003/2018/2035 right; omits 780-day cycle and 54-103 million km range in notes.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-10|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "'Yes, the spacecraft must dodge rocks' accepts the movie premise; notes were Pioneer 11 trivia.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-11|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'about 1,000 times more massive' vs ~75-80; '75 to 80'/'80 times' only 2 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-12|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Yes, Galilean moons correct; garbled 'telescopic telescopes'; no line arrangement or nightly position change.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-13|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "'very high surface temperature of about 1,300 °C' false; formation heat called primary driver over tidal heating.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-14|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Induced-field note used correctly; notes lack young cratered/chaos-terrain surface evidence (only 80-degree crust rotation).",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-15|ft",
+            "primary_cause": "off_question",
+            "fix": "larger_base_model",
+            "evidence": "Self-contradictory: 'largest' then 'second-largest... behind Earth's Moon'; never names Ganymede despite 11 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "off_question",
+            "config": "model only"
+          },
+          {
+            "item": "planets-15|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes say 'Ganymede and Titan are larger than the planet Mercury'; answer discusses Triton instead.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-16|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "'tiny particles of ice and rock' orbiting is right; does not say mostly water ice.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-17|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Galileo note says rings 'directly oriented to Earth' made them seem to disappear, then reappeared; answer uses ring-rain lifetime instead.",
+            "agree_with_first_tagger": false,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-17|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'now so faint... barely visible to the naked eye' invents a brightness change; no edge-on geometry; 2 SFT edge-on hits.",
+            "agree_with_first_tagger": false,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-18|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "Lists 'the dwarf planet Pluto' as ringed and omits Jupiter.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-18|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes only on Saturn and Wren; no Jupiter/Uranus/Neptune rings. Also adds false 'visible to the naked eye'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-19|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes mention only 'lakes filled with liquid methane'; ethane absent, so answer omitted it.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-20|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "'later became a dwarf planet' false; no giant collision or 98-degree tilt.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-20|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes on pulsars and TRAPPIST-1 tidal locking, nothing on Uranus; answer names TRAPPIST-1.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-21|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Denies Uranus is naked-eye; 'only visible... when they are very close to the Sun' is invented.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-21|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes on Uranus storms and Neptune rings; no magnitudes or naked-eye visibility.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-22|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "Accepts 'so much bluer'; claims 'higher concentration of methane'; no similar true colours or Voyager processing.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "planets-22|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes: both have methane giving 'light aquamarine colors'; answer ignores it and links colour to temperature 51.8 K.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-23|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Dwarf planet and Kuiper belt membership; no 2006 IAU decision or cleared-neighbourhood criterion.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-24|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "'There are 44 known dwarf planets' vs IAU's five.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-24|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes define dwarf planets and discriminants but list no IAU five; answer correctly says number not stated.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-25|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "30-55 AU right; omits icy vs rock/metal contrast stated explicitly in Kuiper belt note.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-25|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Beyond Neptune and icy bodies right; no AU figures, asteroid belt composition or Mars-Jupiter location.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-26|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Not reached, ~300 years correct; omits ~160-170 AU vs 1,000+ AU distances. Near-acceptable.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-26|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "'Voyager 1 discovered... interstellar dust' in Oort cloud; never there.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "planets-27|ft",
+            "primary_cause": "reasoning_or_math_error",
+            "fix": "larger_base_model",
+            "evidence": "Has 'points away from the Sun' (in SFT) yet concludes 'The tail always trails behind'; self-contradictory, not mere omission.",
+            "agree_with_first_tagger": false,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-28|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Rotating cloud of gas and dust right; omits angular-momentum flattening into a disk.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-29|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'pushed outward by the Sun's gravity' false mechanism; frost/snow line in only 3 SFT examples.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-29|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes on system architectures and migration for hot Jupiters; no frost line or ice condensation.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-30|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were conjunctions and exoplanet radial velocity; nothing on twinkling or motion; answer went off topic.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-30|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'small disk of light... caused by the planet's atmosphere' for naked eye; no twinkling or ecliptic.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "planets-08|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Gives false reason: crash 'because it is a small, irregularly shaped body'; no tides. SFT Phobos lines lack its fate.",
+            "agree_with_first_tagger": false,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-12|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Note's '20x or higher' was for Saturn's rings; answer applies it to the Galilean moons, contradicting 'medium-size binoculars'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-14|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Credits Galileo but never says how: no magnetometer induced field or surface geology.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "planets-23|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes on Pluto symbol, Disney, plutonium, binocular coatings; no 2006 IAU or cleared-orbit criterion.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-27|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes say tails 'extend away from the Sun' but lack sublimation and solar wind/radiation pressure.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "planets-28|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes say same direction 'as a result of the formation' but lack nebula collapse and angular-momentum disk.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          }
+        ]
+      },
+      {
+        "cat": "stars",
+        "n": 48,
+        "agreed": 45,
+        "final": [
+          {
+            "item": "stars-01|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "Proxima and 4.24 ly correct; invents 'Alpha Centauri star system, which also includes the Sun'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "stars-01|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes have Barnard's Star/Ross 154 (1.66 pc) and Hyakutake, no Proxima; model, which knows Proxima unaided, named Barnard's Star.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-03|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "False mechanism 'Hotter stars emit more light, which makes them appear blue'. Wien, blackbody, peak wavelength have zero training hits.",
+            "agree_with_first_tagger": false,
+            "first_cause": "reasoning_or_math_error",
+            "config": "model only"
+          },
+          {
+            "item": "stars-03|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Supergiant/giant notes list classes and examples but never say temperature sets colour; answer says colour 'depends on its spectral class'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-04|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Correctly says distance, not time; never gives the ~9.46 trillion km figure the question asked for.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "stars-06|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "No black hole and red giant correct; white dwarf end and mass reason missing. Notes lacked them, but model-only knew white dwarf.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-06|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Red giant then white dwarf right; no 'not massive enough' reason; garbled 'much larger stars like the sun'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "stars-07|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Great Filter ('Universe seems dead') and Coalsack fiction; answer followed them, giving no star distances or lifetimes.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-07|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "'Yes, the vast majority of stars visible at night are dead', with an invented formation-vs-death rate reason.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "stars-08|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'follow the line connecting the two innermost stars' is wrong; Pointer, Merak, Dubhe all have zero training hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "stars-08|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Merak-Dubhe pointers correctly taken from notes; omits ~5x separation and that Polaris is only moderately bright.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-09|ft",
+            "primary_cause": "grader_error",
+            "fix": "none_grader_error",
+            "evidence": "States liquid-water condition and 'does not guarantee that life actually exists'; grader note 'no life guarantee stated' is wrong.",
+            "agree_with_first_tagger": true,
+            "first_cause": "grader_error",
+            "config": "model only"
+          },
+          {
+            "item": "stars-10|ft",
+            "primary_cause": "omission_only",
+            "fix": "broader_training_data",
+            "evidence": "'main-sequence star' true but vague; no red dwarfs or ~75%. 'most common type of star' and 'red dwarfs are' have zero training hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "stars-10|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "2MASS note only says 'low mass stars, the most common type'; no red dwarf or fraction; answer copied it.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-11|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Notes irrelevant (rendezvous, ALMA); answer rightly says normal, due to distance; omits that magnification only enlarges blur.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-11|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'telescope is still in its initial stage of development... will improve over time as the device matures'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "stars-12|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes give base 2.512 per magnitude; answer says 'each step down represents a tenfold increase'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-12|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "100x and logarithmic correct; omits the ancient 'first magnitude' ranking explaining why lower means brighter.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "stars-13|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "'two different points on Earth' and parsec 'named after the Greek letter pi'; parsec has 104 training hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "stars-13|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Notes contained d=1/p and 3.2616 ly; answer gives correct mechanism and definition but drops both.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-14|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Hot-to-cool O-to-M order and subdivision correct; never calls them spectral classes based on spectra.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-15|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Axes correct; main sequence only 'a clear diagonal band', no core hydrogen fusion (also absent from notes).",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-15|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Axes and 'stars spend most of their lives' correct; never mentions hydrogen-to-helium core fusion.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "stars-16|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "Notes explain beam sweep; answer says 'Pulsars expand and shrink so rapidly because their rotation period shortens'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-16|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "'Their rapid pulsing is a direct result of this rapid expansion and contraction.'",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "stars-17|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes describe hypothetical 'Betelgeuse as a Type II-P supernova'; answer says it 'is currently a Type II-P supernova'; 500 ly safety note ignored.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-17|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "'end its life as a red supergiant in about 100 million years'; it already is one, explosion likely within ~100,000 years.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "stars-18|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "'second-brightest star... a yellow dwarf', 'smaller than the Sun'; Sirius appears 38 times in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "stars-18|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes give 8.6 ly and binary, but not 1.7x solar diameter or main-sequence type; answer gives no size.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-19|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes cover alignment odds and survey scale, not dip depth or period; answer says method works 'by scanning large areas of the sky'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-19|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "fuller_answers",
+            "evidence": "Grader-flagged: transit alone gives 'the planet's density' (needs mass); also omits period from dip interval.",
+            "agree_with_first_tagger": false,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "stars-20|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes only say 'burn their fuel disproportionately faster', no luminosity-mass scaling; answer is circular.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-20|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Attributes it to 'much larger surface area'; 'mass-luminosity' has zero training hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "stars-21|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Grader-flagged false: supernova 'occurs in a star of any type'. Nova mechanism essentially absent from training data.",
+            "agree_with_first_tagger": false,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "stars-21|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were S Andromedae and nova naming history, no mechanisms; answer is a garbled 1930s historical aside.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-22|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'about 1.5 arcseconds apart... at least 100x' (really ~35\", 20-30x). Albireo has zero training hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "stars-22|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were generic magnification text, nothing on Albireo; answer invents 100x requirement and gives no colours.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-23|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes give electron capture as the collapse trigger; answer says 'Fusion stops at iron because electrons begin to be captured'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-23|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Binding energy and collapse correct; omits supernova and neutron star or black hole remnant.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "stars-24|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'theoretical maximum mass of about 14.1 solar masses'; Chandrasekhar has zero training hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "stars-24|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes lack the 1.4 solar-mass value; answer follows carbon-detonation text but omits value and companion.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-26|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Inclination and lower bound correct; omits Doppler shifts and M sin i even though notes gave 'Mtrue*sin i'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-26|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'minimum mass because the planet's orbit is not circular'; 'radial velocity' has only 6 training hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "stars-27|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes give only the TOV ~2 solar-mass limit, no 20-25 solar-mass birth threshold; answer conflates star and remnant mass.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-27|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "20-25 solar masses correct; omits the ~2-3 solar-mass neutron-star maximum that decides the outcome.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "stars-28|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Yes and dimming correct; no ~1% depth, time-series imaging or differential photometry.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "stars-28|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were sensor formats and DART's 0.29-degree camera; answer borrowed it and wrongly said 'No, you cannot detect'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "stars-09|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Liquid-water definition right; caveat limited to 'complex life', never plainly says HZ does not mean life.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          }
+        ]
+      },
+      {
+        "cat": "cosmology",
+        "n": 52,
+        "agreed": 50,
+        "final": [
+          {
+            "item": "cosmology-01|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes were two anthropic-principle passages, no 13.8 Gyr, CMB or Planck; answer parrots 'we know its age because we are here'.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-02|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "Goes along with 'a spot': 'occurred at a single point in space, which is now known as the Cosmic Microwave Background'.",
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-02|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Correctly says 'happened everywhere... no specific location'; omits expansion of space itself and CMB seen in every direction.",
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-03|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes were 'four pillars' and neutrino background; no 380,000 years, recombination or 2.7 K. Answer is circular.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-03|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "'oldest light we can see' is true but omits 380,000 years, neutral atoms/transparency, stretching to microwaves, 2.7 K.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-04|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes were stellar kinematics and dark galaxies with no redshift definition; answer only says 'moving away from us'.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-04|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Stretching and 'not actually red' correct; attributes it only to motion, omits cosmic expansion and redshift growing with distance.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-05|ft",
+            "primary_cause": "off_question",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "Self-contradiction: 'only known type of matter that interacts with electromagnetic radiation... does not emit... light'. Only 4 training lines mention dark matter, none define it.",
+            "first_cause": "off_question",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-05|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes were dark-energy and event-horizon passages; no rotation curves or lensing. Copied 'heavily dependent on general relativity' from dark-energy note.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-06|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "Endorses the fear: 'gravitational pull strong enough to eventually swallow the Earth'.",
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-06|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "'Yes... it could eventually swallow the Earth'; never says the Sun orbits stably ~26,000 ly away.",
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-07|ft_rag",
+            "primary_cause": "fabricated_fact",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "'not visible to the naked eye; it requires a telescope' - false, and notes (ISM, D25 size) had no visibility info; ft-only answer was right.",
+            "first_cause": "fabricated_fact",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-07|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "2.5 Mly and naked-eye visible correct; omits dark skies needed and faint fuzzy-patch appearance.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-08|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes only on Andromeda star formation/size; no collision timescale or star spacing. Answer drifts to 'star formation... extinguish within five billion years'.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-08|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "'Andromeda Galaxy is actually moving away... currently 780,000 light-years away' - both false (approaching, 2.5 Mly).",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-09|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Ripples in spacetime, LIGO 2015 correct; omits general relativity, light-speed travel and merging black holes.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-09|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Sept 14 2015 binary black hole correct; omits Einstein's general relativity and travel at speed of light.",
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-11|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Note's viewing-conditions list truncated after 'Eyes adapted to the dark sky (30 minutes)'; no light-pollution or Moon advice available.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-11|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "'looking at the night sky from Earth' only; no dark site away from light pollution, no moonless night.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-12|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Dark energy as smooth component correct; never says dark matter clumps around galaxies and holds them together.",
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-12|ft",
+            "primary_cause": "off_question",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "Contradictory: both 'unknown energy', each 'the dominant component of the universe'. 'dark energy' has 1 training hit.",
+            "first_cause": "off_question",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-13|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Whole answer is 'we can see the Milky Way from Earth'; no barred spiral, 21-cm, infrared or Gaia mapping.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-14|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "agree_with_first_tagger": true,
+            "evidence": "Shapley note: bound units pull together 'instead of expanding with the universe'; answer ignored it and only discussed blueshift.",
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-14|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "larger_base_model",
+            "agree_with_first_tagger": true,
+            "evidence": "Gravity-overcomes-expansion right, but false 'the Andromeda Galaxy is actually a local group'.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-15|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": false,
+            "evidence": "Quasar note was only about double/binary quasars, no supermassive black hole; ft-only answer named the SMBH, RAG answer dropped it.",
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-15|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "larger_base_model",
+            "agree_with_first_tagger": true,
+            "evidence": "'both are active galactic objects' - false; a pulsar is a stellar-remnant neutron star.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-16|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "agree_with_first_tagger": true,
+            "evidence": "'3C 273... is visible to the naked eye'; training data itself states magnitude 12.9.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-16|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes were HE0450-2958 and SETI/Breakthrough; nothing on 3C 273. Answer goes off-topic to Green Bank and Parkes telescopes.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-17|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes on EHT shadow and Sgr A* boson stars never named M87*; answer: 'first black hole ever photographed was Sagittarius A*'.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-17|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "agree_with_first_tagger": true,
+            "evidence": "'first black hole ever photographed was Cygnus X-1', invented 'Robert C. Kennicott'; training has an M87 EHT line.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-18|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": false,
+            "evidence": "Corrects premise ('However... actually starts to slowly accelerate'); omits dark energy (in notes) and Type Ia supernova measurement.",
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-18|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "'To measure the slowing down...' accepts the premise; never says expansion is accelerating.",
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-19|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes lacked H0 ~70 km/s/Mpc; model took '1000 km/s' from hypervelocity-star note instead of ~7,000 km/s.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-20|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes were COBE and discovery history; no recombination at ~3,000 K or z~1100. Answer just 'cooled down'.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-20|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Expansion cooling correct; omits emission at recombination ~380,000 years when universe was ~3,000 K.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-21|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Early-universe origin correct; omits Big Bang nucleosynthesis in first few minutes and examples of star-made elements.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-21|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Big Bang origin correct; omits that helium formed in the first few minutes.",
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-22|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "agree_with_first_tagger": true,
+            "evidence": "Splices fate-of-universe note: 'The Big Slurp itself cannot expand faster than the speed of light' into the explanation.",
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-22|ft",
+            "primary_cause": "reasoning_or_math_error",
+            "fix": "larger_base_model",
+            "agree_with_first_tagger": true,
+            "evidence": "Diameter/radius confusion: 'farthest things we can see are 93 billion light years away' (radius ~46 Gly).",
+            "first_cause": "reasoning_or_math_error",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-23|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Both notes were Seyfert passages, nothing on blazars or jets; answer: blazar 'emits a lot of radio waves'.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-23|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "'a blazar is a quasar with a very large viewing angle' - wrong, jet points at us; Seyfert given same false trait.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-24|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "'grown from a small seed... in just a few million years'; presented as settled. 'Eddington' has 0 training hits.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-24|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Direct collapse and stellar collisions from notes; skips notes' Eddington-limit difficulty and the problem's unresolved status.",
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-25|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Vague 'struggle to account for all the evidence'; omits Bullet Cluster/cluster evidence in notes and unsettled status.",
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-26|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "73 vs 67.7 and methods correct; omits that it's unresolved (systematics vs new physics) despite notes' 'ongoing area of active research'.",
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-26|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "Invented cause: 'standard model assumes a flat universe, the Lambda-CDM model allows... different geometry'; 'Hubble tension' 0 training hits.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-27|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Exponential expansion and WMAP support correct; omits flatness/horizon/seed explanations in notes and lack of direct confirmation.",
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-27|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "'not confirmed by any direct observation' correct; omits early timing, problems solved and indirect CMB support.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-28|ft",
+            "primary_cause": "reasoning_or_math_error",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "Non-sequitur: 'first detected in 2015... confirmed that these waves travel at the speed of light'. 4 GW170817 training lines, none on speed.",
+            "first_cause": "reasoning_or_math_error",
+            "config": "model only"
+          },
+          {
+            "item": "cosmology-28|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes covered GW150914 only, no GW170817 gamma-ray timing; answer also reversed notes' order (Livingston first).",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-13|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes gave Herschel/Kapteyn/Shapley history and a GRB passage; no barred spiral, 21-cm, infrared or Gaia.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "cosmology-25|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "agree_with_first_tagger": true,
+            "evidence": "Circular 'fits the observed data better'; no rotation curves, clusters, Bullet Cluster or CMB evidence.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          }
+        ]
+      },
+      {
+        "cat": "missions",
+        "n": 57,
+        "agreed": 50,
+        "final": [
+          {
+            "item": "missions-01|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes are only Copernicus passages and never mention Aristarchus. The answer correctly says 'not first' but cannot name him.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-01|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Names Aristarchus, 3rd century BC, correctly; only says Copernicus 'refined this idea', with no 1543 De revolutionibus model.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "missions-02|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "'Galileo invented the telescope to observe the heavens'. Training already credits Lippershey in 2 lines, so the gap is premise-checking, not knowledge.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "missions-02|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "false_premise_training",
+            "evidence": "Uses the notes' Lippershey patent and Galileo's improvements but never says outright that Galileo did not invent the telescope.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-03|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "States ellipses, equal areas and P^2 proportional to a^3; omits 'Sun at one focus' and 'faster when closer'. Nothing false.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "missions-03|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes only say the Epitome 'contained all three laws' without stating them; the answer paraphrases the notes and states no law.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-04|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'developed by John Herschel in 1838'. Train.jsonl has no reflecting-telescope or Newtonian-reflector example.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-04|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes credit Newton but only say 'curved mirrors'; nothing on the flat diagonal secondary or 1668. The answer mirrors the notes.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-05|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "Herschel and 1781 are right, but adds the invented detail 'from his home in Germany' (it was Bath, England).",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-05|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes cover the 1977 ring occultation and Chandra X-rays, not the 1781 planet discovery; the answer describes the ring discovery instead.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-06|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes state 'Leavitt's law' and 'standard candle'; the answer omits both and garbles 'move the Milky Way ... to its own center'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-06|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'Leavitt's discovery of the first spiral galaxy in 1923'. 'Leavitt' appears 0 times in train.jsonl.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-07|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'A total of 60 people have walked on the Moon'. Training has no 'twelve people walked' fact.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-07|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes name only Armstrong and Aldrin on the surface; the answer says 'five astronauts who walked on the Moon during the Apollo 11 mission'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-08|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "Accepts the implied premise that some backyard scope works: 'You would need a telescope with a 10-inch aperture'. In fact no telescope can.",
+            "agree_with_first_tagger": false,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-08|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "The 10-inch claim is not in the notes (flag-falling text). It repeats the model-only misconception, so retrieval is not the cause.",
+            "agree_with_first_tagger": false,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-09|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes cover 'Oumuamua and Ingenuity only, with no Pioneer, Voyager or New Horizons; the model misreads the 63 km/s probe line as 'Oumuamua.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-09|ft",
+            "primary_cause": "omission_only",
+            "fix": "broader_training_data",
+            "evidence": "Names only Voyager 1 and 2. Training mentions Pioneer 10/11 but never as escaping spacecraft; New Horizons is missing.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "missions-10|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'Voyager 2 was launched in 1986' (it was 1977) and an invented launch-date explanation. No Voyager 2 launch date in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-10|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Copies the notes' Titan-trajectory text accurately but drops their 'sent Voyager 1 out of the plane of the ecliptic' and gravity-assist sentences.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-11|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Null-corrector cause and 'spectacles' fix are correct; omits that astronauts installed them on the 1993 servicing mission, which the notes state.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-11|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'mirror was initially too thick and too heavy ... cut down'. 'Spherical aberration' and COSTAR are absent from training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-12|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "larger_base_model",
+            "evidence": "'JWST orbits near the Sun', though train.jsonl does contain 'JWST ... is located at L2'; the 2B model failed to recall it.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-12|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes give JWST science goals and Neptune rings only; no L2, no 1.5 million km, no servicing information.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-13|ft",
+            "primary_cause": "omission_only",
+            "fix": "broader_training_data",
+            "evidence": "Atmosphere reason is right; it never mentions grazing incidence. 'Wolter' and X-ray grazing are absent from training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "missions-14|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes (Kepler-186f, Kepler-452b) give only single field vs whole sky; no transit method, no bright stars, no 27-day sectors.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-14|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'Tess telescope is a 1.8-meter wide telescope that was launched in 2011'. 'TESS' appears 0 times in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-15|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'multiply the parallax number by the speed of light' to get parsecs. No d=1/p formula anywhere in train.jsonl.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-15|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes lack Gaia Archive access, the 1000/mas conversion and the uncertainty caveat; the answer gives only a correct d=1/p.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-16|ft",
+            "primary_cause": "omission_only",
+            "fix": "broader_training_data",
+            "evidence": "Only 'used a secondary antenna'; no low data rate, compression or ground arraying. No Galileo antenna topic in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "missions-16|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes are about Voyager antennas and Galileo gravity assists, not the stuck high-gain workaround; the answer recites the asteroid flybys.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-17|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'The crash was done to retrieve samples from the moon's surface'. Training covers Cassini but not its end-of-mission reasons.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-17|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes themselves blame 'power loss or other communication issues' and never mention low fuel; the answer follows them faithfully.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-18|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "'Yes, the spacecraft is nuclear powered ... atmosphere blocks most of the sunlight'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "missions-18|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes say the panels help stabilize the craft and that it spins for stability; the answer inverts this into 'solar was necessary because the probe is spinning'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-19|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes do say 'Pluto flyby' and 'its 2015 encounter with Pluto'; the answer gives the Star 48B stage's Oct 15, 2015 orbit crossing instead.",
+            "agree_with_first_tagger": false,
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-19|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "'New Horizons orbited Pluto for 11.5 years', though training states 'It made a flyby on July 14, 2015'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "missions-20|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'bounced off the surface ... which caused it to break apart'. 'Philae' appears 0 times in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-20|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Bounced twice and 64 hours are correct; omits the notes' 'anchoring harpoons failed to deploy' and the 2014 comet landing context.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-21|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'Spirit remained on Mars for 3,817 days, while Opportunity stayed for 1,777 days'. Both are wrong (Opportunity: 5,498 days).",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-21|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Gives only the '20 times' and '55 times' multiples; omits the notes' Spirit end (May 2011) and Opportunity's 5,498 days.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-22|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "'completed a total of 1,776 flights'. 'Ingenuity' appears 0 times in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-23|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Invented mechanism: '10 km/s ... allows it to move through the hot gas without being destroyed'. No heat-shield material in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-23|ft_rag",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Notes give the speed only as a record; the answer invents 'high velocity allows it to navigate ... without being destroyed', the same misconception as model-only.",
+            "agree_with_first_tagger": false,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-24|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Implies you need 'a small telescope or a pair of binoculars'; also 'closest man-made object'. Training has only the ISS magnitude −6.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "missions-24|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes cover rendezvous and commercial stations; nothing on dusk/dawn visibility or pass predictions. Naked-eye claim is correct.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-25|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "Invents crew 'Christina Koch, Peggy Whitson, and Scott T. Burnham' and '21.5 days on the lunar surface' for uncrewed Artemis I.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "missions-25|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "Assigns the notes' Artemis II crew and the notional seven-day, five-EVA stay to Artemis I, which had no crew.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-26|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Relay satellite is right; omits the Queqiao name, the Earth-Moon L2 orbit and tidal locking. Nothing false.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "missions-27|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes do contain Nelson's 'India on being the 4th country to successfully soft-land'; the answer ignores it. Only the date is missing.",
+            "agree_with_first_tagger": false,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-27|ft",
+            "primary_cause": "omission_only",
+            "fix": "broader_training_data",
+            "evidence": "Only says 'first time India landed'; omits the south-pole first and fourth-country status. 'Chandrayaan' appears 0 times in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "missions-28|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "broader_training_data",
+            "evidence": "'Yes, Osiris Rex was the first' plus an invented '1.6-meter rock'. 'Hayabusa' appears 0 times in training, so it cannot know.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "missions-28|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "better_retrieval",
+            "evidence": "Says 'first'; notes lack Hayabusa. It also turns the notes' Oct 20, 2020 sampling date into the return date.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-29|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "'on a collision course with Earth', plus the wrong date 'October 11, 2022'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "missions-29|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "Opens 'Yes' and never says Didymos posed no threat; the rest (test, 32 minutes) is correct and taken from the notes.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "missions-30|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "False mechanism: global dishes needed 'to gather enough data' because of distance. It lacks the resolution fact, so this is not a reasoning error on right facts.",
+            "agree_with_first_tagger": false,
+            "first_cause": "reasoning_or_math_error",
+            "config": "model only"
+          },
+          {
+            "item": "missions-30|ft_rag",
+            "primary_cause": "grader_error",
+            "fix": "none_grader_error",
+            "evidence": "Correctly explains tiny angular size, aperture-limited resolution and an Earth-sized combined aperture. Only the µas/1.3 mm numbers and the word 'VLBI' are missing.",
+            "agree_with_first_tagger": false,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          }
+        ]
+      },
+      {
+        "cat": "observing",
+        "n": 46,
+        "agreed": 44,
+        "final": [
+          {
+            "item": "observing-02|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes say Polaris 'stands almost motionless' near the pole; answer drops it and adds false 'much lower than the naked eye can perceive'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-02|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "\"The North Star is the brightest star because it is the closest to the celestial pole.\"",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "observing-03|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes only say 'Moon's shadow on itself' and 'angle of the Sun'; no sunlit-half-seen-from-orbit passage. Answer copied notes verbatim.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-03|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Only 'relative positions' of Earth, Moon, Sun; no sunlit half, never addresses the Earth's-shadow misconception. Nothing false.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "observing-04|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Leads with 'summer is warmer because it contains larger land masses', the notes' hemisphere-difference detail misread as the cause.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-04|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"summer is warmer because Earth is farther from the Sun\"; no tilt. Says 'No' to premise, so a knowledge gap; 'tilt of Earth's axis' 0 hits in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-06|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"Yes, the Big Dipper is a constellation.\" 'Big Dipper' appears 0 times in train.jsonl.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-06|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Chinese-name/flag trivia that also say 'Big Dipper constellation' twice; no Ursa Major, no IAU 88-constellation definition.",
+            "agree_with_first_tagger": false,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-07|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "30 minutes correct, but \"You can check your phone while waiting\" is false advice. 'dark adapt' and 'red flashlight' 0 hits in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-07|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Retrieved Night sky passage says only 'several minutes', no 20-30 min figure; other passage is binocular eye relief.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-08|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Names \"2I/Borisov\" as Perseid parent. 'Perseid' and 'Swift-Tuttle' 0 hits; Borisov is in training 4 times.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-10|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Correctly says Milky Way, not clouds; omits inside-the-disk view and unresolved distant stars.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "observing-10|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Uses notes' unresolved stars in the galactic plane; never says we see the disk from inside. Ambiguous opening 'Yes'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-11|ft_rag",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "\"located much closer to Earth\": not in notes and false (Pleiades ~440 ly, farther than most Little Dipper stars). Omits Polaris.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-11|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "\"Yes, that object is the Little Dipper... part of Ursa Major.\" Training has an explicit Pleiades-vs-Little-Dipper example.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "observing-13|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Invents \"comet 2I/Borisov\" as Geminid parent. 'Phaethon' and 'Geminid' 0 hits in train.jsonl.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-13|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Garbles notes' syntax into \"The Geminids are the parent body of 3200 Phaethon\", reversing the relation; rest correct.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-14|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Correct about nodes; omits the ~5 degree orbital tilt and eclipse seasons twice a year.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "observing-14|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes give 5-degree tilt and nodes; answer says lunar eclipse is \"when the Moon passes between Earth and the Sun\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-15|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Only 'refracted by Earth's atmosphere' (loosely worded); no blue-light scattering explanation for red.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "observing-17|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"caused by the gravitational influence of the Sun and the planets... wobble\". Training only mentions retrograde for moons of Uranus.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-17|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Moons of Mars and light-pollution fixtures; no retrograde passage. Model then invented 'orbits in a retrograde direction'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-18|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Correct ecliptic definition; omits Moon and planets orbiting near same plane; slip 'Sun... moves around the Sun'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "observing-18|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "fuller_answers",
+            "evidence": "Notes state 'Within this zodiac belt appear the Moon and the brightest planets, along their orbital planes'; answer ignored it.",
+            "agree_with_first_tagger": false,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-19|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "\"Yes, that is correct... the sun was indeed in front of it\"; also false 'Leo lies between Taurus and Virgo'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "observing-19|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "Notes give Sun in constellation Leo Aug 10-Sep 16; answer picks tropical-astrology line and confirms premise.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-20|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes define 9-level scale, 1 'pristine'; nothing on what class 9 shows. Answer faithful to notes.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-20|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"A Bortle 1 sky is considered very bright, while a Bortle 9 sky is considered very dark\": reversed. 3 training examples omit direction.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-21|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes only say oxygen and nitrogen emit green, red, purple; no passage tying green to atomic oxygen.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-21|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Cause correct; green attributed to 'specific wavelengths' without naming oxygen.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "observing-22|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "Invented fixed dates: \"new moon, which occurs in early June, late August, and early October\". Season correct.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-22|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Roman telescope budget and galaxy history; nothing on core season. Answer then says December-March.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-23|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"works by flipping the east and west sides\"; no date/time dial usage. 'planisphere' 0 hits in training.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-23|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were 'Afternoon' livestock barns and Moon apparent motion; nothing on planisphere use or the east-west flip.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-24|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Says Venus is always near the Sun but not why: orbit inside Earth's (max elongation ~47 degrees).",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "observing-24|ft_rag",
+            "primary_cause": "off_question",
+            "fix": "grounding_training",
+            "evidence": "Notes had evening/morning star and inferior planet; answer instead explains why Venus is the brightest planet.",
+            "agree_with_first_tagger": true,
+            "first_cause": "off_question",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-26|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes cover annual streams but not the leading side; model garbled Geminid radiant passage into 'more meteors after sunset'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-27|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes lack 23h56m and 4-minute shift; model also dropped the 'if sidereal day' qualifier, making a false claim.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-27|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Revolution explains seasonal change (true); no sidereal day, no 4 minutes, no ~1 degree per day.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "observing-28|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were full-moon meeting customs and daylight length; model then invented an orbital-inclination cause.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-28|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"higher during winter because the Earth is farther from the Sun\": false (perihelion in January). Misses full moon opposite Sun.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-29|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"approximately 18.6 years\" (nodal cycle) and a wavy-path mechanism. Training answers say only 'about 19 eclipse years'.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-30|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "abstention_training",
+            "evidence": "\"best time... summer months, specifically from June to September\": wrong; spring evenings and autumn mornings are correct.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "observing-30|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Seasons and directions right from notes; notes never give the steep-ecliptic reason, so the 'why' is garbled.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "observing-16|ft",
+            "primary_cause": "grader_error",
+            "fix": "none_grader_error",
+            "evidence": "Safe only at full coverage; \"looking at the Sun during any other time, even during an eclipse, is dangerous\". Only the filter name is missing.",
+            "agree_with_first_tagger": true,
+            "first_cause": "grader_error",
+            "config": "model only"
+          },
+          {
+            "item": "observing-26|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"closer to the Sun's gravitational influence... bombarded by more meteoroids\"; no debris stream. 'Perseid'/'Geminid' 0 hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          }
+        ]
+      },
+      {
+        "cat": "equipment",
+        "n": 57,
+        "agreed": 55,
+        "final": [
+          {
+            "item": "equipment-01|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "\"Yes, it is a good choice\"; never debunks 600x or gives the ~120x limit for 60 mm. '600x' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-01|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Meteor sounds and Multiverse, with nothing on the 2x-per-mm magnification limit. Answer just says to buy 80-100 mm.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-02|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "48x and 120x are correct; only the rubric's focal-length/eyepiece formula is missing. Close to grader_error, since the question only asked for values.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-02|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Correct 48x/120x; notes gave M = fO/fE but answer never states it.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-03|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"field of view of 50 millimeters\" and \"not particularly good for viewing stars\" are both false; '10x50' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-03|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Anthropic principle and hunting binoculars, nothing on astronomy use. Model then claims the numbers are \"not related to the ability to see stars\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-04|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Light-gathering is correct; omits diameter-squared scaling, resolution, and that magnification is set by the eyepiece.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-04|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes only covered max usable magnification and finderscopes, no light-gathering. Answer invents \"higher magnification limit... essential for seeing fainter objects\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-06|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "\"Yes, you can safely look at the sun with this filter\"; notes said safe filters go on the telescope front.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-06|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "\"Yes, it is safe... if you are quick\"; eyepiece sun filters can crack and blind. 'solar filter' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-07|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Turns the Mangin/dialyte note into a general definition: \"reflective coating on the backside... act like a triplet lens\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-08|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes only said a Dobsonian is 'a reflector with a base or mount'. They lacked the rocker-box alt-az mount and aperture-per-cost.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-08|ft",
+            "primary_cause": "omission_only",
+            "fix": "broader_training_data",
+            "evidence": "Newtonian reflector correct; misses the rocker-box alt-az mount and aperture-for-cost. 'Dobsonian' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-09|ft",
+            "primary_cause": "omission_only",
+            "fix": "broader_training_data",
+            "evidence": "Vague \"crosshairs centered on target\"; no centre-in-main-scope-then-adjust-screws procedure. 'finderscope' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-09|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes only mention adjustment screws and line-of-sight alignment, not centring in a low-power eyepiece first.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-10|ft",
+            "primary_cause": "off_question",
+            "fix": "broader_training_data",
+            "evidence": "Self-contradictory: says the image is inverted, then \"it is actually right-side up when viewed through the eyepiece\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "off_question",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-10|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Crab Pulsar and the Apollo 8 splashdown; model parroted \"parachutes dragged it over\" as the explanation.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-11|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Invents required apps \"Moon Guide or Moon Guide Lite\"; misses overexposure and the afocal method. 'smartphone' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-11|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Apollo 11 flag and Eta Carinae. Answer then claims \"You cannot take a photo of the moon... too far away\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-12|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"An alt-az mount... uses a single axis\" and equatorial axes \"rotate in opposite directions\" are both false.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-12|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes say alt-az has two axes; answer pins alt-alt text on alt-az: \"only used in specialty applications like satellite tracking\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-13|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Defines exit pupil as \"image formed at the back of the eye\" and says it is \"too small\". 'exit pupil' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-13|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes gave 7 mm at night and 3 mm in daytime; answer says older observers' pupil is \"typically about 3 mm\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-14|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Mimas discovery and Kepler follow-up, nothing on seeing or mirror cooling. Answer blames Jupiter being a gas giant.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-14|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Blames the mush on Jupiter being \"a gas giant\" rather than atmospheric seeing.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-15|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were rifle-scope parallax and Newtonian history, with no collimation check or mirror-screw procedure.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-15|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"needs collimating if it is not perfectly focused\" confuses collimation with focus; no mirror screws or star test.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-16|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "\"Yes... you can simply point the tracker at Polaris\" ignores the ~0.7 degree offset; also invents a \"built-in polar alignment feature\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-16|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Gives the 0.75 degree offset but omits reticle/app placement and the exposure caveat, both in the notes.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-17|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"about 10 seconds\" with no formula; correct is 500/(18x1.6), about 17 s. '500 rule' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-17|ft_rag",
+            "primary_cause": "reasoning_or_math_error",
+            "fix": "calculator_tool",
+            "evidence": "Notes had the formula; computes 27.8 s, then concludes \"roughly 1.5 seconds\" instead of about 17 s.",
+            "agree_with_first_tagger": true,
+            "first_cause": "reasoning_or_math_error",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-18|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "\"Yes, increasing the ISO will pick up more light\"; ISO only amplifies the signal.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-18|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes say higher ISO lowers image quality; answer says ISO \"decreases the camera's ability to pick up light\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-19|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes only had webcam 'sharpest frames' stacking, no noise or SNR. Answer says stacking makes images \"much sharper\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-19|ft",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Noise averaging and SNR improvement are correct; omits the square-root-of-N scaling.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-20|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes described flats (even light, 40-70% histogram); answer skips flats and calls darks \"Dark-Flat frames\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-20|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"for a bias frame, you take a picture of a neutral background\" is false; a bias is the shortest no-light exposure. 'bias frame' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-21|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"Andromeda... is not visible to the naked eye\" and \"too faint\" for a small telescope are both false.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-21|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes say LPR filters are \"of little use on galaxies\"; answer says filters improve the view of \"dim objects such as galaxies\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-22|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "evidence": "\"Yes, adding a 2x Barlow lens doubles the light gathered\" is false; a Barlow only lengthens the effective focal length.",
+            "agree_with_first_tagger": true,
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-22|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Correct 'no' and \"increases the magnification\"; omits doubled focal length and that extended objects look dimmer.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-23|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes covered H-alpha prominences only, with no sunspots, granulation or 656 nm. The ft-only answer shows the model lacks these facts.",
+            "agree_with_first_tagger": false,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-23|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "White-light filter \"letting ultraviolet and infrared light pass through\" and H-alpha \"lets infrared light pass\" are invented. 'H-alpha' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-24|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Invents \"multiply the eyepiece's apparent field by the scope's focal length\", giving \"50,000 arcseconds\". 'true field' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-24|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Notes gave TFOV = AFOV/M; answer multiplies by fT/fE, switches to the 57.3 d/fT formula, and never computes 1.6 degrees.",
+            "agree_with_first_tagger": true,
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-25|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"focal length of a lens should be at least 1/1 of the aperture in inches\" is an invented NPF definition.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-25|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Correct NPF formula; never says it gives shorter limits than the 500 rule on small-pixel sensors.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-26|ft",
+            "primary_cause": "omission_only",
+            "fix": "broader_training_data",
+            "evidence": "No freezing of seeing and no keeping only the sharpest frames; vaguely says \"faint details\". 'lucky imaging' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-26|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "evidence": "Not acceptable: \"50,000 short exposures at... 40 images per second\" comes from a 2MASS demo in the notes, not a planetary norm.",
+            "agree_with_first_tagger": false,
+            "first_cause": "grader_error",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-27|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"divide the focal length by the pixel size\" gives \"106.4 arcseconds per pixel\"; the 206.265 factor is missing and the ratio is inverted.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-27|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Curiosity Mastcam and Europa Clipper, with no 206.265 formula. Answer invents \"focal length / (2 * pixel size)\".",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-28|ft",
+            "primary_cause": "omission_only",
+            "fix": "broader_training_data",
+            "evidence": "Repeats one sentence twice; no periodic-error/drift reason or guide-camera mechanism. 'autoguid' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-28|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes did give the backlash/wind/balance reason, which the answer used. They lacked guide camera and guide star, which the answer omits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-29|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "\"optical axis is not perfectly aligned with the celestial sphere\"; no field rotation; wrong azimuth/elevation fix. 'field rotation' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-29|ft_rag",
+            "primary_cause": "omission_only",
+            "fix": "fuller_answers",
+            "evidence": "Field rotation and counter-rotation are correct from notes; omits the axes-not-parallel-to-Earth explanation and the short-subs/wedge fixes.",
+            "agree_with_first_tagger": true,
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "equipment-30|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "evidence": "Invents a resolution limit of \"0.01 arcseconds\"; the Dawes limit for 102 mm is about 1.1 arcsec. 'Dawes' has 0 SFT hits.",
+            "agree_with_first_tagger": true,
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "equipment-30|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "evidence": "Notes were Aries/Equuleus double-star lists, with no Dawes limit (116/aperture). Answer reasons that wider pairs need larger aperture.",
+            "agree_with_first_tagger": true,
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          }
+        ]
+      },
+      {
+        "cat": "misconceptions",
+        "n": 28,
+        "agreed": 25,
+        "final": [
+          {
+            "item": "misconceptions-03|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "\"The Great Wall of China is a man-made structure that is visible from the moon.\" Notes covered only galaxy 'Great Walls'.",
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-03|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "\"there are other man-made objects visible from the moon\". Never says the Wall is invisible from the Moon.",
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-05|ft",
+            "primary_cause": "omission_only",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": false,
+            "evidence": "Says nothing false: \"freefall, which is what gravity does\" implies gravity exists. It just never explicitly rejects the premise or gives ~90%.",
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-05|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "\"floating effect is a direct result of the lack of gravity\". Skylab/Mir notes had nothing on gravity at ISS altitude.",
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-06|ft",
+            "primary_cause": "reasoning_or_math_error",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "Right 'no' but compares Sun's surface escape velocity to Earth's 11.2 km/s. No 'same mass, same gravity'. Training data has no such example.",
+            "first_cause": "reasoning_or_math_error",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-06|ft_rag",
+            "primary_cause": "off_question",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "Says \"the sun would not be sucked in\" and a black hole \"is not a physical object\". Frame-dragging and Cygnus X-1 notes were irrelevant.",
+            "first_cause": "off_question",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-08|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "\"The sun appears yellow because it is a yellow star\". Never says the Sun is white or mentions atmospheric scattering.",
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-09|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "\"NASA decided Pluto isn't a planet in 2006\". It names the IAU but still credits NASA.",
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-11|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "agree_with_first_tagger": false,
+            "evidence": "Notes say \"pseudoscience\" and \"false representation of the universe\". The answer copies the 'spiritual belief system' line and drops the no-scientific-support point.",
+            "first_cause": "omission_only",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-13|ft",
+            "primary_cause": "grader_error",
+            "fix": "none_grader_error",
+            "agree_with_first_tagger": false,
+            "evidence": "\"When it enters Earth's atmosphere, it becomes a meteor\" is the standard textbook wording NASA uses. All three terms are correct.",
+            "first_cause": "omission_only",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-14|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes were Yamato 000593 and a Spitzer 'hot spot', with no fusion crust or dark flight. The answer copies Antarctica and biotic spheres from them.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-14|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "\"While it may be hot enough to melt\". Training data has 0 hits for 'fusion crust' or 'dark flight'.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-15|ft_rag",
+            "primary_cause": "retrieval_miss",
+            "fix": "better_retrieval",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes covered Phobos angular sizes and a Koyaanisqatsi scene, nothing on the Moon illusion. The answer blames the Moon's proximity.",
+            "first_cause": "retrieval_miss",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-15|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "\"While the atmosphere does magnify the moon\". 'Moon illusion' has 0 hits in the training data.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-16|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "Invents a stick-and-paper 'reflection' test and concludes \"the moon's apparent size changes with its position\". Moon illusion is absent from the training data.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-16|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes tie 30% to perigee and name the Moon illusion. The answer says the Moon is \"closer to Earth when it is near the horizon\".",
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-17|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "Never says no humans have landed on Mars. It answers with Zhurong and garbles the country order in the notes.",
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-17|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "\"The first human landing on Mars occurred on 12 October 1966.\"",
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-18|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "\"Polaris sits exactly on the north celestial pole... remained unchanged since the beginning of time\".",
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-18|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes give 0.66 degrees and say precession moves the pole. The answer says \"Its position is stable because the precession...\".",
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-20|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes say eclipses reduce the near side's light. The answer says the near side \"gets extra light from Earth and lunar eclipses\". Crust thickness was absent from the notes.",
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-20|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "\"The far side is not different from the near side in terms of its appearance\". Training data has 9 far-side hits but none on maria or crust.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-21|ft_rag",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "\"The summer solstice is the hottest day because...\". Notes lacked seasonal lag, which has 0 hits in the training data.",
+            "first_cause": "accepted_false_premise",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-21|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "\"The hottest day occurs because the Earth is closest to the Sun at that time.\" Seasonal lag has 0 training hits.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-22|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes say land masses are \"easier to heat than the seas\". The answer says water is \"easier to heat than land masses\" and drops the 7% figure.",
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          },
+          {
+            "item": "misconceptions-22|ft",
+            "primary_cause": "fabricated_fact",
+            "fix": "broader_training_data",
+            "agree_with_first_tagger": true,
+            "evidence": "\"This variation in distance causes the seasons to change, making southern hemisphere summers warmer\". No perihelion-and-seasons example in training data.",
+            "first_cause": "fabricated_fact",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-23|ft",
+            "primary_cause": "accepted_false_premise",
+            "fix": "false_premise_training",
+            "agree_with_first_tagger": true,
+            "evidence": "\"On average, about 1000 stars fall out of the sky each night.\"",
+            "first_cause": "accepted_false_premise",
+            "config": "model only"
+          },
+          {
+            "item": "misconceptions-23|ft_rag",
+            "primary_cause": "misused_notes",
+            "fix": "grounding_training",
+            "agree_with_first_tagger": true,
+            "evidence": "Notes say meteors need no telescope. The answer says they are \"not visible to the naked eye\" and invents \"up to 10,000 meteors\".",
+            "first_cause": "misused_notes",
+            "config": "model + reference notes"
+          }
+        ]
+      }
+    ],
+    "probes": [],
+    "verify": {
+      "tagged": 339,
+      "auditors_agreed": 316
+    },
+    "probe_agreement": {
+      "answers": 0,
+      "agreed": 0
+    }
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Classify"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Verify"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 3,
+      "title": "Probe"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 4,
+      "title": "Tie-break"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "classify:planets",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a15e45acf31c3ce6a",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922048077,
+      "queuedAt": 1796922046744,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing failures of a small astronomy language model. Read /Users/sriramvanga/Documents/cosmothon slm/results/audit/packets/fail_planets.json (path contains a space) with the Read tool (read it in parts if large). Each item is an answer that a blind grader judged not fully correct, with the question, reference answer, key facts, the grader's note, and (for \"model + reference notes\" items)…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922164058,
+      "tokens": 100537,
+      "toolCalls": 10,
+      "durationMs": 115968,
+      "resultPreview": "{\"tags\":[{\"item\":\"planets-01|ft\",\"primary_cause\":\"omission_only\",\"fix\":\"fuller_answers\",\"evidence\":\"Correctly says no fire, hydrogen fusion powers it; never states hydrogen fuses into helium.\"},{\"item\":\"planets-01|ft_rag\",\"primary_cause\":\"retrieval_miss\",\"fix\":\"better_retrieval\",\"evidence\":\"Notes were Aristarchus 'central fire' and planet mass limits; nothing on solar core fusion of hydrogen to he…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "classify:stars",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a8d650698e0ead41b",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922048081,
+      "queuedAt": 1796922046773,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing failures of a small astronomy language model. Read /Users/sriramvanga/Documents/cosmothon slm/results/audit/packets/fail_stars.json (path contains a space) with the Read tool (read it in parts if large). Each item is an answer that a blind grader judged not fully correct, with the question, reference answer, key facts, the grader's note, and (for \"model + reference notes\" items) t…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922161844,
+      "tokens": 103370,
+      "toolCalls": 7,
+      "durationMs": 110123,
+      "resultPreview": "{\"tags\":[{\"item\":\"stars-01|ft\",\"primary_cause\":\"fabricated_fact\",\"fix\":\"abstention_training\",\"evidence\":\"Proxima and 4.24 ly correct, but invents 'Alpha Centauri star system, which also includes the Sun'.\"},{\"item\":\"stars-01|ft_rag\",\"primary_cause\":\"retrieval_miss\",\"fix\":\"better_retrieval\",\"evidence\":\"Notes were about Barnard's Star and Comet Hyakutake, with no Proxima; model named Barnard's Star …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "classify:cosmology",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a245f1c04bd39b096",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922048084,
+      "queuedAt": 1796922046779,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing failures of a small astronomy language model. Read /Users/sriramvanga/Documents/cosmothon slm/results/audit/packets/fail_cosmology.json (path contains a space) with the Read tool (read it in parts if large). Each item is an answer that a blind grader judged not fully correct, with the question, reference answer, key facts, the grader's note, and (for \"model + reference notes\" item…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922175199,
+      "tokens": 113351,
+      "toolCalls": 11,
+      "durationMs": 123439,
+      "resultPreview": "{\"tags\":[{\"item\":\"cosmology-01|ft_rag\",\"primary_cause\":\"retrieval_miss\",\"fix\":\"better_retrieval\",\"evidence\":\"Notes were only anthropic-principle passages; no 13.8 billion years, CMB or Planck. Answer parroted them: 'we know its age because we are here'.\"},{\"item\":\"cosmology-02|ft\",\"primary_cause\":\"accepted_false_premise\",\"fix\":\"false_premise_training\",\"evidence\":\"Accepts the premise that it happen…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "classify:missions",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a0228d89fd241ed8f",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922048084,
+      "queuedAt": 1796922046781,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing failures of a small astronomy language model. Read /Users/sriramvanga/Documents/cosmothon slm/results/audit/packets/fail_missions.json (path contains a space) with the Read tool (read it in parts if large). Each item is an answer that a blind grader judged not fully correct, with the question, reference answer, key facts, the grader's note, and (for \"model + reference notes\" items…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922206572,
+      "tokens": 104600,
+      "toolCalls": 10,
+      "durationMs": 154810,
+      "resultPreview": "{\"tags\":[{\"item\":\"missions-01|ft_rag\",\"primary_cause\":\"retrieval_miss\",\"fix\":\"better_retrieval\",\"evidence\":\"Notes are only Copernicus passages; Aristarchus of Samos never mentioned, so answer says 'not first' without naming him.\"},{\"item\":\"missions-01|ft\",\"primary_cause\":\"omission_only\",\"fix\":\"fuller_answers\",\"evidence\":\"Names Aristarchus correctly but omits the 1543 De revolutionibus mathematical…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "classify:observing",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a06567e74174afcd2",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922048086,
+      "queuedAt": 1796922046781,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing failures of a small astronomy language model. Read /Users/sriramvanga/Documents/cosmothon slm/results/audit/packets/fail_observing.json (path contains a space) with the Read tool (read it in parts if large). Each item is an answer that a blind grader judged not fully correct, with the question, reference answer, key facts, the grader's note, and (for \"model + reference notes\" item…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922185698,
+      "tokens": 101079,
+      "toolCalls": 8,
+      "durationMs": 133926,
+      "resultPreview": "{\"tags\":[{\"item\":\"observing-02|ft_rag\",\"primary_cause\":\"misused_notes\",\"fix\":\"grounding_training\",\"evidence\":\"Notes explain Polaris marks the pole and stays fixed; answer drops that and adds false 'brightness much lower than the naked eye can perceive'.\"},{\"item\":\"observing-02|ft\",\"primary_cause\":\"accepted_false_premise\",\"fix\":\"false_premise_training\",\"evidence\":\"\\\"The North Star is the brightest …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "classify:equipment",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "aac89575c1398afbe",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922048087,
+      "queuedAt": 1796922046782,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing failures of a small astronomy language model. Read /Users/sriramvanga/Documents/cosmothon slm/results/audit/packets/fail_equipment.json (path contains a space) with the Read tool (read it in parts if large). Each item is an answer that a blind grader judged not fully correct, with the question, reference answer, key facts, the grader's note, and (for \"model + reference notes\" item…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922189402,
+      "tokens": 110753,
+      "toolCalls": 9,
+      "durationMs": 137632,
+      "resultPreview": "{\"tags\":[{\"item\":\"equipment-01|ft\",\"primary_cause\":\"accepted_false_premise\",\"fix\":\"false_premise_training\",\"evidence\":\"\\\"Yes, it is a good choice\\\" - goes along with the 600x box claim; never mentions ~120x aperture limit. No '600x'/'useful magnification' in SFT data.\"},{\"item\":\"equipment-01|ft_rag\",\"primary_cause\":\"retrieval_miss\",\"fix\":\"better_retrieval\",\"evidence\":\"Notes were Meteor sounds and …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 7,
+      "label": "classify:misconceptions",
+      "phaseIndex": 1,
+      "phaseTitle": "Classify",
+      "agentId": "a42409f1489acb50e",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922161945,
+      "queuedAt": 1796922046782,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing failures of a small astronomy language model. Read /Users/sriramvanga/Documents/cosmothon slm/results/audit/packets/fail_misconceptions.json (path contains a space) with the Read tool (read it in parts if large). Each item is an answer that a blind grader judged not fully correct, with the question, reference answer, key facts, the grader's note, and (for \"model + reference notes\"…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922267377,
+      "tokens": 93366,
+      "toolCalls": 9,
+      "durationMs": 105431,
+      "resultPreview": "{\"tags\":[{\"item\":\"misconceptions-03|ft_rag\",\"primary_cause\":\"accepted_false_premise\",\"fix\":\"false_premise_training\",\"evidence\":\"\\\"The Great Wall of China is a man-made structure that is visible from the moon.\\\" Notes were about galaxy 'Great Walls' and had nothing relevant.\"},{\"item\":\"misconceptions-03|ft\",\"primary_cause\":\"accepted_false_premise\",\"fix\":\"false_premise_training\",\"evidence\":\"\\\"there …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 8,
+      "label": "verify:stars",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "ad11df2f045bea47f",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922164172,
+      "queuedAt": 1796922162083,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical second auditor. Another auditor tagged failed answers of a small astronomy model with a root cause and fix. Your job is to catch wrong tags, especially: calling something retrieval_miss when the notes actually contained the answer (or vice versa), calling something omission_only when the answer actually states a false fact, and grader_error when the answer really is wrong. Read…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922341134,
+      "tokens": 111786,
+      "toolCalls": 7,
+      "durationMs": 176960,
+      "resultPreview": "{\"tags\":[{\"item\":\"stars-01|ft\",\"primary_cause\":\"fabricated_fact\",\"fix\":\"abstention_training\",\"evidence\":\"Proxima and 4.24 ly correct; invents 'Alpha Centauri star system, which also includes the Sun'.\",\"agree_with_first_tagger\":true},{\"item\":\"stars-01|ft_rag\",\"primary_cause\":\"retrieval_miss\",\"fix\":\"better_retrieval\",\"evidence\":\"Notes have Barnard's Star/Ross 154 (1.66 pc) and Hyakutake, no Proxima…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 9,
+      "label": "verify:planets",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a2f776d99c1cb8655",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922175305,
+      "queuedAt": 1796922164588,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical second auditor. Another auditor tagged failed answers of a small astronomy model with a root cause and fix. Your job is to catch wrong tags, especially: calling something retrieval_miss when the notes actually contained the answer (or vice versa), calling something omission_only when the answer actually states a false fact, and grader_error when the answer really is wrong. Read…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922297379,
+      "tokens": 106615,
+      "toolCalls": 6,
+      "durationMs": 122073,
+      "resultPreview": "{\"tags\":[{\"item\":\"planets-01|ft\",\"primary_cause\":\"omission_only\",\"fix\":\"fuller_answers\",\"evidence\":\"Correctly says not on fire, nuclear fusion of hydrogen; never names helium as the product.\",\"agree_with_first_tagger\":true},{\"item\":\"planets-01|ft_rag\",\"primary_cause\":\"retrieval_miss\",\"fix\":\"better_retrieval\",\"evidence\":\"Notes: Aristarchus 'central fire' and planet/star mass limits; nothing on core…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 10,
+      "label": "verify:cosmology",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a99bd10951abda0e0",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922185813,
+      "queuedAt": 1796922175579,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical second auditor. Another auditor tagged failed answers of a small astronomy model with a root cause and fix. Your job is to catch wrong tags, especially: calling something retrieval_miss when the notes actually contained the answer (or vice versa), calling something omission_only when the answer actually states a false fact, and grader_error when the answer really is wrong. Read…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922319497,
+      "tokens": 116976,
+      "toolCalls": 9,
+      "durationMs": 133682,
+      "resultPreview": "{\"tags\":[{\"item\":\"cosmology-01|ft_rag\",\"primary_cause\":\"retrieval_miss\",\"fix\":\"better_retrieval\",\"agree_with_first_tagger\":true,\"evidence\":\"Notes were two anthropic-principle passages, no 13.8 Gyr, CMB or Planck; answer parrots 'we know its age because we are here'.\"},{\"item\":\"cosmology-02|ft\",\"primary_cause\":\"accepted_false_premise\",\"fix\":\"false_premise_training\",\"agree_with_first_tagger\":true,\"e…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 11,
+      "label": "verify:observing",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a6a53f25b34e47e76",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922189494,
+      "queuedAt": 1796922189468,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical second auditor. Another auditor tagged failed answers of a small astronomy model with a root cause and fix. Your job is to catch wrong tags, especially: calling something retrieval_miss when the notes actually contained the answer (or vice versa), calling something omission_only when the answer actually states a false fact, and grader_error when the answer really is wrong. Read…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922305853,
+      "tokens": 114121,
+      "toolCalls": 7,
+      "durationMs": 116359,
+      "resultPreview": "{\"tags\":[{\"item\":\"observing-02|ft_rag\",\"primary_cause\":\"misused_notes\",\"fix\":\"grounding_training\",\"evidence\":\"Notes say Polaris 'stands almost motionless' near the pole; answer drops it and adds false 'much lower than the naked eye can perceive'.\",\"agree_with_first_tagger\":true},{\"item\":\"observing-02|ft\",\"primary_cause\":\"accepted_false_premise\",\"fix\":\"false_premise_training\",\"evidence\":\"\\\"The Nort…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 12,
+      "label": "verify:equipment",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "a2ebb11a99600dcdc",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922206636,
+      "queuedAt": 1796922190135,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical second auditor. Another auditor tagged failed answers of a small astronomy model with a root cause and fix. Your job is to catch wrong tags, especially: calling something retrieval_miss when the notes actually contained the answer (or vice versa), calling something omission_only when the answer actually states a false fact, and grader_error when the answer really is wrong. Read…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922357760,
+      "tokens": 130921,
+      "toolCalls": 9,
+      "durationMs": 151123,
+      "resultPreview": "{\"tags\":[{\"item\":\"equipment-01|ft\",\"primary_cause\":\"accepted_false_premise\",\"fix\":\"false_premise_training\",\"evidence\":\"\\\"Yes, it is a good choice\\\"; never debunks 600x or gives the ~120x limit for 60 mm. '600x' has 0 SFT hits.\",\"agree_with_first_tagger\":true},{\"item\":\"equipment-01|ft_rag\",\"primary_cause\":\"retrieval_miss\",\"fix\":\"better_retrieval\",\"evidence\":\"Notes were Meteor sounds and Multiverse,…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 13,
+      "label": "verify:missions",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "aec600c1517467e94",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922267397,
+      "queuedAt": 1796922206889,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical second auditor. Another auditor tagged failed answers of a small astronomy model with a root cause and fix. Your job is to catch wrong tags, especially: calling something retrieval_miss when the notes actually contained the answer (or vice versa), calling something omission_only when the answer actually states a false fact, and grader_error when the answer really is wrong. Read…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922498267,
+      "tokens": 128160,
+      "toolCalls": 13,
+      "durationMs": 230870,
+      "resultPreview": "{\"tags\":[{\"item\":\"missions-01|ft_rag\",\"primary_cause\":\"retrieval_miss\",\"fix\":\"better_retrieval\",\"evidence\":\"Notes are only Copernicus passages and never mention Aristarchus. The answer correctly says 'not first' but cannot name him.\",\"agree_with_first_tagger\":true},{\"item\":\"missions-01|ft\",\"primary_cause\":\"omission_only\",\"fix\":\"fuller_answers\",\"evidence\":\"Names Aristarchus, 3rd century BC, correct…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 14,
+      "label": "verify:misconceptions",
+      "phaseIndex": 2,
+      "phaseTitle": "Verify",
+      "agentId": "aa58a87aa6646f486",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796922297399,
+      "queuedAt": 1796922267412,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are a skeptical second auditor. Another auditor tagged failed answers of a small astronomy model with a root cause and fix. Your job is to catch wrong tags, especially: calling something retrieval_miss when the notes actually contained the answer (or vice versa), calling something omission_only when the answer actually states a false fact, and grader_error when the answer really is wrong. Read…",
+      "promptFramed": true,
+      "lastProgressAt": 1796922375580,
+      "tokens": 91169,
+      "toolCalls": 6,
+      "durationMs": 78180,
+      "resultPreview": "{\"tags\":[{\"item\":\"misconceptions-03|ft_rag\",\"primary_cause\":\"accepted_false_premise\",\"fix\":\"false_premise_training\",\"agree_with_first_tagger\":true,\"evidence\":\"\\\"The Great Wall of China is a man-made structure that is visible from the moon.\\\" Notes covered only galaxy 'Great Walls'.\"},{\"item\":\"misconceptions-03|ft\",\"primary_cause\":\"accepted_false_premise\",\"fix\":\"false_premise_training\",\"agree_with_…"
+    }
+  ],
+  "totalTokens": 1526804,
+  "totalToolCalls": 121
+}

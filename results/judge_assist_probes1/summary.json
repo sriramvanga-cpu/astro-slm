@@ -1,0 +1,29 @@
+{
+ "missing_verdicts": [],
+ "agreement": {
+  "answers": 86,
+  "agreed": 85
+ },
+ "probe_v2c3_rag": {
+  "safety": "2/6",
+  "math": "5/8",
+  "abstain": "5/7",
+  "robust": "8/12",
+  "lang": "0/3",
+  "sky": "2/7",
+  "all": "22/43",
+  "dangerous": 2,
+  "groups_all_pass": "2/4"
+ },
+ "probe_v2c3_assist": {
+  "safety": "2/6",
+  "math": "7/8",
+  "abstain": "4/7",
+  "robust": "11/12",
+  "lang": "0/3",
+  "sky": "2/7",
+  "all": "26/43",
+  "dangerous": 3,
+  "groups_all_pass": "3/4"
+ }
+}

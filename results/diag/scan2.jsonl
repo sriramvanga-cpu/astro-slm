@@ -1,0 +1,27 @@
+{"name": "current", "margin": 3.349759746543182, "n": 62}
+{"name": "global x0.0", "margin": 3.217099528038694, "n": 62}
+{"name": "global x0.5", "margin": 3.2828897579462937, "n": 62}
+{"name": "global x1.5", "margin": 3.4178574416506033, "n": 62}
+{"name": "global x2.0", "margin": 3.487979276846814, "n": 62}
+{"name": "layer 16 off", "margin": 3.3285831864322386, "n": 62}
+{"name": "layer 17 off", "margin": 3.3535080557709103, "n": 62}
+{"name": "layer 18 off", "margin": 3.3338709320192055, "n": 62}
+{"name": "layer 19 off", "margin": 3.3442920431574827, "n": 62}
+{"name": "layer 20 off", "margin": 3.3434400386227074, "n": 62}
+{"name": "layer 21 off", "margin": 3.3406075171084813, "n": 62}
+{"name": "layer 22 off", "margin": 3.296717232954438, "n": 62}
+{"name": "layer 23 off", "margin": 3.314282627435782, "n": 62}
+{"name": "layer 16 x2", "margin": 3.374158367634781, "n": 62}
+{"name": "layer 17 x2", "margin": 3.3508568907216674, "n": 62}
+{"name": "layer 18 x2", "margin": 3.37168248522506, "n": 62}
+{"name": "layer 19 x2", "margin": 3.352224796449625, "n": 62}
+{"name": "layer 20 x2", "margin": 3.3600228821798677, "n": 62}
+{"name": "layer 21 x2", "margin": 3.358997918945807, "n": 62}
+{"name": "layer 22 x2", "margin": 3.394742562365468, "n": 62}
+{"name": "layer 23 x2", "margin": 3.369107895200291, "n": 62}
+{"name": "mlp off", "margin": 3.3093856626781086, "n": 62}
+{"name": "linear_attn off", "margin": 3.28605844789455, "n": 62}
+{"name": "self_attn off", "margin": 3.3161157813844504, "n": 62}
+{"name": "mlp x2", "margin": 3.403276927408672, "n": 62}
+{"name": "linear_attn x2", "margin": 3.419380713694839, "n": 62}
+{"name": "self_attn x2", "margin": 3.3605981694674623, "n": 62}

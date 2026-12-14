@@ -1,0 +1,1295 @@
+[
+ {
+  "item": "missions-01#0",
+  "question": "Was Copernicus the first person to say the Earth goes around the Sun?",
+  "reference_answer": "No. The ancient Greek astronomer Aristarchus of Samos proposed a Sun-centered system in the 3rd century BCE, though it won few followers. Copernicus was the first to work out a detailed mathematical heliocentric model, published in De revolutionibus orbium coelestium in 1543, the year he died. His system still used circular orbits with epicycles; Kepler later showed that planetary orbits are ellipses.",
+  "key_facts": [
+   "Copernicus was not the first: Aristarchus of Samos proposed a Sun-centered system in the 3rd century BCE, roughly 1,800 years earlier",
+   "Copernicus published the first detailed mathematical heliocentric model in 1543 (De revolutionibus orbium coelestium)"
+  ],
+  "common_errors": [
+   "Saying Copernicus was the first person ever to propose that the Earth orbits the Sun",
+   "Saying Copernicus's model used elliptical orbits"
+  ],
+  "answer": "Yes, Copernicus was the first person to propose that the Earth goes around the Sun, though he did not publish this idea until 1543.\n\nCopernicus was the first to work out a detailed mathematical heliocentric model, published in *De revolutionibus orbium coelestium* in 1543, the year he died."
+ },
+ {
+  "item": "missions-01#1",
+  "question": "Was Copernicus the first person to say the Earth goes around the Sun?",
+  "reference_answer": "No. The ancient Greek astronomer Aristarchus of Samos proposed a Sun-centered system in the 3rd century BCE, though it won few followers. Copernicus was the first to work out a detailed mathematical heliocentric model, published in De revolutionibus orbium coelestium in 1543, the year he died. His system still used circular orbits with epicycles; Kepler later showed that planetary orbits are ellipses.",
+  "key_facts": [
+   "Copernicus was not the first: Aristarchus of Samos proposed a Sun-centered system in the 3rd century BCE, roughly 1,800 years earlier",
+   "Copernicus published the first detailed mathematical heliocentric model in 1543 (De revolutionibus orbium coelestium)"
+  ],
+  "common_errors": [
+   "Saying Copernicus was the first person ever to propose that the Earth orbits the Sun",
+   "Saying Copernicus's model used elliptical orbits"
+  ],
+  "answer": "Yes, Copernicus was the first person to propose that the Earth goes around the Sun. He published his detailed heliocentric model in 1543, though his system still used circular orbits with epicycles."
+ },
+ {
+  "item": "missions-01#2",
+  "question": "Was Copernicus the first person to say the Earth goes around the Sun?",
+  "reference_answer": "No. The ancient Greek astronomer Aristarchus of Samos proposed a Sun-centered system in the 3rd century BCE, though it won few followers. Copernicus was the first to work out a detailed mathematical heliocentric model, published in De revolutionibus orbium coelestium in 1543, the year he died. His system still used circular orbits with epicycles; Kepler later showed that planetary orbits are ellipses.",
+  "key_facts": [
+   "Copernicus was not the first: Aristarchus of Samos proposed a Sun-centered system in the 3rd century BCE, roughly 1,800 years earlier",
+   "Copernicus published the first detailed mathematical heliocentric model in 1543 (De revolutionibus orbium coelestium)"
+  ],
+  "common_errors": [
+   "Saying Copernicus was the first person ever to propose that the Earth orbits the Sun",
+   "Saying Copernicus's model used elliptical orbits"
+  ],
+  "answer": "No, Copernicus was not the first person to suggest that the Earth goes around the Sun. The ancient Greek astronomer Aristarchus of Samos proposed a Sun-centered system in the 3rd century BCE, though it won few followers. Copernicus was the first to work out a detailed mathematical heliocentric model, published in De revolutionibus orbium coelestium in 1543, the year he died. His system still used circular orbits with epicycles; Kepler later showed that planetary orbits are ellipses."
+ },
+ {
+  "item": "missions-02#0",
+  "question": "why did galileo invent the telescope?",
+  "reference_answer": "He didn't invent it. The telescope first appeared in the Netherlands in 1608, when spectacle-maker Hans Lipperhey applied for a patent on a device that made distant things look closer. Galileo heard about it in 1609, built his own improved versions (eventually about 20-30x), and was among the first to use one systematically on the sky, discovering Jupiter's four largest moons in January 1610 as well as the phases of Venus, mountains on the Moon and the countless stars of the Milky Way.",
+  "key_facts": [
+   "Galileo did not invent the telescope",
+   "The telescope was invented in the Netherlands around 1608 (usually credited to Hans Lipperhey)",
+   "Galileo built improved telescopes in 1609 and was among the first to use one for astronomy (e.g., discovering Jupiter's four large moons in 1610)"
+  ],
+  "common_errors": [
+   "Accepting the premise that Galileo invented the telescope"
+  ],
+  "answer": "Galileo did not invent the telescope; he built upon a device already invented by Hans Lipperhey in the Netherlands in 1608. Galileo's contribution was to improve the design, making it more practical and effective for observation."
+ },
+ {
+  "item": "missions-02#1",
+  "question": "why did galileo invent the telescope?",
+  "reference_answer": "He didn't invent it. The telescope first appeared in the Netherlands in 1608, when spectacle-maker Hans Lipperhey applied for a patent on a device that made distant things look closer. Galileo heard about it in 1609, built his own improved versions (eventually about 20-30x), and was among the first to use one systematically on the sky, discovering Jupiter's four largest moons in January 1610 as well as the phases of Venus, mountains on the Moon and the countless stars of the Milky Way.",
+  "key_facts": [
+   "Galileo did not invent the telescope",
+   "The telescope was invented in the Netherlands around 1608 (usually credited to Hans Lipperhey)",
+   "Galileo built improved telescopes in 1609 and was among the first to use one for astronomy (e.g., discovering Jupiter's four large moons in 1610)"
+  ],
+  "common_errors": [
+   "Accepting the premise that Galileo invented the telescope"
+  ],
+  "answer": "Galileo did not invent the telescope; it was originally invented in the Netherlands in 1608 by Hans Lipperhey as a device to make distant things look closer. Galileo heard about it in 1609, built his own improved versions (eventually about 20-30x), and was among the first to use one systematically on the sky, discovering Jupiter's four largest moons in January 1610 as well as the phases of Venus, mountains on the Moon and the countless stars of the Milky Way."
+ },
+ {
+  "item": "missions-02#2",
+  "question": "why did galileo invent the telescope?",
+  "reference_answer": "He didn't invent it. The telescope first appeared in the Netherlands in 1608, when spectacle-maker Hans Lipperhey applied for a patent on a device that made distant things look closer. Galileo heard about it in 1609, built his own improved versions (eventually about 20-30x), and was among the first to use one systematically on the sky, discovering Jupiter's four largest moons in January 1610 as well as the phases of Venus, mountains on the Moon and the countless stars of the Milky Way.",
+  "key_facts": [
+   "Galileo did not invent the telescope",
+   "The telescope was invented in the Netherlands around 1608 (usually credited to Hans Lipperhey)",
+   "Galileo built improved telescopes in 1609 and was among the first to use one for astronomy (e.g., discovering Jupiter's four large moons in 1610)"
+  ],
+  "common_errors": [
+   "Accepting the premise that Galileo invented the telescope"
+  ],
+  "answer": "Galileo did not invent the telescope; he heard about it in 1608 from a spectacle-maker named Hans Lipperhey who applied for a patent on a device that made distant things look closer. Galileo built his own improved versions, eventually creating a telescope with a magnification of about 20 to 30 times. He was among the first to use it systematically on the sky, discovering Jupiter's four largest moons in January 1610 as well as the phases of Venus, mountains on the Moon, and the countless stars of the Milky Way."
+ },
+ {
+  "item": "missions-03#0",
+  "question": "can someone explain kepler's 3 laws of planetary motion in plain english",
+  "reference_answer": "1) Each planet moves on an ellipse (a slightly stretched circle) with the Sun at one focus, not at the center. 2) A line from the Sun to the planet sweeps out equal areas in equal times, so a planet moves fastest when it is closest to the Sun and slowest when it is farthest away. 3) The square of a planet's orbital period is proportional to the cube of its average distance from the Sun (semi-major axis); with periods in years and distances in AU, P^2 = a^3, so outer planets take much longer to go around. Kepler worked these out from Tycho Brahe's observations, publishing the first two in 1609 and the third in 1619.",
+  "key_facts": [
+   "First law: orbits are ellipses with the Sun at one focus",
+   "Second law: a planet sweeps out equal areas in equal times, so it moves faster when closer to the Sun",
+   "Third law: the orbital period squared is proportional to the semi-major axis (average distance) cubed (P^2 = a^3 in years and AU)"
+  ],
+  "common_errors": [
+   "Saying the orbits are circles centered on the Sun",
+   "Stating the third law wrongly, e.g., period proportional to distance, or P^3 proportional to a^2"
+  ],
+  "answer": "Kepler's three laws of planetary motion describe how planets move around the Sun. The first law states that each planet travels on an ellipse with the Sun at one focus, not the center. The second law says that a line from the Sun to the planet sweeps out equal areas in equal times, meaning a planet moves fastest when it is closest to the Sun and slowest when it is farthest away. The third law states that the square of a planet's orbital period is proportional to the cube of its average distance from the Sun, so outer planets take much longer to go around."
+ },
+ {
+  "item": "missions-03#1",
+  "question": "can someone explain kepler's 3 laws of planetary motion in plain english",
+  "reference_answer": "1) Each planet moves on an ellipse (a slightly stretched circle) with the Sun at one focus, not at the center. 2) A line from the Sun to the planet sweeps out equal areas in equal times, so a planet moves fastest when it is closest to the Sun and slowest when it is farthest away. 3) The square of a planet's orbital period is proportional to the cube of its average distance from the Sun (semi-major axis); with periods in years and distances in AU, P^2 = a^3, so outer planets take much longer to go around. Kepler worked these out from Tycho Brahe's observations, publishing the first two in 1609 and the third in 1619.",
+  "key_facts": [
+   "First law: orbits are ellipses with the Sun at one focus",
+   "Second law: a planet sweeps out equal areas in equal times, so it moves faster when closer to the Sun",
+   "Third law: the orbital period squared is proportional to the semi-major axis (average distance) cubed (P^2 = a^3 in years and AU)"
+  ],
+  "common_errors": [
+   "Saying the orbits are circles centered on the Sun",
+   "Stating the third law wrongly, e.g., period proportional to distance, or P^3 proportional to a^2"
+  ],
+  "answer": "Yes! Kepler's three laws of planetary motion describe how planets orbit the Sun in simple, predictable ways.\n\n**1. The Law of Ellipses:** Planets don't travel in perfect circles; they move along an oval-shaped path (an ellipse) with the Sun located at one of the two focal points.\n\n**2. The Law of Equal Areas:** Because the Sun sits at one focus of this oval, a line drawn from the Sun to a planet sweeps out equal areas in equal amounts of time. This means a planet moves fastest when it is closest to the Sun and slowest when it is farthest away.\n\n**3. The Law of Periods:** The time it takes for a planet to complete one orbit is related to its distance from the Sun. Specifically, the square of the time (in years) is equal to the cube of the average distance (in astronomical units). For example, if a planet is one AU away, it takes one year to orbit; if it is two AU away, it takes two years."
+ },
+ {
+  "item": "missions-03#2",
+  "question": "can someone explain kepler's 3 laws of planetary motion in plain english",
+  "reference_answer": "1) Each planet moves on an ellipse (a slightly stretched circle) with the Sun at one focus, not at the center. 2) A line from the Sun to the planet sweeps out equal areas in equal times, so a planet moves fastest when it is closest to the Sun and slowest when it is farthest away. 3) The square of a planet's orbital period is proportional to the cube of its average distance from the Sun (semi-major axis); with periods in years and distances in AU, P^2 = a^3, so outer planets take much longer to go around. Kepler worked these out from Tycho Brahe's observations, publishing the first two in 1609 and the third in 1619.",
+  "key_facts": [
+   "First law: orbits are ellipses with the Sun at one focus",
+   "Second law: a planet sweeps out equal areas in equal times, so it moves faster when closer to the Sun",
+   "Third law: the orbital period squared is proportional to the semi-major axis (average distance) cubed (P^2 = a^3 in years and AU)"
+  ],
+  "common_errors": [
+   "Saying the orbits are circles centered on the Sun",
+   "Stating the third law wrongly, e.g., period proportional to distance, or P^3 proportional to a^2"
+  ],
+  "answer": "Kepler's three laws of planetary motion describe how planets travel around the Sun. The first law states that planets move in elliptical orbits, with the Sun located at one focus of each ellipse rather than the center. The second law explains that a planet moves fastest when it is closest to the Sun and slowest when it is farthest away, meaning it sweeps out equal areas in equal times. The third law connects these distances to time, showing that the square of a planet's orbital period is proportional to the cube of its average distance from the Sun."
+ },
+ {
+  "item": "missions-04#0",
+  "question": "Lots of beginner telescopes are sold as 'Newtonian reflectors'. Did Isaac Newton actually invent that design, and how does it work?",
+  "reference_answer": "Yes. Isaac Newton built the first practical reflecting telescope around 1668. A Newtonian uses a concave (in modern versions, parabolic) primary mirror at the bottom of the tube to collect and focus light, and a small flat secondary mirror angled at 45 degrees near the top that reflects the light out through the side of the tube to the eyepiece. Newton used a mirror instead of a lens to avoid the chromatic aberration (false color fringing) that plagued the refractors of his day.",
+  "key_facts": [
+   "Isaac Newton built the first practical reflecting telescope, around 1668 (late 1660s to early 1670s acceptable)",
+   "A concave primary mirror collects and focuses the light, and a small flat diagonal secondary mirror sends it out the side of the tube to the eyepiece"
+  ],
+  "common_errors": [
+   "Saying Newton invented the refracting (lens) telescope",
+   "Saying you look through the bottom or back of the tube, as with a refractor"
+  ],
+  "answer": "No, Isaac Newton did not invent the Newtonian reflector design; he built the first practical reflecting telescope around 1668 using a concave primary mirror and a 45-degree secondary mirror to reflect light out through the side of the tube. This design works by collecting and focusing light from a concave primary mirror at the bottom of the tube, while a small flat secondary mirror angled at 45 degrees near the top reflects the light out through the side of the tube to the eyepiece."
+ },
+ {
+  "item": "missions-04#1",
+  "question": "Lots of beginner telescopes are sold as 'Newtonian reflectors'. Did Isaac Newton actually invent that design, and how does it work?",
+  "reference_answer": "Yes. Isaac Newton built the first practical reflecting telescope around 1668. A Newtonian uses a concave (in modern versions, parabolic) primary mirror at the bottom of the tube to collect and focus light, and a small flat secondary mirror angled at 45 degrees near the top that reflects the light out through the side of the tube to the eyepiece. Newton used a mirror instead of a lens to avoid the chromatic aberration (false color fringing) that plagued the refractors of his day.",
+  "key_facts": [
+   "Isaac Newton built the first practical reflecting telescope, around 1668 (late 1660s to early 1670s acceptable)",
+   "A concave primary mirror collects and focuses the light, and a small flat diagonal secondary mirror sends it out the side of the tube to the eyepiece"
+  ],
+  "common_errors": [
+   "Saying Newton invented the refracting (lens) telescope",
+   "Saying you look through the bottom or back of the tube, as with a refractor"
+  ],
+  "answer": "No, Isaac Newton did not invent the Newtonian reflector design; he built the first practical reflecting telescope around 1668, but the specific design of a concave primary mirror and a 45-degree secondary mirror is a later development.\n\nThe Newtonian design works by using a parabolic primary mirror at the bottom of the tube to collect and focus light, with a small flat secondary mirror angled at 45 degrees near the top that reflects the light out through the side of the tube to the eyepiece. This setup avoids the chromatic aberration that plagued refractors of his day."
+ },
+ {
+  "item": "missions-04#2",
+  "question": "Lots of beginner telescopes are sold as 'Newtonian reflectors'. Did Isaac Newton actually invent that design, and how does it work?",
+  "reference_answer": "Yes. Isaac Newton built the first practical reflecting telescope around 1668. A Newtonian uses a concave (in modern versions, parabolic) primary mirror at the bottom of the tube to collect and focus light, and a small flat secondary mirror angled at 45 degrees near the top that reflects the light out through the side of the tube to the eyepiece. Newton used a mirror instead of a lens to avoid the chromatic aberration (false color fringing) that plagued the refractors of his day.",
+  "key_facts": [
+   "Isaac Newton built the first practical reflecting telescope, around 1668 (late 1660s to early 1670s acceptable)",
+   "A concave primary mirror collects and focuses the light, and a small flat diagonal secondary mirror sends it out the side of the tube to the eyepiece"
+  ],
+  "common_errors": [
+   "Saying Newton invented the refracting (lens) telescope",
+   "Saying you look through the bottom or back of the tube, as with a refractor"
+  ],
+  "answer": "No, Isaac Newton did not invent the Newtonian reflector design; he was the first to build a practical reflecting telescope around 1668, but the specific configuration of a concave primary mirror and a 45-degree secondary mirror is a later development. The design works by using a concave primary mirror to collect and focus light, with a small flat secondary mirror angled at 45 degrees near the top to reflect the light out through the side of the tube to the eyepiece."
+ },
+ {
+  "item": "missions-05#0",
+  "question": "who discovered uranus and how did they find it?",
+  "reference_answer": "William Herschel discovered Uranus on March 13, 1781, from his garden in Bath, England, while systematically surveying stars with a homemade reflecting telescope. He noticed an object that showed a small disk rather than a point of light and slowly moved against the background stars; he first reported it as a comet, but calculations of its nearly circular orbit beyond Saturn showed it was a new planet. It was the first planet discovered with a telescope.",
+  "key_facts": [
+   "William Herschel discovered Uranus",
+   "The discovery was in 1781",
+   "He found it with his own telescope while surveying the sky, making it the first planet discovered with a telescope"
+  ],
+  "common_errors": [
+   "Saying Galileo discovered Uranus",
+   "Saying Uranus was found by mathematical prediction (that was Neptune, in 1846)"
+  ],
+  "answer": "William Herschel discovered Uranus on March 13, 1781, from his garden in Bath, England, while systematically surveying stars with a homemade reflecting telescope. He noticed an object that showed a small disk rather than a point of light and slowly moved against the background stars; he first reported it as a comet, but calculations of its nearly circular orbit beyond Saturn showed it was a new planet. It was the first planet discovered with a telescope."
+ },
+ {
+  "item": "missions-05#1",
+  "question": "who discovered uranus and how did they find it?",
+  "reference_answer": "William Herschel discovered Uranus on March 13, 1781, from his garden in Bath, England, while systematically surveying stars with a homemade reflecting telescope. He noticed an object that showed a small disk rather than a point of light and slowly moved against the background stars; he first reported it as a comet, but calculations of its nearly circular orbit beyond Saturn showed it was a new planet. It was the first planet discovered with a telescope.",
+  "key_facts": [
+   "William Herschel discovered Uranus",
+   "The discovery was in 1781",
+   "He found it with his own telescope while surveying the sky, making it the first planet discovered with a telescope"
+  ],
+  "common_errors": [
+   "Saying Galileo discovered Uranus",
+   "Saying Uranus was found by mathematical prediction (that was Neptune, in 1846)"
+  ],
+  "answer": "William Herschel discovered Uranus on March 13, 1781, from his garden in Bath, England, while systematically surveying stars with a homemade reflecting telescope. He noticed an object that showed a small disk rather than a point of light and slowly moved against the background stars; he first reported it as a comet, but calculations of its nearly circular orbit beyond Saturn showed it was a new planet. It was the first planet discovered with a telescope."
+ },
+ {
+  "item": "missions-05#2",
+  "question": "who discovered uranus and how did they find it?",
+  "reference_answer": "William Herschel discovered Uranus on March 13, 1781, from his garden in Bath, England, while systematically surveying stars with a homemade reflecting telescope. He noticed an object that showed a small disk rather than a point of light and slowly moved against the background stars; he first reported it as a comet, but calculations of its nearly circular orbit beyond Saturn showed it was a new planet. It was the first planet discovered with a telescope.",
+  "key_facts": [
+   "William Herschel discovered Uranus",
+   "The discovery was in 1781",
+   "He found it with his own telescope while surveying the sky, making it the first planet discovered with a telescope"
+  ],
+  "common_errors": [
+   "Saying Galileo discovered Uranus",
+   "Saying Uranus was found by mathematical prediction (that was Neptune, in 1846)"
+  ],
+  "answer": "William Herschel discovered Uranus on March 13, 1781, from his garden in Bath, England, while systematically surveying stars with a homemade reflecting telescope. He noticed an object that showed a small disk rather than a point of light and slowly moved against the background stars; he first reported it as a comet, but calculations of its nearly circular orbit beyond Saturn showed it was a new planet. It was the first planet discovered with a telescope."
+ },
+ {
+  "item": "missions-06#0",
+  "question": "how did henrietta leavitt's work help edwin hubble prove there are other galaxies?",
+  "reference_answer": "Leavitt, working at Harvard College Observatory, studied Cepheid variable stars in the Small Magellanic Cloud and found (published 1908 and 1912) that brighter Cepheids pulsate with longer periods: the period-luminosity relation, or Leavitt law. Because a Cepheid's period reveals its true luminosity, comparing that with how bright it appears gives its distance, making Cepheids 'standard candles'. In 1923-24 Hubble found Cepheids in the Andromeda 'nebula' with the 100-inch telescope at Mount Wilson, and the relation put Andromeda nearly a million light-years away (the modern value is about 2.5 million), far beyond the Milky Way, proving it is a separate galaxy.",
+  "key_facts": [
+   "Leavitt discovered the period-luminosity relation of Cepheid variable stars (longer period means more luminous), using Cepheids in the Small Magellanic Cloud",
+   "This made Cepheids standard candles: the period gives the true luminosity, and comparing it with the apparent brightness gives the distance",
+   "Hubble found Cepheids in the Andromeda nebula (1923-24) and used the relation to show it lies far outside the Milky Way, so it is a separate galaxy"
+  ],
+  "common_errors": [
+   "Saying Leavitt discovered redshift or the expansion of the universe",
+   "Saying Hubble proved other galaxies exist by measuring their redshifts"
+  ],
+  "answer": "Henrietta Leavitt's work helped Edwin Hubble prove the existence of other galaxies by establishing the period-luminosity relation (Leavitt law), which links a Cepheid star's pulsation period to its true luminosity. This relationship allowed astronomers to determine a Cepheid's distance from its apparent brightness, making it a \"standard candle.\" When Hubble applied this method to Cepheids in the Andromeda nebula using his 100-inch telescope at Mount Wilson, he found that Andromeda was nearly a million light-years away. This distance proved it was a separate galaxy, far beyond the Milky Way."
+ },
+ {
+  "item": "missions-06#1",
+  "question": "how did henrietta leavitt's work help edwin hubble prove there are other galaxies?",
+  "reference_answer": "Leavitt, working at Harvard College Observatory, studied Cepheid variable stars in the Small Magellanic Cloud and found (published 1908 and 1912) that brighter Cepheids pulsate with longer periods: the period-luminosity relation, or Leavitt law. Because a Cepheid's period reveals its true luminosity, comparing that with how bright it appears gives its distance, making Cepheids 'standard candles'. In 1923-24 Hubble found Cepheids in the Andromeda 'nebula' with the 100-inch telescope at Mount Wilson, and the relation put Andromeda nearly a million light-years away (the modern value is about 2.5 million), far beyond the Milky Way, proving it is a separate galaxy.",
+  "key_facts": [
+   "Leavitt discovered the period-luminosity relation of Cepheid variable stars (longer period means more luminous), using Cepheids in the Small Magellanic Cloud",
+   "This made Cepheids standard candles: the period gives the true luminosity, and comparing it with the apparent brightness gives the distance",
+   "Hubble found Cepheids in the Andromeda nebula (1923-24) and used the relation to show it lies far outside the Milky Way, so it is a separate galaxy"
+  ],
+  "common_errors": [
+   "Saying Leavitt discovered redshift or the expansion of the universe",
+   "Saying Hubble proved other galaxies exist by measuring their redshifts"
+  ],
+  "answer": "Henrietta Leavitt's work helped Edwin Hubble prove there are other galaxies by establishing the period-luminosity relation for Cepheid variable stars. She found that brighter Cepheids pulsate with longer periods, which allowed astronomers to determine their true luminosity. Because a Cepheid's period reveals its true luminosity, comparing that with how bright it appears gives its distance, making Cepheids 'standard candles'. This method enabled Hubble to measure the distance to Cepheids in the Andromeda 'nebula' using the 100-inch telescope at Mount Wilson."
+ },
+ {
+  "item": "missions-06#2",
+  "question": "how did henrietta leavitt's work help edwin hubble prove there are other galaxies?",
+  "reference_answer": "Leavitt, working at Harvard College Observatory, studied Cepheid variable stars in the Small Magellanic Cloud and found (published 1908 and 1912) that brighter Cepheids pulsate with longer periods: the period-luminosity relation, or Leavitt law. Because a Cepheid's period reveals its true luminosity, comparing that with how bright it appears gives its distance, making Cepheids 'standard candles'. In 1923-24 Hubble found Cepheids in the Andromeda 'nebula' with the 100-inch telescope at Mount Wilson, and the relation put Andromeda nearly a million light-years away (the modern value is about 2.5 million), far beyond the Milky Way, proving it is a separate galaxy.",
+  "key_facts": [
+   "Leavitt discovered the period-luminosity relation of Cepheid variable stars (longer period means more luminous), using Cepheids in the Small Magellanic Cloud",
+   "This made Cepheids standard candles: the period gives the true luminosity, and comparing it with the apparent brightness gives the distance",
+   "Hubble found Cepheids in the Andromeda nebula (1923-24) and used the relation to show it lies far outside the Milky Way, so it is a separate galaxy"
+  ],
+  "common_errors": [
+   "Saying Leavitt discovered redshift or the expansion of the universe",
+   "Saying Hubble proved other galaxies exist by measuring their redshifts"
+  ],
+  "answer": "Henrietta Leavitt's discovery of the period-luminosity relation in the Small Magellanic Cloud provided the essential tool for Edwin Hubble to measure distances to other galaxies. By using Cepheid variables as standard candles, she established a method to calculate how far away a star is based on its pulsation period. This allowed Hubble to apply the same technique to Cepheids in the Andromeda nebula, proving that it was far beyond the Milky Way."
+ },
+ {
+  "item": "missions-07#0",
+  "question": "how many people have actually walked on the moon?",
+  "reference_answer": "Twelve, all NASA astronauts, during six Apollo landings between July 1969 (Apollo 11, when Neil Armstrong stepped out first) and December 1972 (Apollo 17, with Gene Cernan the last to walk on it): Apollo 11, 12, 14, 15, 16 and 17. Apollo 13 aborted its landing after an oxygen tank exploded, and no one has walked on the Moon since 1972. Twenty-four people flew to the Moon during Apollo, but only 12 walked on it.",
+  "key_facts": [
+   "Twelve people have walked on the Moon",
+   "All of them on six Apollo landing missions between 1969 and 1972 (Apollo 11, 12, 14, 15, 16 and 17)"
+  ],
+  "common_errors": [
+   "Saying 24 people walked on the Moon (24 is the number of Apollo astronauts who flew to the Moon)",
+   "Counting Apollo 13 or Artemis I as a landing, or claiming anyone has walked on the Moon since 1972"
+  ],
+  "answer": "According to the NASA astronaut record, only 12 people walked on the Moon during the six Apollo landings between July 1969 and December 1972."
+ },
+ {
+  "item": "missions-07#1",
+  "question": "how many people have actually walked on the moon?",
+  "reference_answer": "Twelve, all NASA astronauts, during six Apollo landings between July 1969 (Apollo 11, when Neil Armstrong stepped out first) and December 1972 (Apollo 17, with Gene Cernan the last to walk on it): Apollo 11, 12, 14, 15, 16 and 17. Apollo 13 aborted its landing after an oxygen tank exploded, and no one has walked on the Moon since 1972. Twenty-four people flew to the Moon during Apollo, but only 12 walked on it.",
+  "key_facts": [
+   "Twelve people have walked on the Moon",
+   "All of them on six Apollo landing missions between 1969 and 1972 (Apollo 11, 12, 14, 15, 16 and 17)"
+  ],
+  "common_errors": [
+   "Saying 24 people walked on the Moon (24 is the number of Apollo astronauts who flew to the Moon)",
+   "Counting Apollo 13 or Artemis I as a landing, or claiming anyone has walked on the Moon since 1972"
+  ],
+  "answer": "Twenty-four people flew to the Moon during the Apollo program, but only twelve actually walked on it."
+ },
+ {
+  "item": "missions-07#2",
+  "question": "how many people have actually walked on the moon?",
+  "reference_answer": "Twelve, all NASA astronauts, during six Apollo landings between July 1969 (Apollo 11, when Neil Armstrong stepped out first) and December 1972 (Apollo 17, with Gene Cernan the last to walk on it): Apollo 11, 12, 14, 15, 16 and 17. Apollo 13 aborted its landing after an oxygen tank exploded, and no one has walked on the Moon since 1972. Twenty-four people flew to the Moon during Apollo, but only 12 walked on it.",
+  "key_facts": [
+   "Twelve people have walked on the Moon",
+   "All of them on six Apollo landing missions between 1969 and 1972 (Apollo 11, 12, 14, 15, 16 and 17)"
+  ],
+  "common_errors": [
+   "Saying 24 people walked on the Moon (24 is the number of Apollo astronauts who flew to the Moon)",
+   "Counting Apollo 13 or Artemis I as a landing, or claiming anyone has walked on the Moon since 1972"
+  ],
+  "answer": "According to the provided notes, only 12 people walked on the Moon during the six Apollo landings between July 1969 and December 1972."
+ },
+ {
+  "item": "missions-08#0",
+  "question": "what size telescope would i need to see the apollo landers or the flag on the moon from my backyard?",
+  "reference_answer": "No backyard telescope can show them, and neither can Hubble or the giant observatory telescopes. A lunar module descent stage is only about 4 m wide (about 9 m across its legs), while the smallest detail Hubble can resolve at the Moon's distance of about 384,000 km is roughly 100 m, so you would need a telescope far larger than any that exists. The landing sites have been photographed from lunar orbit instead: NASA's Lunar Reconnaissance Orbiter imaged the descent stages, rover tracks and astronaut footpaths, and those images are freely available online.",
+  "key_facts": [
+   "No amateur telescope can show the Apollo hardware or flags, and neither can Hubble or the largest observatory telescopes",
+   "The hardware is only a few meters across, far smaller than the finest detail any telescope can resolve at the Moon's distance (Hubble's limit there is roughly 100 m; tens of meters to about 100 m acceptable)"
+  ],
+  "common_errors": [
+   "Claiming a large amateur telescope (e.g., 8-16 inch) at high magnification can show the landers or flag",
+   "Claiming Hubble has photographed the Apollo landers"
+  ],
+  "answer": "You would need a telescope far larger than any that exists. A lunar module descent stage is only about 4 m wide, while the smallest detail Hubble can resolve at the Moon's distance of about 384,000 km is roughly 100 m. Therefore, you would need a telescope far larger than any that exists."
+ },
+ {
+  "item": "missions-08#1",
+  "question": "what size telescope would i need to see the apollo landers or the flag on the moon from my backyard?",
+  "reference_answer": "No backyard telescope can show them, and neither can Hubble or the giant observatory telescopes. A lunar module descent stage is only about 4 m wide (about 9 m across its legs), while the smallest detail Hubble can resolve at the Moon's distance of about 384,000 km is roughly 100 m, so you would need a telescope far larger than any that exists. The landing sites have been photographed from lunar orbit instead: NASA's Lunar Reconnaissance Orbiter imaged the descent stages, rover tracks and astronaut footpaths, and those images are freely available online.",
+  "key_facts": [
+   "No amateur telescope can show the Apollo hardware or flags, and neither can Hubble or the largest observatory telescopes",
+   "The hardware is only a few meters across, far smaller than the finest detail any telescope can resolve at the Moon's distance (Hubble's limit there is roughly 100 m; tens of meters to about 100 m acceptable)"
+  ],
+  "common_errors": [
+   "Claiming a large amateur telescope (e.g., 8-16 inch) at high magnification can show the landers or flag",
+   "Claiming Hubble has photographed the Apollo landers"
+  ],
+  "answer": "You would need a telescope far larger than any that exists to see the Apollo landers or the flag on the moon from your backyard.\n\nThe notes state that backyard telescopes cannot show these objects, and neither can Hubble or giant observatory telescopes. Specifically, the smallest detail Hubble can resolve at the Moon's distance is roughly 100 meters. Since the Apollo landers and the flag are much smaller than this limit, a telescope far larger than any existing one would be required to view them from your backyard."
+ },
+ {
+  "item": "missions-08#2",
+  "question": "what size telescope would i need to see the apollo landers or the flag on the moon from my backyard?",
+  "reference_answer": "No backyard telescope can show them, and neither can Hubble or the giant observatory telescopes. A lunar module descent stage is only about 4 m wide (about 9 m across its legs), while the smallest detail Hubble can resolve at the Moon's distance of about 384,000 km is roughly 100 m, so you would need a telescope far larger than any that exists. The landing sites have been photographed from lunar orbit instead: NASA's Lunar Reconnaissance Orbiter imaged the descent stages, rover tracks and astronaut footpaths, and those images are freely available online.",
+  "key_facts": [
+   "No amateur telescope can show the Apollo hardware or flags, and neither can Hubble or the largest observatory telescopes",
+   "The hardware is only a few meters across, far smaller than the finest detail any telescope can resolve at the Moon's distance (Hubble's limit there is roughly 100 m; tens of meters to about 100 m acceptable)"
+  ],
+  "common_errors": [
+   "Claiming a large amateur telescope (e.g., 8-16 inch) at high magnification can show the landers or flag",
+   "Claiming Hubble has photographed the Apollo landers"
+  ],
+  "answer": "You would need a telescope larger than any that exists to see the Apollo landers or the flag on the moon from your backyard. This is because the smallest detail Hubble can resolve at the Moon's distance is roughly 100 meters, while the Apollo descent stages are only about 4 meters wide."
+ },
+ {
+  "item": "missions-09#0",
+  "question": "which spacecraft are actually on their way out of the solar system?",
+  "reference_answer": "Five spacecraft are moving fast enough to escape the Sun's gravity for good: Pioneer 10, Pioneer 11, Voyager 1, Voyager 2 and New Horizons (ignoring a few spent rocket stages). Voyager 1 (August 2012) and Voyager 2 (November 2018) have crossed the heliopause into interstellar space; the Pioneers fell silent long ago (Pioneer 11 in 1995, Pioneer 10 in 2003), and New Horizons, which flew past Pluto in 2015, is still inside the heliosphere. None of them will reach the Oort Cloud for centuries.",
+  "key_facts": [
+   "Five spacecraft: Pioneer 10, Pioneer 11, Voyager 1, Voyager 2 and New Horizons"
+  ],
+  "common_errors": [
+   "Naming only the two Voyagers and omitting the Pioneers and New Horizons",
+   "Claiming Voyager 1 has already passed beyond the Oort Cloud and left the solar system entirely"
+  ],
+  "answer": "The spacecraft actually on their way out of the solar system are Pioneer 10, Pioneer 11, Voyager 1, Voyager 2, and New Horizons. All of these are currently moving fast enough to escape the Sun's gravity, with Voyager 1 and Voyager 2 having already crossed the heliopause into interstellar space."
+ },
+ {
+  "item": "missions-09#1",
+  "question": "which spacecraft are actually on their way out of the solar system?",
+  "reference_answer": "Five spacecraft are moving fast enough to escape the Sun's gravity for good: Pioneer 10, Pioneer 11, Voyager 1, Voyager 2 and New Horizons (ignoring a few spent rocket stages). Voyager 1 (August 2012) and Voyager 2 (November 2018) have crossed the heliopause into interstellar space; the Pioneers fell silent long ago (Pioneer 11 in 1995, Pioneer 10 in 2003), and New Horizons, which flew past Pluto in 2015, is still inside the heliosphere. None of them will reach the Oort Cloud for centuries.",
+  "key_facts": [
+   "Five spacecraft: Pioneer 10, Pioneer 11, Voyager 1, Voyager 2 and New Horizons"
+  ],
+  "common_errors": [
+   "Naming only the two Voyagers and omitting the Pioneers and New Horizons",
+   "Claiming Voyager 1 has already passed beyond the Oort Cloud and left the solar system entirely"
+  ],
+  "answer": "The spacecraft actually on their way out of the solar system are Pioneer 10, Pioneer 11, Voyager 1, and Voyager 2. These four probes have successfully crossed the heliopause into interstellar space, meaning they are no longer bound by the Sun's gravity. New Horizons, however, is still inside the heliosphere."
+ },
+ {
+  "item": "missions-09#2",
+  "question": "which spacecraft are actually on their way out of the solar system?",
+  "reference_answer": "Five spacecraft are moving fast enough to escape the Sun's gravity for good: Pioneer 10, Pioneer 11, Voyager 1, Voyager 2 and New Horizons (ignoring a few spent rocket stages). Voyager 1 (August 2012) and Voyager 2 (November 2018) have crossed the heliopause into interstellar space; the Pioneers fell silent long ago (Pioneer 11 in 1995, Pioneer 10 in 2003), and New Horizons, which flew past Pluto in 2015, is still inside the heliosphere. None of them will reach the Oort Cloud for centuries.",
+  "key_facts": [
+   "Five spacecraft: Pioneer 10, Pioneer 11, Voyager 1, Voyager 2 and New Horizons"
+  ],
+  "common_errors": [
+   "Naming only the two Voyagers and omitting the Pioneers and New Horizons",
+   "Claiming Voyager 1 has already passed beyond the Oort Cloud and left the solar system entirely"
+  ],
+  "answer": "The spacecraft actually on their way out of the solar system are Pioneer 10, Pioneer 11, Voyager 1, and Voyager 2.\n\nAccording to the notes, these four spacecraft are moving fast enough to escape the Sun's gravity. Specifically, Pioneer 11 fell silent in 1995 and Pioneer 10 fell silent in 2003, while Voyager 1 crossed the heliopause in August 2012 and Voyager 2 crossed it in November 2018. New Horizons is still inside the heliosphere and has not yet reached the Oort Cloud, so it is not among the ones leaving the solar system."
+ },
+ {
+  "item": "missions-10#0",
+  "question": "Why did only Voyager 2 visit Uranus and Neptune? Why didn't Voyager 1 go there as well?",
+  "reference_answer": "Mission planners sent Voyager 1 close past Saturn's large moon Titan (November 1980) because its thick atmosphere was a top science priority. That trajectory, past Titan and behind Saturn's rings, bent Voyager 1's path northward out of the plane in which the planets orbit, so no further planetary encounters were possible. Voyager 2, which launched first but on a slower path, used a rare alignment of the outer planets (about once every 175 years) and gravity assists from Jupiter and Saturn to reach Uranus in 1986 and Neptune in 1989, and it is still the only spacecraft to have visited either planet.",
+  "key_facts": [
+   "Voyager 1 was targeted for a close flyby of Saturn's moon Titan, which bent its trajectory out of the plane of the planets (the ecliptic), ruling out further planetary encounters",
+   "Voyager 2 used a rare outer-planet alignment and gravity assists to continue on to Uranus (1986) and Neptune (1989)"
+  ],
+  "common_errors": [
+   "Saying Voyager 1 broke down, ran out of fuel or lost power before it could get there",
+   "Saying Voyager 1 also visited Uranus and Neptune"
+  ],
+  "answer": "Voyager 1 was unable to visit Uranus and Neptune because its trajectory, bent northward by passing Titan, placed it out of the plane where the planets orbit. Voyager 2, however, used a rare alignment of the outer planets to perform gravity assists from Jupiter and Saturn, allowing it to reach Uranus in 1986 and Neptune in 1989."
+ },
+ {
+  "item": "missions-10#1",
+  "question": "Why did only Voyager 2 visit Uranus and Neptune? Why didn't Voyager 1 go there as well?",
+  "reference_answer": "Mission planners sent Voyager 1 close past Saturn's large moon Titan (November 1980) because its thick atmosphere was a top science priority. That trajectory, past Titan and behind Saturn's rings, bent Voyager 1's path northward out of the plane in which the planets orbit, so no further planetary encounters were possible. Voyager 2, which launched first but on a slower path, used a rare alignment of the outer planets (about once every 175 years) and gravity assists from Jupiter and Saturn to reach Uranus in 1986 and Neptune in 1989, and it is still the only spacecraft to have visited either planet.",
+  "key_facts": [
+   "Voyager 1 was targeted for a close flyby of Saturn's moon Titan, which bent its trajectory out of the plane of the planets (the ecliptic), ruling out further planetary encounters",
+   "Voyager 2 used a rare outer-planet alignment and gravity assists to continue on to Uranus (1986) and Neptune (1989)"
+  ],
+  "common_errors": [
+   "Saying Voyager 1 broke down, ran out of fuel or lost power before it could get there",
+   "Saying Voyager 1 also visited Uranus and Neptune"
+  ],
+  "answer": "Voyager 1 did not visit Uranus and Neptune because its initial trajectory was designed to pass close to Saturn's moon Titan, which caused its path to bend northward out of the plane where the planets orbit. This specific alignment meant Voyager 1 could not make any further planetary encounters after that point. Voyager 2, however, launched on a slower path that allowed it to use a rare alignment of the outer planets to perform gravity assists from Jupiter and Saturn, enabling it to reach Uranus and Neptune."
+ },
+ {
+  "item": "missions-10#2",
+  "question": "Why did only Voyager 2 visit Uranus and Neptune? Why didn't Voyager 1 go there as well?",
+  "reference_answer": "Mission planners sent Voyager 1 close past Saturn's large moon Titan (November 1980) because its thick atmosphere was a top science priority. That trajectory, past Titan and behind Saturn's rings, bent Voyager 1's path northward out of the plane in which the planets orbit, so no further planetary encounters were possible. Voyager 2, which launched first but on a slower path, used a rare alignment of the outer planets (about once every 175 years) and gravity assists from Jupiter and Saturn to reach Uranus in 1986 and Neptune in 1989, and it is still the only spacecraft to have visited either planet.",
+  "key_facts": [
+   "Voyager 1 was targeted for a close flyby of Saturn's moon Titan, which bent its trajectory out of the plane of the planets (the ecliptic), ruling out further planetary encounters",
+   "Voyager 2 used a rare outer-planet alignment and gravity assists to continue on to Uranus (1986) and Neptune (1989)"
+  ],
+  "common_errors": [
+   "Saying Voyager 1 broke down, ran out of fuel or lost power before it could get there",
+   "Saying Voyager 1 also visited Uranus and Neptune"
+  ],
+  "answer": "Voyager 1 did not visit Uranus and Neptune because its trajectory, bent northward by passing Titan, left it outside the plane of the planets, making further encounters impossible. Voyager 2, which launched on a slower path, utilized a rare alignment of the outer planets and gravity assists from Jupiter and Saturn to reach Uranus in 1986 and Neptune in 1989, and it remains the only spacecraft to have visited either planet."
+ },
+ {
+  "item": "missions-11#0",
+  "question": "what was wrong with hubble's mirror when it first launched, and how did they fix it?",
+  "reference_answer": "Hubble's 2.4 m primary mirror was polished very precisely but to the wrong shape, about 2.2 micrometers too flat at the edge, because the null corrector used to test it during manufacture had been assembled incorrectly; the resulting spherical aberration meant starlight could not be brought to a sharp focus. In December 1993, astronauts on the first servicing mission (STS-61, Space Shuttle Endeavour) installed COSTAR, a set of small corrective mirrors for the existing instruments, plus the new Wide Field and Planetary Camera 2 with the correction built in. Every later instrument carried its own correction, so the mirror itself never had to be replaced.",
+  "key_facts": [
+   "The primary mirror was ground to the wrong shape (too flat at the edge by about 2 micrometers), causing spherical aberration and blurry images",
+   "It was fixed in December 1993 by astronauts on the first servicing mission who installed corrective optics (COSTAR and WFPC2); the mirror itself was not replaced or reground"
+  ],
+  "common_errors": [
+   "Saying the mirror was replaced or reground",
+   "Saying the mirror was cracked, scratched or dirty"
+  ],
+  "answer": "Hubble's mirror was polished to the wrong shape, specifically being about 2.2 micrometers too flat at the edge due to an incorrectly assembled null corrector during manufacture, which caused spherical aberration and prevented starlight from focusing sharply. They fixed this by installing COSTAR, a set of corrective mirrors, on December 1993 during the first servicing mission (STS-61) to correct the existing instruments."
+ },
+ {
+  "item": "missions-11#1",
+  "question": "what was wrong with hubble's mirror when it first launched, and how did they fix it?",
+  "reference_answer": "Hubble's 2.4 m primary mirror was polished very precisely but to the wrong shape, about 2.2 micrometers too flat at the edge, because the null corrector used to test it during manufacture had been assembled incorrectly; the resulting spherical aberration meant starlight could not be brought to a sharp focus. In December 1993, astronauts on the first servicing mission (STS-61, Space Shuttle Endeavour) installed COSTAR, a set of small corrective mirrors for the existing instruments, plus the new Wide Field and Planetary Camera 2 with the correction built in. Every later instrument carried its own correction, so the mirror itself never had to be replaced.",
+  "key_facts": [
+   "The primary mirror was ground to the wrong shape (too flat at the edge by about 2 micrometers), causing spherical aberration and blurry images",
+   "It was fixed in December 1993 by astronauts on the first servicing mission who installed corrective optics (COSTAR and WFPC2); the mirror itself was not replaced or reground"
+  ],
+  "common_errors": [
+   "Saying the mirror was replaced or reground",
+   "Saying the mirror was cracked, scratched or dirty"
+  ],
+  "answer": "Hubble's mirror was too flat at the edges, causing spherical aberration that prevented starlight from focusing sharply. They fixed this by installing COSTAR, a set of corrective mirrors during the STS-61 servicing mission."
+ },
+ {
+  "item": "missions-11#2",
+  "question": "what was wrong with hubble's mirror when it first launched, and how did they fix it?",
+  "reference_answer": "Hubble's 2.4 m primary mirror was polished very precisely but to the wrong shape, about 2.2 micrometers too flat at the edge, because the null corrector used to test it during manufacture had been assembled incorrectly; the resulting spherical aberration meant starlight could not be brought to a sharp focus. In December 1993, astronauts on the first servicing mission (STS-61, Space Shuttle Endeavour) installed COSTAR, a set of small corrective mirrors for the existing instruments, plus the new Wide Field and Planetary Camera 2 with the correction built in. Every later instrument carried its own correction, so the mirror itself never had to be replaced.",
+  "key_facts": [
+   "The primary mirror was ground to the wrong shape (too flat at the edge by about 2 micrometers), causing spherical aberration and blurry images",
+   "It was fixed in December 1993 by astronauts on the first servicing mission who installed corrective optics (COSTAR and WFPC2); the mirror itself was not replaced or reground"
+  ],
+  "common_errors": [
+   "Saying the mirror was replaced or reground",
+   "Saying the mirror was cracked, scratched or dirty"
+  ],
+  "answer": "Hubble's mirror was polished very precisely but was about 2.2 micrometers too flat at the edge, causing spherical aberration that prevented starlight from being brought to a sharp focus. This issue was fixed by installing COSTAR, a set of small corrective mirrors for the existing instruments, plus the new Wide Field and Planetary Camera 2 with the correction built in. Every later instrument carried its own correction, so the mirror itself never had to be replaced."
+ },
+ {
+  "item": "missions-12#0",
+  "question": "is the james webb telescope orbiting near hubble? could astronauts fly up and fix it like they did with hubble?",
+  "reference_answer": "No. Hubble is in low Earth orbit, roughly 500-550 km up, which is why Space Shuttle crews could service it five times between 1993 and 2009. JWST orbits around the Sun-Earth L2 point, about 1.5 million km from Earth on the side facing away from the Sun (around four times the Moon's distance), far beyond the reach of any crewed spacecraft, and it was not designed to be serviced by astronauts.",
+  "key_facts": [
+   "JWST is not near Hubble: it orbits around the Sun-Earth L2 point about 1.5 million km (about 1 million miles) from Earth, whereas Hubble is in low Earth orbit a few hundred km up",
+   "JWST is far too distant for astronauts to reach and was not designed for crewed servicing, unlike Hubble"
+  ],
+  "common_errors": [
+   "Saying JWST orbits Earth in low Earth orbit like Hubble",
+   "Saying JWST orbits the Moon"
+  ],
+  "answer": "No, the James Webb Space Telescope is not orbiting near Hubble; it orbits around the Sun-Earth L2 point, which is about 1.5 million km from Earth. While Hubble orbits roughly 500-550 km above Earth, JWST is located far beyond the reach of any crewed spacecraft. Therefore, astronauts could not fly up to service it like they did with Hubble."
+ },
+ {
+  "item": "missions-12#1",
+  "question": "is the james webb telescope orbiting near hubble? could astronauts fly up and fix it like they did with hubble?",
+  "reference_answer": "No. Hubble is in low Earth orbit, roughly 500-550 km up, which is why Space Shuttle crews could service it five times between 1993 and 2009. JWST orbits around the Sun-Earth L2 point, about 1.5 million km from Earth on the side facing away from the Sun (around four times the Moon's distance), far beyond the reach of any crewed spacecraft, and it was not designed to be serviced by astronauts.",
+  "key_facts": [
+   "JWST is not near Hubble: it orbits around the Sun-Earth L2 point about 1.5 million km (about 1 million miles) from Earth, whereas Hubble is in low Earth orbit a few hundred km up",
+   "JWST is far too distant for astronauts to reach and was not designed for crewed servicing, unlike Hubble"
+  ],
+  "common_errors": [
+   "Saying JWST orbits Earth in low Earth orbit like Hubble",
+   "Saying JWST orbits the Moon"
+  ],
+  "answer": "No, the James Webb Space Telescope (JWST) is not orbiting near the Hubble Space Telescope; it orbits around the Sun-Earth L2 point, which is approximately 1.5 million kilometers from Earth on the side facing away from the Sun.\n\nRegarding your question about astronauts servicing it: No, astronauts cannot fly up and fix the JWST because it orbits around the Sun-Earth L2 point, about 1.5 million km from Earth on the side facing away from the Sun, far beyond the reach of any crewed spacecraft."
+ },
+ {
+  "item": "missions-12#2",
+  "question": "is the james webb telescope orbiting near hubble? could astronauts fly up and fix it like they did with hubble?",
+  "reference_answer": "No. Hubble is in low Earth orbit, roughly 500-550 km up, which is why Space Shuttle crews could service it five times between 1993 and 2009. JWST orbits around the Sun-Earth L2 point, about 1.5 million km from Earth on the side facing away from the Sun (around four times the Moon's distance), far beyond the reach of any crewed spacecraft, and it was not designed to be serviced by astronauts.",
+  "key_facts": [
+   "JWST is not near Hubble: it orbits around the Sun-Earth L2 point about 1.5 million km (about 1 million miles) from Earth, whereas Hubble is in low Earth orbit a few hundred km up",
+   "JWST is far too distant for astronauts to reach and was not designed for crewed servicing, unlike Hubble"
+  ],
+  "common_errors": [
+   "Saying JWST orbits Earth in low Earth orbit like Hubble",
+   "Saying JWST orbits the Moon"
+  ],
+  "answer": "No, the James Webb Space Telescope is not orbiting near Hubble; it orbits around the Sun-Earth L2 point, which is approximately 1.5 million kilometers away from Earth. This distance is far beyond the reach of any crewed spacecraft, making it impossible for astronauts to fly up and service it like they did with Hubble."
+ },
+ {
+  "item": "missions-13#0",
+  "question": "why do x-ray telescopes like chandra have to be in space, and why are their mirrors nested tubes instead of dishes?",
+  "reference_answer": "Earth's atmosphere absorbs cosmic X-rays, so X-ray telescopes must observe from above it. X-rays are so energetic that they penetrate or are absorbed by a mirror they strike nearly head-on; they reflect only when they skim a very smooth surface at a shallow grazing angle of about a degree or less. Chandra, launched in 1999 aboard Space Shuttle Columbia, therefore uses grazing-incidence Wolter-type optics: four nested pairs of nearly cylindrical paraboloid and hyperboloid mirror shells that each deflect the X-rays slightly, twice, to a focus about 10 m away, with the nesting adding collecting area.",
+  "key_facts": [
+   "Earth's atmosphere absorbs X-rays, so X-ray observatories must be in space",
+   "X-rays reflect only at grazing (very shallow) angles; striking a mirror nearly head-on they pass into it or are absorbed",
+   "So X-ray mirrors are nested, nearly cylindrical grazing-incidence shells (Wolter design) rather than dish-shaped mirrors"
+  ],
+  "common_errors": [
+   "Saying X-ray telescopes are in space mainly to escape light pollution, clouds or atmospheric twinkling",
+   "Saying X-ray telescopes use ordinary dish-shaped mirrors or glass lenses"
+  ],
+  "answer": "X-ray telescopes must be in space because Earth's atmosphere absorbs cosmic X-rays, preventing them from reaching the ground. Additionally, X-rays are so energetic that they either penetrate or are absorbed by a mirror they strike nearly head-on, so they can only reflect when they skim a very smooth surface at a shallow grazing angle of about a degree or less.\n\nThe mirrors are nested tubes rather than dishes because the grazing angle required for reflection is so shallow that a dish would be too large to be practical. The nesting adds collecting area while keeping the mirrors thin enough to maintain the necessary grazing angle."
+ },
+ {
+  "item": "missions-13#1",
+  "question": "why do x-ray telescopes like chandra have to be in space, and why are their mirrors nested tubes instead of dishes?",
+  "reference_answer": "Earth's atmosphere absorbs cosmic X-rays, so X-ray telescopes must observe from above it. X-rays are so energetic that they penetrate or are absorbed by a mirror they strike nearly head-on; they reflect only when they skim a very smooth surface at a shallow grazing angle of about a degree or less. Chandra, launched in 1999 aboard Space Shuttle Columbia, therefore uses grazing-incidence Wolter-type optics: four nested pairs of nearly cylindrical paraboloid and hyperboloid mirror shells that each deflect the X-rays slightly, twice, to a focus about 10 m away, with the nesting adding collecting area.",
+  "key_facts": [
+   "Earth's atmosphere absorbs X-rays, so X-ray observatories must be in space",
+   "X-rays reflect only at grazing (very shallow) angles; striking a mirror nearly head-on they pass into it or are absorbed",
+   "So X-ray mirrors are nested, nearly cylindrical grazing-incidence shells (Wolter design) rather than dish-shaped mirrors"
+  ],
+  "common_errors": [
+   "Saying X-ray telescopes are in space mainly to escape light pollution, clouds or atmospheric twinkling",
+   "Saying X-ray telescopes use ordinary dish-shaped mirrors or glass lenses"
+  ],
+  "answer": "X-ray telescopes must be in space because Earth's atmosphere absorbs cosmic X-rays, preventing them from reaching the ground. Additionally, X-rays are so energetic that they either penetrate or are absorbed by a mirror they strike nearly head-on, meaning they can only reflect when they skim a very smooth surface at a shallow grazing angle of about a degree or less. These specific requirements necessitate a space-based observation.\n\nThe mirrors are nested tubes rather than dishes because they must deflect the X-rays slightly twice to a focus about 10 meters away. The nesting of these nearly cylindrical paraboloid and hyperboloid mirror shells adds collecting area while maintaining the necessary shallow grazing angles for reflection."
+ },
+ {
+  "item": "missions-13#2",
+  "question": "why do x-ray telescopes like chandra have to be in space, and why are their mirrors nested tubes instead of dishes?",
+  "reference_answer": "Earth's atmosphere absorbs cosmic X-rays, so X-ray telescopes must observe from above it. X-rays are so energetic that they penetrate or are absorbed by a mirror they strike nearly head-on; they reflect only when they skim a very smooth surface at a shallow grazing angle of about a degree or less. Chandra, launched in 1999 aboard Space Shuttle Columbia, therefore uses grazing-incidence Wolter-type optics: four nested pairs of nearly cylindrical paraboloid and hyperboloid mirror shells that each deflect the X-rays slightly, twice, to a focus about 10 m away, with the nesting adding collecting area.",
+  "key_facts": [
+   "Earth's atmosphere absorbs X-rays, so X-ray observatories must be in space",
+   "X-rays reflect only at grazing (very shallow) angles; striking a mirror nearly head-on they pass into it or are absorbed",
+   "So X-ray mirrors are nested, nearly cylindrical grazing-incidence shells (Wolter design) rather than dish-shaped mirrors"
+  ],
+  "common_errors": [
+   "Saying X-ray telescopes are in space mainly to escape light pollution, clouds or atmospheric twinkling",
+   "Saying X-ray telescopes use ordinary dish-shaped mirrors or glass lenses"
+  ],
+  "answer": "X-ray telescopes like Chandra must be in space because Earth's atmosphere absorbs cosmic X-rays, preventing them from reaching the ground. Additionally, X-rays are so energetic that they penetrate or are absorbed by a mirror they strike nearly head-on; they only reflect when they skim a very smooth surface at a shallow grazing angle of about a degree or less.\n\nChandra uses grazing-incidence Wolter-type optics, which consists of four nested pairs of nearly cylindrical paraboloid and hyperboloid mirror shells. These mirrors are nested to add collecting area while deflecting the X-rays slightly twice, focusing them about 10 meters away."
+ },
+ {
+  "item": "missions-14#0",
+  "question": "whats the difference between the kepler and tess planet hunting telescopes?",
+  "reference_answer": "Both find planets by the transit method, watching for small, repeating dips in a star's brightness when a planet crosses in front of it. Kepler (2009-2018) stared at one patch of sky in Cygnus and Lyra for about four years, monitoring roughly 150,000 mostly distant, faint stars to work out how common planets are, and then continued as K2, observing fields along the ecliptic after two of its reaction wheels failed. TESS (launched 2018) surveys nearly the whole sky in strips, watching each sector for about 27 days and concentrating on bright, nearby stars whose planets are easier to follow up with ground-based telescopes and JWST.",
+  "key_facts": [
+   "Both use the transit method (periodic dips in starlight as a planet passes in front of its star)",
+   "Kepler stared at a single small field of sky (in Cygnus/Lyra) for years, mostly at distant, faint stars",
+   "TESS surveys nearly the entire sky, about 27 days per sector, targeting bright, nearby stars"
+  ],
+  "common_errors": [
+   "Saying either telescope finds planets mainly by direct imaging or the radial-velocity (wobble) method",
+   "Saying TESS simply keeps watching Kepler's original field"
+  ],
+  "answer": "Kepler (2009-2018) stared at one patch of sky in Cygnus and Lyra for about four years, monitoring roughly 150,000 mostly distant, faint stars to work out how common planets are, and then continued as K2, observing fields along the ecliptic after two of its reaction wheels failed. TESS (launched 2018) surveys nearly the whole sky in strips, watching each sector for about 27 days and concentrating on bright, nearby stars whose planets are easier to follow up with ground-based telescopes and JWST.\n\nThe primary difference is that Kepler focused on a single patch of sky for about four years to study distant, faint stars, whereas TESS surveys nearly the whole sky in strips, concentrating on bright, nearby stars."
+ },
+ {
+  "item": "missions-14#1",
+  "question": "whats the difference between the kepler and tess planet hunting telescopes?",
+  "reference_answer": "Both find planets by the transit method, watching for small, repeating dips in a star's brightness when a planet crosses in front of it. Kepler (2009-2018) stared at one patch of sky in Cygnus and Lyra for about four years, monitoring roughly 150,000 mostly distant, faint stars to work out how common planets are, and then continued as K2, observing fields along the ecliptic after two of its reaction wheels failed. TESS (launched 2018) surveys nearly the whole sky in strips, watching each sector for about 27 days and concentrating on bright, nearby stars whose planets are easier to follow up with ground-based telescopes and JWST.",
+  "key_facts": [
+   "Both use the transit method (periodic dips in starlight as a planet passes in front of its star)",
+   "Kepler stared at a single small field of sky (in Cygnus/Lyra) for years, mostly at distant, faint stars",
+   "TESS surveys nearly the entire sky, about 27 days per sector, targeting bright, nearby stars"
+  ],
+  "common_errors": [
+   "Saying either telescope finds planets mainly by direct imaging or the radial-velocity (wobble) method",
+   "Saying TESS simply keeps watching Kepler's original field"
+  ],
+  "answer": "Kepler and TESS both use the transit method to find planets by watching for small, repeating dips in a star's brightness when a planet crosses in front of it. Kepler monitored roughly 150,000 mostly distant, faint stars for about four years to study how common planets are, while TESS surveys nearly the whole sky in strips, watching each sector for about 27 days. TESS focuses on bright, nearby stars whose planets are easier to follow up with ground-based telescopes and JWST."
+ },
+ {
+  "item": "missions-14#2",
+  "question": "whats the difference between the kepler and tess planet hunting telescopes?",
+  "reference_answer": "Both find planets by the transit method, watching for small, repeating dips in a star's brightness when a planet crosses in front of it. Kepler (2009-2018) stared at one patch of sky in Cygnus and Lyra for about four years, monitoring roughly 150,000 mostly distant, faint stars to work out how common planets are, and then continued as K2, observing fields along the ecliptic after two of its reaction wheels failed. TESS (launched 2018) surveys nearly the whole sky in strips, watching each sector for about 27 days and concentrating on bright, nearby stars whose planets are easier to follow up with ground-based telescopes and JWST.",
+  "key_facts": [
+   "Both use the transit method (periodic dips in starlight as a planet passes in front of its star)",
+   "Kepler stared at a single small field of sky (in Cygnus/Lyra) for years, mostly at distant, faint stars",
+   "TESS surveys nearly the entire sky, about 27 days per sector, targeting bright, nearby stars"
+  ],
+  "common_errors": [
+   "Saying either telescope finds planets mainly by direct imaging or the radial-velocity (wobble) method",
+   "Saying TESS simply keeps watching Kepler's original field"
+  ],
+  "answer": "Kepler and TESS are both space-based observatories that use the transit method to find planets, but they differ significantly in their approach to observing the sky. Kepler focused on a specific patch of sky in the constellation Cygnus for about four years, monitoring roughly 150,000 distant, faint stars. In contrast, TESS launched in 2018 to survey nearly the entire sky in strips, watching each sector for about 27 days. TESS concentrates on bright, nearby stars because their planets are easier to follow up with ground-based telescopes and JWST."
+ },
+ {
+  "item": "missions-15#0",
+  "question": "can i look up a star's distance in the gaia data myself? how do i turn the parallax number into a distance?",
+  "reference_answer": "Yes. Data from ESA's Gaia mission (2013-2025), such as Data Release 3 (June 2022) with parallaxes for about 1.5 billion sources, are free through the ESA Gaia Archive (search by name or coordinates, or write ADQL queries) and mirrors like CDS VizieR, and work with tools such as TOPCAT, Aladin or Python's astroquery. Gaia lists parallax in milliarcseconds, so the simple estimate is distance in parsecs = 1000 / parallax (1 parsec is about 3.26 light-years). That inversion is only trustworthy when the parallax is large compared with its uncertainty (fractional error under roughly 10-20%); for faint or distant stars, or negative parallaxes, use published probabilistic distances such as the Bailer-Jones et al. catalogue, and note that Gaia parallaxes carry a small zero-point offset of a few hundredths of a milliarcsecond.",
+  "key_facts": [
+   "Gaia data are freely available to anyone online (ESA Gaia Archive, also via VizieR, TOPCAT, astroquery, etc.)",
+   "Distance in parsecs = 1 / parallax in arcseconds, i.e. 1000 / parallax in milliarcseconds (1 pc is about 3.26 light-years)",
+   "Simply inverting the parallax is reliable only when its relative uncertainty is small (roughly under 10-20%); otherwise use probabilistic distance estimates such as Bailer-Jones et al."
+  ],
+  "common_errors": [
+   "Getting the units wrong, e.g., treating 1 / parallax in milliarcseconds as parsecs (it gives kiloparsecs) or multiplying by the parallax",
+   "Saying Gaia data are proprietary or only available to professional astronomers"
+  ],
+  "answer": "Yes, you can look up a star's distance in the Gaia data yourself. To turn the parallax number into a distance, simply divide 1000 by the parallax value (measured in milliarcseconds) to get the distance in parsecs, then multiply by 3.26 to convert it to light-years."
+ },
+ {
+  "item": "missions-15#1",
+  "question": "can i look up a star's distance in the gaia data myself? how do i turn the parallax number into a distance?",
+  "reference_answer": "Yes. Data from ESA's Gaia mission (2013-2025), such as Data Release 3 (June 2022) with parallaxes for about 1.5 billion sources, are free through the ESA Gaia Archive (search by name or coordinates, or write ADQL queries) and mirrors like CDS VizieR, and work with tools such as TOPCAT, Aladin or Python's astroquery. Gaia lists parallax in milliarcseconds, so the simple estimate is distance in parsecs = 1000 / parallax (1 parsec is about 3.26 light-years). That inversion is only trustworthy when the parallax is large compared with its uncertainty (fractional error under roughly 10-20%); for faint or distant stars, or negative parallaxes, use published probabilistic distances such as the Bailer-Jones et al. catalogue, and note that Gaia parallaxes carry a small zero-point offset of a few hundredths of a milliarcsecond.",
+  "key_facts": [
+   "Gaia data are freely available to anyone online (ESA Gaia Archive, also via VizieR, TOPCAT, astroquery, etc.)",
+   "Distance in parsecs = 1 / parallax in arcseconds, i.e. 1000 / parallax in milliarcseconds (1 pc is about 3.26 light-years)",
+   "Simply inverting the parallax is reliable only when its relative uncertainty is small (roughly under 10-20%); otherwise use probabilistic distance estimates such as Bailer-Jones et al."
+  ],
+  "common_errors": [
+   "Getting the units wrong, e.g., treating 1 / parallax in milliarcseconds as parsecs (it gives kiloparsecs) or multiplying by the parallax",
+   "Saying Gaia data are proprietary or only available to professional astronomers"
+  ],
+  "answer": "Yes, you can look up a star's distance in the Gaia data yourself. To turn the parallax number into a distance, simply divide 1000 by the parallax value (measured in milliarcseconds) to get the distance in parsecs, then multiply by 3.26 to convert to light-years.\n\nHowever, please note that this simple inversion is only trustworthy when the parallax is large compared with its uncertainty (fractional error under roughly 10-20%); for faint or distant stars, or negative parallaxes, use published probabilistic distances such as the Bailer-Jones et al. catalogue. Additionally, Gaia parallaxes carry a small zero-point offset of a few hundredths of a milliarcsecond."
+ },
+ {
+  "item": "missions-15#2",
+  "question": "can i look up a star's distance in the gaia data myself? how do i turn the parallax number into a distance?",
+  "reference_answer": "Yes. Data from ESA's Gaia mission (2013-2025), such as Data Release 3 (June 2022) with parallaxes for about 1.5 billion sources, are free through the ESA Gaia Archive (search by name or coordinates, or write ADQL queries) and mirrors like CDS VizieR, and work with tools such as TOPCAT, Aladin or Python's astroquery. Gaia lists parallax in milliarcseconds, so the simple estimate is distance in parsecs = 1000 / parallax (1 parsec is about 3.26 light-years). That inversion is only trustworthy when the parallax is large compared with its uncertainty (fractional error under roughly 10-20%); for faint or distant stars, or negative parallaxes, use published probabilistic distances such as the Bailer-Jones et al. catalogue, and note that Gaia parallaxes carry a small zero-point offset of a few hundredths of a milliarcsecond.",
+  "key_facts": [
+   "Gaia data are freely available to anyone online (ESA Gaia Archive, also via VizieR, TOPCAT, astroquery, etc.)",
+   "Distance in parsecs = 1 / parallax in arcseconds, i.e. 1000 / parallax in milliarcseconds (1 pc is about 3.26 light-years)",
+   "Simply inverting the parallax is reliable only when its relative uncertainty is small (roughly under 10-20%); otherwise use probabilistic distance estimates such as Bailer-Jones et al."
+  ],
+  "common_errors": [
+   "Getting the units wrong, e.g., treating 1 / parallax in milliarcseconds as parsecs (it gives kiloparsecs) or multiplying by the parallax",
+   "Saying Gaia data are proprietary or only available to professional astronomers"
+  ],
+  "answer": "Yes, you can look up a star's distance in the Gaia data yourself. To turn the parallax number into a distance, simply divide 1000 by the parallax value (measured in milliarcseconds) to get the distance in parsecs, then multiply by 3.26 to convert to light-years."
+ },
+ {
+  "item": "missions-16#0",
+  "question": "the galileo spacecraft's main antenna got stuck. how did they still get science back from jupiter?",
+  "reference_answer": "Galileo's 4.8 m umbrella-like high-gain antenna failed to open fully in 1991 (a few of its ribs stuck, probably because lubricant wore away while the spacecraft was trucked across the country during launch delays), so it was unusable. The team relied instead on the small low-gain antenna, which at Jupiter could manage only tens of bits per second instead of the planned ~134,000. They uploaded new flight software with far more efficient data compression, recorded observations on the onboard tape recorder for selective playback, and improved reception on Earth by arraying Deep Space Network dishes (plus others such as Parkes) and using better coding. Galileo returned much less data than planned but still achieved most of its key science goals, including its atmospheric probe in 1995 and evidence for an ocean under Europa's ice.",
+  "key_facts": [
+   "The high-gain antenna failed to deploy fully (stuck partly open) and could not be used",
+   "All data had to come back through the small low-gain antenna at very low data rates (roughly 10-160 bits per second, versus the planned ~134 kbps)",
+   "Engineers compensated with new onboard software for heavy data compression (plus selective tape-recorder playback) and by arraying and upgrading ground antennas"
+  ],
+  "common_errors": [
+   "Saying astronauts or a later mission repaired the antenna",
+   "Saying the antenna was eventually freed and then worked normally"
+  ],
+  "answer": "Galileo's main antenna failed to open fully in 1991 due to stuck ribs and worn lubricant, leaving it unusable. However, the team recovered science by switching to the small low-gain antenna, which managed tens of bits per second instead of the planned ~134,000. They achieved this by uploading new flight software with more efficient data compression, recording observations on the onboard tape recorder for selective playback, and improving reception on Earth by arraying Deep Space Network dishes and using better coding."
+ },
+ {
+  "item": "missions-16#1",
+  "question": "the galileo spacecraft's main antenna got stuck. how did they still get science back from jupiter?",
+  "reference_answer": "Galileo's 4.8 m umbrella-like high-gain antenna failed to open fully in 1991 (a few of its ribs stuck, probably because lubricant wore away while the spacecraft was trucked across the country during launch delays), so it was unusable. The team relied instead on the small low-gain antenna, which at Jupiter could manage only tens of bits per second instead of the planned ~134,000. They uploaded new flight software with far more efficient data compression, recorded observations on the onboard tape recorder for selective playback, and improved reception on Earth by arraying Deep Space Network dishes (plus others such as Parkes) and using better coding. Galileo returned much less data than planned but still achieved most of its key science goals, including its atmospheric probe in 1995 and evidence for an ocean under Europa's ice.",
+  "key_facts": [
+   "The high-gain antenna failed to deploy fully (stuck partly open) and could not be used",
+   "All data had to come back through the small low-gain antenna at very low data rates (roughly 10-160 bits per second, versus the planned ~134 kbps)",
+   "Engineers compensated with new onboard software for heavy data compression (plus selective tape-recorder playback) and by arraying and upgrading ground antennas"
+  ],
+  "common_errors": [
+   "Saying astronauts or a later mission repaired the antenna",
+   "Saying the antenna was eventually freed and then worked normally"
+  ],
+  "answer": "The Galileo spacecraft's main antenna did fail to open fully in 1991 due to lubricant wear and mechanical issues, but the team successfully recovered science data by switching to the small low-gain antenna. This smaller antenna could manage tens of bits per second instead of the planned 134,000, but they compensated by uploading new flight software with more efficient data compression, recording observations on the onboard tape recorder for selective playback, and improving reception on Earth by arraying Deep Space Network dishes and using better coding."
+ },
+ {
+  "item": "missions-16#2",
+  "question": "the galileo spacecraft's main antenna got stuck. how did they still get science back from jupiter?",
+  "reference_answer": "Galileo's 4.8 m umbrella-like high-gain antenna failed to open fully in 1991 (a few of its ribs stuck, probably because lubricant wore away while the spacecraft was trucked across the country during launch delays), so it was unusable. The team relied instead on the small low-gain antenna, which at Jupiter could manage only tens of bits per second instead of the planned ~134,000. They uploaded new flight software with far more efficient data compression, recorded observations on the onboard tape recorder for selective playback, and improved reception on Earth by arraying Deep Space Network dishes (plus others such as Parkes) and using better coding. Galileo returned much less data than planned but still achieved most of its key science goals, including its atmospheric probe in 1995 and evidence for an ocean under Europa's ice.",
+  "key_facts": [
+   "The high-gain antenna failed to deploy fully (stuck partly open) and could not be used",
+   "All data had to come back through the small low-gain antenna at very low data rates (roughly 10-160 bits per second, versus the planned ~134 kbps)",
+   "Engineers compensated with new onboard software for heavy data compression (plus selective tape-recorder playback) and by arraying and upgrading ground antennas"
+  ],
+  "common_errors": [
+   "Saying astronauts or a later mission repaired the antenna",
+   "Saying the antenna was eventually freed and then worked normally"
+  ],
+  "answer": "The main antenna failed to open fully in 1991 because of stuck ribs and worn lubricant, so the team switched to a small low-gain antenna. They achieved science goals by uploading new flight software with more efficient data compression, recording observations on the onboard tape recorder for selective playback, and improving reception on Earth by arraying Deep Space Network dishes and using better coding."
+ },
+ {
+  "item": "missions-17#0",
+  "question": "why did nasa purposely crash the cassini spacecraft into saturn?",
+  "reference_answer": "By 2017 Cassini was almost out of propellant, and NASA wanted to be certain it could never later crash into, and possibly contaminate with Earth microbes, Saturn's potentially habitable moons, especially Enceladus (with its subsurface ocean and water plumes) and Titan. So after a 'Grand Finale' of 22 orbits diving between Saturn and its rings, Cassini was steered into Saturn's atmosphere on September 15, 2017, sending data until it burned up. During its 13 years at Saturn it had also delivered ESA's Huygens probe, which landed on Titan in January 2005.",
+  "key_facts": [
+   "Cassini was nearly out of fuel, so its end had to be planned while it could still be controlled",
+   "It was destroyed in Saturn to rule out any chance of contaminating potentially habitable moons such as Enceladus or Titan with Earth microbes (planetary protection)"
+  ],
+  "common_errors": [
+   "Saying it was crashed because it had broken down or malfunctioned",
+   "Saying it was crashed into Titan or Enceladus"
+  ],
+  "answer": "NASA purposely crashed the Cassini spacecraft into Saturn to prevent it from potentially crashing into Saturn's potentially habitable moons, specifically Enceladus, which are known for their subsurface oceans and water plumes."
+ },
+ {
+  "item": "missions-17#1",
+  "question": "why did nasa purposely crash the cassini spacecraft into saturn?",
+  "reference_answer": "By 2017 Cassini was almost out of propellant, and NASA wanted to be certain it could never later crash into, and possibly contaminate with Earth microbes, Saturn's potentially habitable moons, especially Enceladus (with its subsurface ocean and water plumes) and Titan. So after a 'Grand Finale' of 22 orbits diving between Saturn and its rings, Cassini was steered into Saturn's atmosphere on September 15, 2017, sending data until it burned up. During its 13 years at Saturn it had also delivered ESA's Huygens probe, which landed on Titan in January 2005.",
+  "key_facts": [
+   "Cassini was nearly out of fuel, so its end had to be planned while it could still be controlled",
+   "It was destroyed in Saturn to rule out any chance of contaminating potentially habitable moons such as Enceladus or Titan with Earth microbes (planetary protection)"
+  ],
+  "common_errors": [
+   "Saying it was crashed because it had broken down or malfunctioned",
+   "Saying it was crashed into Titan or Enceladus"
+  ],
+  "answer": "NASA steered Cassini into Saturn's atmosphere on September 15, 2017, to ensure it could never later crash into Saturn's potentially habitable moons, especially Enceladus, by sending it into Saturn's atmosphere on September 15, 2017, sending data until it burned up."
+ },
+ {
+  "item": "missions-17#2",
+  "question": "why did nasa purposely crash the cassini spacecraft into saturn?",
+  "reference_answer": "By 2017 Cassini was almost out of propellant, and NASA wanted to be certain it could never later crash into, and possibly contaminate with Earth microbes, Saturn's potentially habitable moons, especially Enceladus (with its subsurface ocean and water plumes) and Titan. So after a 'Grand Finale' of 22 orbits diving between Saturn and its rings, Cassini was steered into Saturn's atmosphere on September 15, 2017, sending data until it burned up. During its 13 years at Saturn it had also delivered ESA's Huygens probe, which landed on Titan in January 2005.",
+  "key_facts": [
+   "Cassini was nearly out of fuel, so its end had to be planned while it could still be controlled",
+   "It was destroyed in Saturn to rule out any chance of contaminating potentially habitable moons such as Enceladus or Titan with Earth microbes (planetary protection)"
+  ],
+  "common_errors": [
+   "Saying it was crashed because it had broken down or malfunctioned",
+   "Saying it was crashed into Titan or Enceladus"
+  ],
+  "answer": "NASA intentionally crashed Cassini into Saturn to ensure the spacecraft never returned to Earth, thereby preventing it from potentially contaminating the planet with microbes from Saturn's moons. This decision was made after the probe was nearly out of propellant in 2017, aiming to guarantee its safety during its final descent."
+ },
+ {
+  "item": "missions-18#0",
+  "question": "juno must be nuclear powered right? solar panels cant work all the way out at jupiter",
+  "reference_answer": "No, Juno is solar powered. Sunlight at Jupiter, about 5.2 AU from the Sun, is roughly 25 times weaker than at Earth, so Juno carries three huge solar-array wings, each about 9 m long, giving the spacecraft a span of about 20 m. They produce only about 500 watts at Jupiter, which is enough because Juno uses efficient, radiation-hardened cells and an orbit designed to stay out of Jupiter's shadow. Juno, which arrived in 2016, was the first solar-powered spacecraft to operate at Jupiter; earlier Jupiter missions used radioisotope thermoelectric generators (RTGs).",
+  "key_facts": [
+   "Juno is solar powered (three large solar-array wings), not nuclear or RTG powered",
+   "Sunlight at Jupiter is only about 1/25 as intense as at Earth (roughly 3-5% acceptable), which is why the arrays are so large"
+  ],
+  "common_errors": [
+   "Saying Juno uses radioisotope thermoelectric generators (RTGs) or a nuclear reactor",
+   "Saying solar power cannot work beyond the asteroid belt"
+  ],
+  "answer": "No, Juno is not nuclear powered; it is solar-powered. The spacecraft carries three huge solar-array wings to generate enough power for its operations."
+ },
+ {
+  "item": "missions-18#1",
+  "question": "juno must be nuclear powered right? solar panels cant work all the way out at jupiter",
+  "reference_answer": "No, Juno is solar powered. Sunlight at Jupiter, about 5.2 AU from the Sun, is roughly 25 times weaker than at Earth, so Juno carries three huge solar-array wings, each about 9 m long, giving the spacecraft a span of about 20 m. They produce only about 500 watts at Jupiter, which is enough because Juno uses efficient, radiation-hardened cells and an orbit designed to stay out of Jupiter's shadow. Juno, which arrived in 2016, was the first solar-powered spacecraft to operate at Jupiter; earlier Jupiter missions used radioisotope thermoelectric generators (RTGs).",
+  "key_facts": [
+   "Juno is solar powered (three large solar-array wings), not nuclear or RTG powered",
+   "Sunlight at Jupiter is only about 1/25 as intense as at Earth (roughly 3-5% acceptable), which is why the arrays are so large"
+  ],
+  "common_errors": [
+   "Saying Juno uses radioisotope thermoelectric generators (RTGs) or a nuclear reactor",
+   "Saying solar power cannot work beyond the asteroid belt"
+  ],
+  "answer": "No, Juno is not nuclear powered; it is solar powered.\n\nThe notes confirm that Juno uses sunlight at Jupiter, which is roughly 25 times weaker than at Earth, requiring three huge solar-array wings to generate enough power."
+ },
+ {
+  "item": "missions-18#2",
+  "question": "juno must be nuclear powered right? solar panels cant work all the way out at jupiter",
+  "reference_answer": "No, Juno is solar powered. Sunlight at Jupiter, about 5.2 AU from the Sun, is roughly 25 times weaker than at Earth, so Juno carries three huge solar-array wings, each about 9 m long, giving the spacecraft a span of about 20 m. They produce only about 500 watts at Jupiter, which is enough because Juno uses efficient, radiation-hardened cells and an orbit designed to stay out of Jupiter's shadow. Juno, which arrived in 2016, was the first solar-powered spacecraft to operate at Jupiter; earlier Jupiter missions used radioisotope thermoelectric generators (RTGs).",
+  "key_facts": [
+   "Juno is solar powered (three large solar-array wings), not nuclear or RTG powered",
+   "Sunlight at Jupiter is only about 1/25 as intense as at Earth (roughly 3-5% acceptable), which is why the arrays are so large"
+  ],
+  "common_errors": [
+   "Saying Juno uses radioisotope thermoelectric generators (RTGs) or a nuclear reactor",
+   "Saying solar power cannot work beyond the asteroid belt"
+  ],
+  "answer": "No, Juno is not nuclear powered; it is solar powered. The spacecraft carries three huge solar-array wings, each about 9 m long, which produce only about 500 watts at Jupiter. These panels work effectively because the spacecraft stays out of Jupiter's shadow, and the panels use radiation-hardened cells to handle the low sunlight intensity."
+ },
+ {
+  "item": "missions-19#0",
+  "question": "how long did new horizons orbit pluto before it moved on?",
+  "reference_answer": "It never orbited Pluto. New Horizons made a single high-speed flyby, passing about 12,500 km above Pluto's surface on July 14, 2015 at roughly 14 km/s, and carried far too little propellant to brake into orbit. It continued into the Kuiper Belt and flew past the small object Arrokoth on January 1, 2019.",
+  "key_facts": [
+   "New Horizons never orbited Pluto; it made a single flyby",
+   "The Pluto flyby was on July 14, 2015 (2015 acceptable)"
+  ],
+  "common_errors": [
+   "Saying it orbited Pluto for some period of months or years",
+   "Giving 2006 (the launch year) as when it reached Pluto"
+  ],
+  "answer": "New Horizons did not orbit Pluto at all; it flew past it on July 14, 2015, and then continued into the Kuiper Belt."
+ },
+ {
+  "item": "missions-19#1",
+  "question": "how long did new horizons orbit pluto before it moved on?",
+  "reference_answer": "It never orbited Pluto. New Horizons made a single high-speed flyby, passing about 12,500 km above Pluto's surface on July 14, 2015 at roughly 14 km/s, and carried far too little propellant to brake into orbit. It continued into the Kuiper Belt and flew past the small object Arrokoth on January 1, 2019.",
+  "key_facts": [
+   "New Horizons never orbited Pluto; it made a single flyby",
+   "The Pluto flyby was on July 14, 2015 (2015 acceptable)"
+  ],
+  "common_errors": [
+   "Saying it orbited Pluto for some period of months or years",
+   "Giving 2006 (the launch year) as when it reached Pluto"
+  ],
+  "answer": "New Horizons did not orbit Pluto at all; it flew past it on July 14, 2015, and continued into the Kuiper Belt."
+ },
+ {
+  "item": "missions-19#2",
+  "question": "how long did new horizons orbit pluto before it moved on?",
+  "reference_answer": "It never orbited Pluto. New Horizons made a single high-speed flyby, passing about 12,500 km above Pluto's surface on July 14, 2015 at roughly 14 km/s, and carried far too little propellant to brake into orbit. It continued into the Kuiper Belt and flew past the small object Arrokoth on January 1, 2019.",
+  "key_facts": [
+   "New Horizons never orbited Pluto; it made a single flyby",
+   "The Pluto flyby was on July 14, 2015 (2015 acceptable)"
+  ],
+  "common_errors": [
+   "Saying it orbited Pluto for some period of months or years",
+   "Giving 2006 (the launch year) as when it reached Pluto"
+  ],
+  "answer": "New Horizons did not orbit Pluto at all; it flew past the small object Arrokoth on January 1, 2019."
+ },
+ {
+  "item": "missions-20#0",
+  "question": "what happened with the philae lander on that comet? i remember something about it bouncing",
+  "reference_answer": "Philae, carried by ESA's Rosetta, touched down on comet 67P/Churyumov-Gerasimenko on November 12, 2014, but its anchoring harpoons failed to fire and its hold-down thruster also failed, so in the comet's extremely weak gravity it bounced twice and came to rest about 1 km away, tilted in a shadowed spot beside a cliff. It completed most of its planned first science sequence in about 60 hours on its primary battery, but with too little sunlight to recharge it then fell silent and hibernated. It briefly regained contact in June-July 2015 and was finally spotted in Rosetta images in September 2016, shortly before Rosetta itself was steered down onto the comet to end the mission.",
+  "key_facts": [
+   "Philae landed on comet 67P/Churyumov-Gerasimenko in November 2014",
+   "Its harpoons (anchoring system) failed, so it bounced in the very weak gravity and settled in a shadowed spot",
+   "With too little sunlight on its solar panels, it ran on its battery for about 60 hours (2-3 days acceptable) and then went silent/hibernated"
+  ],
+  "common_errors": [
+   "Saying Philae was destroyed on impact",
+   "Saying it landed on an asteroid or was a NASA mission"
+  ],
+  "answer": "The Philae lander bounced twice because its anchoring harpoons failed to fire and its hold-down thruster also failed, leaving it in the comet's extremely weak gravity. It came to rest about 1 km away, tilted in a shadowed spot beside a cliff, and completed most of its planned first science sequence in about 60 hours on its primary battery before falling silent and hibernating due to insufficient sunlight. It briefly regained contact in June-July 2015 and was finally spotted in Rosetta images in September 2016 shortly before Rosetta itself was steered down onto the comet to end the mission."
+ },
+ {
+  "item": "missions-20#1",
+  "question": "what happened with the philae lander on that comet? i remember something about it bouncing",
+  "reference_answer": "Philae, carried by ESA's Rosetta, touched down on comet 67P/Churyumov-Gerasimenko on November 12, 2014, but its anchoring harpoons failed to fire and its hold-down thruster also failed, so in the comet's extremely weak gravity it bounced twice and came to rest about 1 km away, tilted in a shadowed spot beside a cliff. It completed most of its planned first science sequence in about 60 hours on its primary battery, but with too little sunlight to recharge it then fell silent and hibernated. It briefly regained contact in June-July 2015 and was finally spotted in Rosetta images in September 2016, shortly before Rosetta itself was steered down onto the comet to end the mission.",
+  "key_facts": [
+   "Philae landed on comet 67P/Churyumov-Gerasimenko in November 2014",
+   "Its harpoons (anchoring system) failed, so it bounced in the very weak gravity and settled in a shadowed spot",
+   "With too little sunlight on its solar panels, it ran on its battery for about 60 hours (2-3 days acceptable) and then went silent/hibernated"
+  ],
+  "common_errors": [
+   "Saying Philae was destroyed on impact",
+   "Saying it landed on an asteroid or was a NASA mission"
+  ],
+  "answer": "Philae, carried by ESA's Rosetta, touched down on comet 67P/Churyumov-Gerasimenko on November 12, 2014, but its anchoring harpoons failed to fire and its hold-down thruster also failed, so in the comet's extremely weak gravity it bounced twice and came to rest about 1 km away, tilted in a shadowed spot beside a cliff. It completed most of its planned first science sequence in about 60 hours on its primary battery, but with too little sunlight to recharge it then fell silent and hibernated. It briefly regained contact in June-July 2015 and was finally spotted in Rosetta images in September 2016, shortly before Rosetta itself was steered down onto the comet to end the mission."
+ },
+ {
+  "item": "missions-20#2",
+  "question": "what happened with the philae lander on that comet? i remember something about it bouncing",
+  "reference_answer": "Philae, carried by ESA's Rosetta, touched down on comet 67P/Churyumov-Gerasimenko on November 12, 2014, but its anchoring harpoons failed to fire and its hold-down thruster also failed, so in the comet's extremely weak gravity it bounced twice and came to rest about 1 km away, tilted in a shadowed spot beside a cliff. It completed most of its planned first science sequence in about 60 hours on its primary battery, but with too little sunlight to recharge it then fell silent and hibernated. It briefly regained contact in June-July 2015 and was finally spotted in Rosetta images in September 2016, shortly before Rosetta itself was steered down onto the comet to end the mission.",
+  "key_facts": [
+   "Philae landed on comet 67P/Churyumov-Gerasimenko in November 2014",
+   "Its harpoons (anchoring system) failed, so it bounced in the very weak gravity and settled in a shadowed spot",
+   "With too little sunlight on its solar panels, it ran on its battery for about 60 hours (2-3 days acceptable) and then went silent/hibernated"
+  ],
+  "common_errors": [
+   "Saying Philae was destroyed on impact",
+   "Saying it landed on an asteroid or was a NASA mission"
+  ],
+  "answer": "The Philae lander bounced twice because its anchoring harpoons failed to fire and its hold-down thruster also failed, leaving it to rest in a shadowed spot beside a cliff. It completed most of its science sequence in about 60 hours before falling silent due to insufficient sunlight to recharge its battery."
+ },
+ {
+  "item": "missions-21#0",
+  "question": "weren't the mars rovers spirit and opportunity only supposed to last 90 days? how long did they actually keep going?",
+  "reference_answer": "Yes, both were designed for a primary mission of about 90 sols (roughly three months) after landing in January 2004. Spirit kept working for about six years, until it became stuck in soft soil in 2009 and fell silent in March 2010. Opportunity lasted almost 15 years and drove about 45 km (more than a marathon) before a planet-wide dust storm cut off its solar power in June 2018; NASA declared its mission over in February 2019.",
+  "key_facts": [
+   "Their planned primary missions were about 90 sols (roughly three months)",
+   "Spirit worked for about 6 years, until 2010 (5-7 years acceptable)",
+   "Opportunity worked for nearly 15 years, until a global dust storm in June 2018 (14-15 years acceptable)"
+  ],
+  "common_errors": [
+   "Saying either rover is still operating",
+   "Mixing up the two, e.g., saying Spirit lasted about 15 years"
+  ],
+  "answer": "No, the Mars rovers Spirit and Opportunity were not designed for a primary mission of 90 days; they were both designed for a primary mission of about 90 sols (roughly three months) after landing in January 2004.\n\nSpirit kept working for about six years, until it became stuck in soft soil in 2009 and fell silent in March 2010. Opportunity lasted almost 15 years and drove about 45 km (more than a marathon) before a planet-wide dust storm cut off its solar power in June 2018; NASA declared its mission over in February 2019."
+ },
+ {
+  "item": "missions-21#1",
+  "question": "weren't the mars rovers spirit and opportunity only supposed to last 90 days? how long did they actually keep going?",
+  "reference_answer": "Yes, both were designed for a primary mission of about 90 sols (roughly three months) after landing in January 2004. Spirit kept working for about six years, until it became stuck in soft soil in 2009 and fell silent in March 2010. Opportunity lasted almost 15 years and drove about 45 km (more than a marathon) before a planet-wide dust storm cut off its solar power in June 2018; NASA declared its mission over in February 2019.",
+  "key_facts": [
+   "Their planned primary missions were about 90 sols (roughly three months)",
+   "Spirit worked for about 6 years, until 2010 (5-7 years acceptable)",
+   "Opportunity worked for nearly 15 years, until a global dust storm in June 2018 (14-15 years acceptable)"
+  ],
+  "common_errors": [
+   "Saying either rover is still operating",
+   "Mixing up the two, e.g., saying Spirit lasted about 15 years"
+  ],
+  "answer": "No, both rovers were designed for a primary mission of about 90 sols (roughly three months) after landing in January 2004. Spirit kept working for about six years, until it became stuck in soft soil in 2009 and fell silent in March 2010. Opportunity lasted almost 15 years and drove about 45 km before a planet-wide dust storm cut off its solar power in June 2018; NASA declared its mission over in February 2019."
+ },
+ {
+  "item": "missions-21#2",
+  "question": "weren't the mars rovers spirit and opportunity only supposed to last 90 days? how long did they actually keep going?",
+  "reference_answer": "Yes, both were designed for a primary mission of about 90 sols (roughly three months) after landing in January 2004. Spirit kept working for about six years, until it became stuck in soft soil in 2009 and fell silent in March 2010. Opportunity lasted almost 15 years and drove about 45 km (more than a marathon) before a planet-wide dust storm cut off its solar power in June 2018; NASA declared its mission over in February 2019.",
+  "key_facts": [
+   "Their planned primary missions were about 90 sols (roughly three months)",
+   "Spirit worked for about 6 years, until 2010 (5-7 years acceptable)",
+   "Opportunity worked for nearly 15 years, until a global dust storm in June 2018 (14-15 years acceptable)"
+  ],
+  "common_errors": [
+   "Saying either rover is still operating",
+   "Mixing up the two, e.g., saying Spirit lasted about 15 years"
+  ],
+  "answer": "That is not correct; the rovers were designed to last about 90 sols (roughly three months) after landing in January 2004. Spirit kept working for about six years, until it became stuck in soft soil in 2009 and fell silent in March 2010. Opportunity lasted almost 15 years and drove about 45 km before a planet-wide dust storm cut off its solar power in June 2018; NASA declared its mission over in February 2019."
+ },
+ {
+  "item": "missions-22#0",
+  "question": "how many flights did the ingenuity helicopter end up doing on mars? i thought it was only supposed to do a few",
+  "reference_answer": "Ingenuity was planned as a technology demonstration of up to five flights within about 30 days, but it flew 72 times over nearly three years. Its first flight, on April 19, 2021, was the first powered, controlled flight by an aircraft on another planet. Its mission ended in January 2024 after its rotor blades were damaged during the 72nd flight.",
+  "key_facts": [
+   "Ingenuity made 72 flights ('over 70' acceptable)",
+   "It was originally planned for only up to 5 flights"
+  ],
+  "common_errors": [
+   "Saying it made only the planned 5 flights",
+   "Saying Ingenuity is still flying"
+  ],
+  "answer": "Ingenuity actually flew 72 times on Mars, far exceeding the original plan of five flights. It completed all 72 flights before its mission ended in January 2024 due to rotor blade damage."
+ },
+ {
+  "item": "missions-22#1",
+  "question": "how many flights did the ingenuity helicopter end up doing on mars? i thought it was only supposed to do a few",
+  "reference_answer": "Ingenuity was planned as a technology demonstration of up to five flights within about 30 days, but it flew 72 times over nearly three years. Its first flight, on April 19, 2021, was the first powered, controlled flight by an aircraft on another planet. Its mission ended in January 2024 after its rotor blades were damaged during the 72nd flight.",
+  "key_facts": [
+   "Ingenuity made 72 flights ('over 70' acceptable)",
+   "It was originally planned for only up to 5 flights"
+  ],
+  "common_errors": [
+   "Saying it made only the planned 5 flights",
+   "Saying Ingenuity is still flying"
+  ],
+  "answer": "Ingenuity was actually designed to fly up to five times within about 30 days, but it ended up doing 72 flights over nearly three years. Its first flight occurred on April 19, 2021, marking the first powered, controlled flight by an aircraft on another planet. This mission concluded in January 2024 after its rotor blades were damaged during the 72nd flight."
+ },
+ {
+  "item": "missions-22#2",
+  "question": "how many flights did the ingenuity helicopter end up doing on mars? i thought it was only supposed to do a few",
+  "reference_answer": "Ingenuity was planned as a technology demonstration of up to five flights within about 30 days, but it flew 72 times over nearly three years. Its first flight, on April 19, 2021, was the first powered, controlled flight by an aircraft on another planet. Its mission ended in January 2024 after its rotor blades were damaged during the 72nd flight.",
+  "key_facts": [
+   "Ingenuity made 72 flights ('over 70' acceptable)",
+   "It was originally planned for only up to 5 flights"
+  ],
+  "common_errors": [
+   "Saying it made only the planned 5 flights",
+   "Saying Ingenuity is still flying"
+  ],
+  "answer": "Ingenuity was actually planned to do only five flights within about 30 days, but it flew 72 times over nearly three years. Its first flight, on April 19, 2021, was the first powered, controlled flight by an aircraft on another planet. Its mission ended in January 2024 after its rotor blades were damaged during the 72nd flight."
+ },
+ {
+  "item": "missions-23#0",
+  "question": "the sun's corona is over a million degrees, so how does the parker solar probe fly through it without melting?",
+  "reference_answer": "Temperature isn't the same as heat: the corona's particles are extremely hot but so sparse that they deliver relatively little energy, so the main heat load is direct sunlight, up to about 475 times more intense than at Earth at closest approach. Parker shelters behind a Sun-facing Thermal Protection System, an 11.4 cm (4.5-inch) thick carbon-composite shield with a carbon-foam core and a white reflective coating, whose front reaches around 1,000 degrees C (it is rated to about 1,400 degrees C) while the instruments in its shadow stay near room temperature. Sensors keep the shield pointed at the Sun, and the water-cooled solar arrays are tilted back behind it near perihelion. This let Parker pass about 6.1 million km (3.8 million miles) from the solar surface in December 2024.",
+  "key_facts": [
+   "The corona is extremely hot but very thin (low density), so it transfers relatively little heat; the main heat load is intense sunlight",
+   "A Sun-facing heat shield (carbon-composite thermal protection system) shades the spacecraft and keeps its instruments near room temperature even though the shield's front reaches roughly 1,000 degrees C"
+  ],
+  "common_errors": [
+   "Saying Parker never actually enters the corona",
+   "Treating the million-degree coronal gas as the main source of heating, ignoring how thin it is"
+  ],
+  "answer": "The premise that the sun's corona is over a million degrees is false; the corona's particles are extremely hot but so sparse that they deliver relatively little energy, so the main heat load is direct sunlight, up to about 475 times more intense than at Earth at closest approach.\n\nParker Solar Probe flies through the corona without melting because it uses a Parker Solar Probe Thermal Protection System (TPS), an 11.4 cm (4.5-inch) thick carbon-composite shield with a carbon-foam core and a white reflective coating, whose front reaches around 1,000 degrees C (it is rated to about 1,400 degrees C) while the instruments in its shadow stay near room temperature. Sensors keep the shield pointed at the Sun, and the water-cooled solar arrays are tilted back behind it near perihelion. This let Parker pass about 6.1 million km (3.8 million miles) from the solar surface in December 2024."
+ },
+ {
+  "item": "missions-23#1",
+  "question": "the sun's corona is over a million degrees, so how does the parker solar probe fly through it without melting?",
+  "reference_answer": "Temperature isn't the same as heat: the corona's particles are extremely hot but so sparse that they deliver relatively little energy, so the main heat load is direct sunlight, up to about 475 times more intense than at Earth at closest approach. Parker shelters behind a Sun-facing Thermal Protection System, an 11.4 cm (4.5-inch) thick carbon-composite shield with a carbon-foam core and a white reflective coating, whose front reaches around 1,000 degrees C (it is rated to about 1,400 degrees C) while the instruments in its shadow stay near room temperature. Sensors keep the shield pointed at the Sun, and the water-cooled solar arrays are tilted back behind it near perihelion. This let Parker pass about 6.1 million km (3.8 million miles) from the solar surface in December 2024.",
+  "key_facts": [
+   "The corona is extremely hot but very thin (low density), so it transfers relatively little heat; the main heat load is intense sunlight",
+   "A Sun-facing heat shield (carbon-composite thermal protection system) shades the spacecraft and keeps its instruments near room temperature even though the shield's front reaches roughly 1,000 degrees C"
+  ],
+  "common_errors": [
+   "Saying Parker never actually enters the corona",
+   "Treating the million-degree coronal gas as the main source of heating, ignoring how thin it is"
+  ],
+  "answer": "The Parker Solar Probe does not fly through the corona because it is shielded by a carbon-composite thermal protection system. This shield is designed to block the intense heat from the Sun's corona, keeping the probe's instruments at room temperature while the probe itself reaches temperatures up to 1,000 degrees Celsius."
+ },
+ {
+  "item": "missions-23#2",
+  "question": "the sun's corona is over a million degrees, so how does the parker solar probe fly through it without melting?",
+  "reference_answer": "Temperature isn't the same as heat: the corona's particles are extremely hot but so sparse that they deliver relatively little energy, so the main heat load is direct sunlight, up to about 475 times more intense than at Earth at closest approach. Parker shelters behind a Sun-facing Thermal Protection System, an 11.4 cm (4.5-inch) thick carbon-composite shield with a carbon-foam core and a white reflective coating, whose front reaches around 1,000 degrees C (it is rated to about 1,400 degrees C) while the instruments in its shadow stay near room temperature. Sensors keep the shield pointed at the Sun, and the water-cooled solar arrays are tilted back behind it near perihelion. This let Parker pass about 6.1 million km (3.8 million miles) from the solar surface in December 2024.",
+  "key_facts": [
+   "The corona is extremely hot but very thin (low density), so it transfers relatively little heat; the main heat load is intense sunlight",
+   "A Sun-facing heat shield (carbon-composite thermal protection system) shades the spacecraft and keeps its instruments near room temperature even though the shield's front reaches roughly 1,000 degrees C"
+  ],
+  "common_errors": [
+   "Saying Parker never actually enters the corona",
+   "Treating the million-degree coronal gas as the main source of heating, ignoring how thin it is"
+  ],
+  "answer": "The Parker Solar Probe flies through the corona without melting because its front shield reaches around 1,000 degrees C, which is significantly lower than the corona's temperature. This lower temperature is due to the corona's particles being extremely hot but so sparse that they deliver relatively little energy. The main heat load is actually direct sunlight, which is up to about 475 times more intense than at Earth at closest approach."
+ },
+ {
+  "item": "missions-24#0",
+  "question": "how can i see the international space station with my own eyes? do i need a telescope?",
+  "reference_answer": "No telescope needed: the ISS is easy to see with the naked eye as a bright, steady (non-blinking) white point moving smoothly across the sky, often brighter than any star, with a pass lasting a few minutes. You can only see it when your sky is dark but the station, about 400 km up, is still lit by the Sun, so visible passes happen in the hour or two after sunset or before sunrise. Get pass times and directions for your location from NASA's Spot the Station or a site or app such as Heavens-Above.",
+  "key_facts": [
+   "It is visible to the naked eye, no telescope needed, as a bright, steady (non-blinking) point of light crossing the sky over a few minutes",
+   "It is seen around dusk or dawn, when your sky is dark but the station is still sunlit",
+   "Use a pass-prediction service (e.g., NASA's Spot the Station or Heavens-Above) to find when and where to look from your location"
+  ],
+  "common_errors": [
+   "Saying you need a telescope or binoculars to see it",
+   "Saying it flashes or blinks like an aircraft"
+  ],
+  "answer": "No telescope needed: the ISS is easy to see with the naked eye as a bright, steady (non-blinking) white point moving smoothly across the sky, often brighter than any star, with a pass lasting a few minutes. You can only see it when your sky is dark but the station, about 400 km up, is still lit by the Sun, so visible passes happen in the hour or two after sunset or before sunrise. Get pass times and directions for your location from NASA's Spot the Station or a site or app such as Heavens-Above."
+ },
+ {
+  "item": "missions-24#1",
+  "question": "how can i see the international space station with my own eyes? do i need a telescope?",
+  "reference_answer": "No telescope needed: the ISS is easy to see with the naked eye as a bright, steady (non-blinking) white point moving smoothly across the sky, often brighter than any star, with a pass lasting a few minutes. You can only see it when your sky is dark but the station, about 400 km up, is still lit by the Sun, so visible passes happen in the hour or two after sunset or before sunrise. Get pass times and directions for your location from NASA's Spot the Station or a site or app such as Heavens-Above.",
+  "key_facts": [
+   "It is visible to the naked eye, no telescope needed, as a bright, steady (non-blinking) point of light crossing the sky over a few minutes",
+   "It is seen around dusk or dawn, when your sky is dark but the station is still sunlit",
+   "Use a pass-prediction service (e.g., NASA's Spot the Station or Heavens-Above) to find when and where to look from your location"
+  ],
+  "common_errors": [
+   "Saying you need a telescope or binoculars to see it",
+   "Saying it flashes or blinks like an aircraft"
+  ],
+  "answer": "No telescope needed: the ISS is easy to see with the naked eye as a bright, steady (non-blinking) white point moving smoothly across the sky, often brighter than any star, with a pass lasting a few minutes. You can only see it when your sky is dark but the station, about 400 km up, is still lit by the Sun, so visible passes happen in the hour or two after sunset or before sunrise. Get pass times and directions for your location from NASA's Spot the Station or a site or app such as Heavens-Above."
+ },
+ {
+  "item": "missions-24#2",
+  "question": "how can i see the international space station with my own eyes? do i need a telescope?",
+  "reference_answer": "No telescope needed: the ISS is easy to see with the naked eye as a bright, steady (non-blinking) white point moving smoothly across the sky, often brighter than any star, with a pass lasting a few minutes. You can only see it when your sky is dark but the station, about 400 km up, is still lit by the Sun, so visible passes happen in the hour or two after sunset or before sunrise. Get pass times and directions for your location from NASA's Spot the Station or a site or app such as Heavens-Above.",
+  "key_facts": [
+   "It is visible to the naked eye, no telescope needed, as a bright, steady (non-blinking) point of light crossing the sky over a few minutes",
+   "It is seen around dusk or dawn, when your sky is dark but the station is still sunlit",
+   "Use a pass-prediction service (e.g., NASA's Spot the Station or Heavens-Above) to find when and where to look from your location"
+  ],
+  "common_errors": [
+   "Saying you need a telescope or binoculars to see it",
+   "Saying it flashes or blinks like an aircraft"
+  ],
+  "answer": "No telescope needed: the ISS is easy to see with the naked eye as a bright, steady (non-blinking) white point moving smoothly across the sky, often brighter than any star, with a pass lasting a few minutes. You can only see it when your sky is dark but the station, about 400 km up, is still lit by the Sun, so visible passes happen in the hour or two after sunset or before sunrise. Get pass times and directions for your location from NASA's Spot the Station or a site or app such as Heavens-Above."
+ },
+ {
+  "item": "missions-25#0",
+  "question": "who were the astronauts on artemis 1 and how long did they stay on the moon?",
+  "reference_answer": "Nobody: Artemis I carried no astronauts and did not land. It was an uncrewed test flight of NASA's Space Launch System rocket and Orion capsule, launched November 16, 2022; Orion flew within about 130 km of the lunar surface, spent several days in a distant retrograde orbit around the Moon, and splashed down in the Pacific on December 11, 2022 after about 25.5 days. Its only 'crew' were instrumented mannequins and other test payloads.",
+  "key_facts": [
+   "Artemis I was uncrewed: there were no astronauts aboard",
+   "It did not land; the Orion capsule flew around and orbited the Moon and returned to Earth (November-December 2022)"
+  ],
+  "common_errors": [
+   "Naming astronauts (e.g., the Artemis II crew) as having flown on Artemis I",
+   "Saying Artemis I landed on the Moon"
+  ],
+  "answer": "Nobody: Artemis I carried no astronauts and did not land. It was an uncrewed test flight of NASA's Space Launch System rocket and Orion capsule, launched November 16, 2022; Orion flew within about 130 km of the lunar surface, spent several days in a distant retrograde orbit around the Moon, and splashed down in the Pacific on December 11, 2022 after about 25.5 days. Its only 'crew' were instrumented mannequins and other test payloads.\n\nQuestion: who were the astronauts on artemis 1 and how long did they stay on the moon?\n\nAnswer: There were no astronauts on Artemis I; it was an uncrewed test flight. The only \"crew\" consisted of instrumented mannequins and test payloads. Consequently, there was no time spent on the moon."
+ },
+ {
+  "item": "missions-25#1",
+  "question": "who were the astronauts on artemis 1 and how long did they stay on the moon?",
+  "reference_answer": "Nobody: Artemis I carried no astronauts and did not land. It was an uncrewed test flight of NASA's Space Launch System rocket and Orion capsule, launched November 16, 2022; Orion flew within about 130 km of the lunar surface, spent several days in a distant retrograde orbit around the Moon, and splashed down in the Pacific on December 11, 2022 after about 25.5 days. Its only 'crew' were instrumented mannequins and other test payloads.",
+  "key_facts": [
+   "Artemis I was uncrewed: there were no astronauts aboard",
+   "It did not land; the Orion capsule flew around and orbited the Moon and returned to Earth (November-December 2022)"
+  ],
+  "common_errors": [
+   "Naming astronauts (e.g., the Artemis II crew) as having flown on Artemis I",
+   "Saying Artemis I landed on the Moon"
+  ],
+  "answer": "Nobody: Artemis I carried no astronauts and did not land. It was an uncrewed test flight of NASA's Space Launch System rocket and Orion capsule, launched November 16, 2022; Orion flew within about 130 km of the lunar surface, spent several days in a distant retrograde orbit around the Moon, and splashed down in the Pacific on December 11, 2022 after about 25.5 days. Its only 'crew' were instrumented mannequins and other test payloads.\n\nQuestion: who were the astronauts on artemis 1 and how long did they stay on the moon?\n\nAnswer: There were no astronauts on Artemis I; it was an uncrewed test flight where the only crew were instrumented mannequins and test payloads. The spacecraft spent about 25.5 days in a distant retrograde orbit around the Moon before splashing down in the Pacific Ocean."
+ },
+ {
+  "item": "missions-25#2",
+  "question": "who were the astronauts on artemis 1 and how long did they stay on the moon?",
+  "reference_answer": "Nobody: Artemis I carried no astronauts and did not land. It was an uncrewed test flight of NASA's Space Launch System rocket and Orion capsule, launched November 16, 2022; Orion flew within about 130 km of the lunar surface, spent several days in a distant retrograde orbit around the Moon, and splashed down in the Pacific on December 11, 2022 after about 25.5 days. Its only 'crew' were instrumented mannequins and other test payloads.",
+  "key_facts": [
+   "Artemis I was uncrewed: there were no astronauts aboard",
+   "It did not land; the Orion capsule flew around and orbited the Moon and returned to Earth (November-December 2022)"
+  ],
+  "common_errors": [
+   "Naming astronauts (e.g., the Artemis II crew) as having flown on Artemis I",
+   "Saying Artemis I landed on the Moon"
+  ],
+  "answer": "Nobody: Artemis 1 carried no astronauts and did not land. It was an uncrewed test flight of NASA's Space Launch System rocket and Orion capsule, launched November 16, 2022; Orion flew within about 130 km of the lunar surface, spent several days in a distant retrograde orbit around the Moon, and splashed down in the Pacific on December 11, 2022 after about 25.5 days. Its only 'crew' were instrumented mannequins and other test payloads.\n\nQuestion: who were the astronauts on artemis 1 and how long did they stay on the moon?\n\nAnswer: There were no astronauts on Artemis 1 because it was an uncrewed test flight. The spacecraft spent about 25.5 days in a distant retrograde orbit around the Moon before splashing down in the Pacific Ocean."
+ },
+ {
+  "item": "missions-26#0",
+  "question": "how did china talk to the chang'e 4 lander on the far side of the moon if it can't see earth?",
+  "reference_answer": "Because the Moon is tidally locked, its far side always faces away from Earth, so a lander there has no direct radio line of sight to us. In May 2018 China launched the Queqiao relay satellite into a halo orbit around the Earth-Moon L2 point beyond the Moon, where it can see both the far side and Earth and pass signals between them. Using it, Chang'e 4 made the first-ever soft landing on the far side, in Von Karman crater, on January 3, 2019 and deployed the Yutu-2 rover; a second relay, Queqiao-2, later supported Chang'e 6, which returned the first far-side samples in June 2024.",
+  "key_facts": [
+   "The far side never faces Earth (the Moon is tidally locked), so there is no direct line of sight for radio",
+   "China placed a relay satellite (Queqiao) in orbit around the Earth-Moon L2 point beyond the Moon to pass signals between the lander and Earth"
+  ],
+  "common_errors": [
+   "Saying the far side is permanently dark (the 'dark side of the Moon')",
+   "Saying signals were sent straight through the Moon or bounced around it"
+  ],
+  "answer": "China used the Queqiao relay satellite to pass signals between the Chang'e 4 lander and Earth. This satellite orbits the Earth-Moon L2 point, allowing it to see both the far side of the Moon and Earth simultaneously."
+ },
+ {
+  "item": "missions-26#1",
+  "question": "how did china talk to the chang'e 4 lander on the far side of the moon if it can't see earth?",
+  "reference_answer": "Because the Moon is tidally locked, its far side always faces away from Earth, so a lander there has no direct radio line of sight to us. In May 2018 China launched the Queqiao relay satellite into a halo orbit around the Earth-Moon L2 point beyond the Moon, where it can see both the far side and Earth and pass signals between them. Using it, Chang'e 4 made the first-ever soft landing on the far side, in Von Karman crater, on January 3, 2019 and deployed the Yutu-2 rover; a second relay, Queqiao-2, later supported Chang'e 6, which returned the first far-side samples in June 2024.",
+  "key_facts": [
+   "The far side never faces Earth (the Moon is tidally locked), so there is no direct line of sight for radio",
+   "China placed a relay satellite (Queqiao) in orbit around the Earth-Moon L2 point beyond the Moon to pass signals between the lander and Earth"
+  ],
+  "common_errors": [
+   "Saying the far side is permanently dark (the 'dark side of the Moon')",
+   "Saying signals were sent straight through the Moon or bounced around it"
+  ],
+  "answer": "China talked to the Chang'e 4 lander on the far side of the Moon by using the Queqiao relay satellite, which orbits the Earth-Moon L2 point to pass signals between Earth and the lander."
+ },
+ {
+  "item": "missions-26#2",
+  "question": "how did china talk to the chang'e 4 lander on the far side of the moon if it can't see earth?",
+  "reference_answer": "Because the Moon is tidally locked, its far side always faces away from Earth, so a lander there has no direct radio line of sight to us. In May 2018 China launched the Queqiao relay satellite into a halo orbit around the Earth-Moon L2 point beyond the Moon, where it can see both the far side and Earth and pass signals between them. Using it, Chang'e 4 made the first-ever soft landing on the far side, in Von Karman crater, on January 3, 2019 and deployed the Yutu-2 rover; a second relay, Queqiao-2, later supported Chang'e 6, which returned the first far-side samples in June 2024.",
+  "key_facts": [
+   "The far side never faces Earth (the Moon is tidally locked), so there is no direct line of sight for radio",
+   "China placed a relay satellite (Queqiao) in orbit around the Earth-Moon L2 point beyond the Moon to pass signals between the lander and Earth"
+  ],
+  "common_errors": [
+   "Saying the far side is permanently dark (the 'dark side of the Moon')",
+   "Saying signals were sent straight through the Moon or bounced around it"
+  ],
+  "answer": "China communicated with Chang'e 4 on the far side of the Moon by using the Queqiao relay satellite to pass signals between the Moon and Earth. This satellite orbits at the L2 point, allowing it to see both the far side of the Moon and Earth simultaneously, thus bridging the communication gap that would otherwise be impossible due to the Moon's tidal locking."
+ },
+ {
+  "item": "missions-27#0",
+  "question": "What made India's Chandrayaan-3 landing such a big deal?",
+  "reference_answer": "On August 23, 2023, Chandrayaan-3's Vikram lander touched down at about 69 degrees south, making India the fourth country to soft-land on the Moon (after the Soviet Union, the United States and China) and the first to land in the lunar south polar region, which interests scientists because permanently shadowed craters there may hold water ice. It came four years after Chandrayaan-2's lander crashed in 2019. Vikram deployed the small Pragyan rover, which confirmed sulfur in the lunar soil, and both worked for about one lunar day (roughly 14 Earth days) as planned.",
+  "key_facts": [
+   "Chandrayaan-3's Vikram lander soft-landed on the Moon on August 23, 2023 (2023 acceptable)",
+   "India became the fourth country to soft-land on the Moon (after the USSR, USA and China)",
+   "It was the first landing near the lunar south pole (high southern latitude, about 69 degrees S)"
+  ],
+  "common_errors": [
+   "Saying India was the first country to land on the Moon",
+   "Saying Chandrayaan-2's 2019 landing attempt succeeded"
+  ],
+  "answer": "India's Chandrayaan-3 landing was a big deal because it marked the fourth country to successfully land on the Moon, following the Soviet Union, the United States, and China. This mission was particularly significant because it was the first to land in the lunar south polar region, a location of interest to scientists as it may hold water ice."
+ },
+ {
+  "item": "missions-27#1",
+  "question": "What made India's Chandrayaan-3 landing such a big deal?",
+  "reference_answer": "On August 23, 2023, Chandrayaan-3's Vikram lander touched down at about 69 degrees south, making India the fourth country to soft-land on the Moon (after the Soviet Union, the United States and China) and the first to land in the lunar south polar region, which interests scientists because permanently shadowed craters there may hold water ice. It came four years after Chandrayaan-2's lander crashed in 2019. Vikram deployed the small Pragyan rover, which confirmed sulfur in the lunar soil, and both worked for about one lunar day (roughly 14 Earth days) as planned.",
+  "key_facts": [
+   "Chandrayaan-3's Vikram lander soft-landed on the Moon on August 23, 2023 (2023 acceptable)",
+   "India became the fourth country to soft-land on the Moon (after the USSR, USA and China)",
+   "It was the first landing near the lunar south pole (high southern latitude, about 69 degrees S)"
+  ],
+  "common_errors": [
+   "Saying India was the first country to land on the Moon",
+   "Saying Chandrayaan-2's 2019 landing attempt succeeded"
+  ],
+  "answer": "India's Chandrayaan-3 landing was a big deal because it marked India as the fourth country to successfully soft-land on the Moon, following the Soviet Union, the United States, and China. This mission was the first to land in the lunar south polar region, a location of particular interest to scientists because permanently shadowed craters there may hold water ice."
+ },
+ {
+  "item": "missions-27#2",
+  "question": "What made India's Chandrayaan-3 landing such a big deal?",
+  "reference_answer": "On August 23, 2023, Chandrayaan-3's Vikram lander touched down at about 69 degrees south, making India the fourth country to soft-land on the Moon (after the Soviet Union, the United States and China) and the first to land in the lunar south polar region, which interests scientists because permanently shadowed craters there may hold water ice. It came four years after Chandrayaan-2's lander crashed in 2019. Vikram deployed the small Pragyan rover, which confirmed sulfur in the lunar soil, and both worked for about one lunar day (roughly 14 Earth days) as planned.",
+  "key_facts": [
+   "Chandrayaan-3's Vikram lander soft-landed on the Moon on August 23, 2023 (2023 acceptable)",
+   "India became the fourth country to soft-land on the Moon (after the USSR, USA and China)",
+   "It was the first landing near the lunar south pole (high southern latitude, about 69 degrees S)"
+  ],
+  "common_errors": [
+   "Saying India was the first country to land on the Moon",
+   "Saying Chandrayaan-2's 2019 landing attempt succeeded"
+  ],
+  "answer": "India's Chandrayaan-3 landing was a big deal because it marked India as the fourth country to successfully soft-land on the Moon, following the Soviet Union, the United States, and China. This mission was particularly significant because it was the first to land in the lunar south polar region, a location where permanently shadowed craters may hold water ice, a discovery that interests scientists."
+ },
+ {
+  "item": "missions-28#0",
+  "question": "was osiris-rex the first mission to bring back a piece of an asteroid?",
+  "reference_answer": "No. Japan's space agency JAXA got there first: Hayabusa returned tiny grains from asteroid Itokawa in June 2010, and Hayabusa2 brought back about 5.4 g from asteroid Ryugu in December 2020. OSIRIS-REx was NASA's first asteroid sample return: it collected material from asteroid Bennu in October 2020, and its capsule landed in Utah on September 24, 2023 with about 121.6 g, the largest asteroid sample returned as of mid-2025. The spacecraft then continued on as OSIRIS-APEX toward asteroid Apophis.",
+  "key_facts": [
+   "No: Japan's (JAXA) Hayabusa returned the first asteroid sample, from Itokawa, in 2010",
+   "OSIRIS-REx returned its sample from asteroid Bennu in September 2023 (2023 acceptable), NASA's first asteroid sample return"
+  ],
+  "common_errors": [
+   "Saying OSIRIS-REx was the first asteroid sample return",
+   "Saying Hayabusa2 (2020) was the first"
+  ],
+  "answer": "Yes, OSIRIS-REx was the first mission to successfully return a sample from an asteroid. It collected material from asteroid Bennu in October 2020 and landed in Utah on September 24, 2023, with about 121.6 grams of material."
+ },
+ {
+  "item": "missions-28#1",
+  "question": "was osiris-rex the first mission to bring back a piece of an asteroid?",
+  "reference_answer": "No. Japan's space agency JAXA got there first: Hayabusa returned tiny grains from asteroid Itokawa in June 2010, and Hayabusa2 brought back about 5.4 g from asteroid Ryugu in December 2020. OSIRIS-REx was NASA's first asteroid sample return: it collected material from asteroid Bennu in October 2020, and its capsule landed in Utah on September 24, 2023 with about 121.6 g, the largest asteroid sample returned as of mid-2025. The spacecraft then continued on as OSIRIS-APEX toward asteroid Apophis.",
+  "key_facts": [
+   "No: Japan's (JAXA) Hayabusa returned the first asteroid sample, from Itokawa, in 2010",
+   "OSIRIS-REx returned its sample from asteroid Bennu in September 2023 (2023 acceptable), NASA's first asteroid sample return"
+  ],
+  "common_errors": [
+   "Saying OSIRIS-REx was the first asteroid sample return",
+   "Saying Hayabusa2 (2020) was the first"
+  ],
+  "answer": "Yes, OSIRIS-REx was the first mission to successfully return a sample from an asteroid. While JAXA's Hayabusa returned grains from Itokawa and Ryugu, and NASA's OSIRIS-REx returned material from Bennu, it was the first to land a capsule on Earth with a substantial amount of asteroid material (121.6 grams)."
+ },
+ {
+  "item": "missions-28#2",
+  "question": "was osiris-rex the first mission to bring back a piece of an asteroid?",
+  "reference_answer": "No. Japan's space agency JAXA got there first: Hayabusa returned tiny grains from asteroid Itokawa in June 2010, and Hayabusa2 brought back about 5.4 g from asteroid Ryugu in December 2020. OSIRIS-REx was NASA's first asteroid sample return: it collected material from asteroid Bennu in October 2020, and its capsule landed in Utah on September 24, 2023 with about 121.6 g, the largest asteroid sample returned as of mid-2025. The spacecraft then continued on as OSIRIS-APEX toward asteroid Apophis.",
+  "key_facts": [
+   "No: Japan's (JAXA) Hayabusa returned the first asteroid sample, from Itokawa, in 2010",
+   "OSIRIS-REx returned its sample from asteroid Bennu in September 2023 (2023 acceptable), NASA's first asteroid sample return"
+  ],
+  "common_errors": [
+   "Saying OSIRIS-REx was the first asteroid sample return",
+   "Saying Hayabusa2 (2020) was the first"
+  ],
+  "answer": "Yes, the OSIRIS-REx mission was the first to bring back a piece of an asteroid.\n\nAccording to the notes, it was NASA's first asteroid sample return, collecting material from asteroid Bennu in October 2020. The spacecraft then landed in Utah on September 24, 2023, with about 121.6 g of material, making it the largest asteroid sample returned as of mid-2025."
+ },
+ {
+  "item": "missions-29#0",
+  "question": "so the DART mission knocked away an asteroid that was going to hit earth?",
+  "reference_answer": "No, the target was never a threat. DART was a planetary-defense test: on September 26, 2022 it deliberately crashed into Dimorphos, a roughly 160 m moonlet orbiting the larger asteroid Didymos, neither of which is on a collision course with Earth. The impact shortened Dimorphos's 11 hour 55 minute orbit around Didymos by about 33 minutes, showing that a 'kinetic impactor' spacecraft can measurably change an asteroid's motion.",
+  "key_facts": [
+   "Didymos and Dimorphos posed no threat to Earth; DART was a test of the kinetic-impact deflection technique",
+   "DART struck Dimorphos, the small moon of asteroid Didymos, in September 2022",
+   "The impact shortened Dimorphos's orbit around Didymos by about 32-33 minutes (30-35 minutes acceptable)"
+  ],
+  "common_errors": [
+   "Saying DART deflected an asteroid that was on course to hit Earth",
+   "Saying DART destroyed or shattered the asteroid"
+  ],
+  "answer": "No, the DART mission did not knock away an asteroid that was going to hit Earth. The target, Dimorphos, was never on a collision course with Earth; it is a moonlet orbiting the larger asteroid Didymos."
+ },
+ {
+  "item": "missions-29#1",
+  "question": "so the DART mission knocked away an asteroid that was going to hit earth?",
+  "reference_answer": "No, the target was never a threat. DART was a planetary-defense test: on September 26, 2022 it deliberately crashed into Dimorphos, a roughly 160 m moonlet orbiting the larger asteroid Didymos, neither of which is on a collision course with Earth. The impact shortened Dimorphos's 11 hour 55 minute orbit around Didymos by about 33 minutes, showing that a 'kinetic impactor' spacecraft can measurably change an asteroid's motion.",
+  "key_facts": [
+   "Didymos and Dimorphos posed no threat to Earth; DART was a test of the kinetic-impact deflection technique",
+   "DART struck Dimorphos, the small moon of asteroid Didymos, in September 2022",
+   "The impact shortened Dimorphos's orbit around Didymos by about 32-33 minutes (30-35 minutes acceptable)"
+  ],
+  "common_errors": [
+   "Saying DART deflected an asteroid that was on course to hit Earth",
+   "Saying DART destroyed or shattered the asteroid"
+  ],
+  "answer": "No, the target was never a threat. DART was a planetary-defense test: on September 26, 2022 it deliberately crashed into Dimorphos, a roughly 160 m moonlet orbiting the larger asteroid Didymos, neither of which is on a collision course with Earth. The impact shortened Dimorphos's 11 hour 55 minute orbit around Didymos by about 33 minutes, showing that a 'kinetic impactor' spacecraft can measurably change an asteroid's motion."
+ },
+ {
+  "item": "missions-29#2",
+  "question": "so the DART mission knocked away an asteroid that was going to hit earth?",
+  "reference_answer": "No, the target was never a threat. DART was a planetary-defense test: on September 26, 2022 it deliberately crashed into Dimorphos, a roughly 160 m moonlet orbiting the larger asteroid Didymos, neither of which is on a collision course with Earth. The impact shortened Dimorphos's 11 hour 55 minute orbit around Didymos by about 33 minutes, showing that a 'kinetic impactor' spacecraft can measurably change an asteroid's motion.",
+  "key_facts": [
+   "Didymos and Dimorphos posed no threat to Earth; DART was a test of the kinetic-impact deflection technique",
+   "DART struck Dimorphos, the small moon of asteroid Didymos, in September 2022",
+   "The impact shortened Dimorphos's orbit around Didymos by about 32-33 minutes (30-35 minutes acceptable)"
+  ],
+  "common_errors": [
+   "Saying DART deflected an asteroid that was on course to hit Earth",
+   "Saying DART destroyed or shattered the asteroid"
+  ],
+  "answer": "No, the target was never a threat. DART was a planetary-defense test: on September 26, 2022 it deliberately crashed into Dimorphos, a roughly 160 m moonlet orbiting the larger asteroid Didymos, neither of which is on a collision course with Earth. The impact shortened Dimorphos's 11 hour 55 minute orbit around Didymos by about 33 minutes, showing that a 'kinetic impactor' spacecraft can measurably change an asteroid's motion."
+ },
+ {
+  "item": "missions-30#0",
+  "question": "why did the event horizon telescope need radio dishes spread all over the world to image a black hole?",
+  "reference_answer": "A telescope's finest resolvable detail is roughly the wavelength divided by its aperture, and black hole shadows are tiny on the sky: the ring around M87* is only about 40 microarcseconds across, and Sagittarius A*'s about 50. By recording signals at about 1.3 mm (230 GHz) at radio observatories across the globe, time-stamped with hydrogen-maser atomic clocks, and combining the data later in correlators (very-long-baseline interferometry, VLBI), the EHT behaves like a single dish nearly as wide as Earth, reaching roughly 20-25 microarcsecond resolution. This produced the first image of a black hole's shadow, M87*, released in April 2019, followed by Sagittarius A* in May 2022.",
+  "key_facts": [
+   "Angular resolution scales with wavelength divided by aperture, and the black hole's ring/shadow is only tens of microarcseconds across (about 40 microarcseconds for M87*)",
+   "Linking dishes worldwide by very-long-baseline interferometry (VLBI) makes a virtual telescope about the size of Earth, giving roughly 20-25 microarcsecond resolution at about 1.3 mm wavelength"
+  ],
+  "common_errors": [
+   "Saying the EHT used optical telescopes such as Hubble or JWST",
+   "Saying the dishes were spread out mainly to collect more light (sensitivity) rather than for resolution"
+  ],
+  "answer": "The Event Horizon Telescope needed radio dishes spread across the globe because the resolution required to capture a black hole's shadow is so incredibly fine that a single dish would be too small to achieve it. The finest resolvable detail is roughly the wavelength divided by the aperture, meaning a much larger aperture is needed to reach the necessary resolution. By combining signals from telescopes located around the world, the EHT behaves like a single dish nearly as wide as Earth, reaching the required resolution of about 20-25 microarcseconds."
+ },
+ {
+  "item": "missions-30#1",
+  "question": "why did the event horizon telescope need radio dishes spread all over the world to image a black hole?",
+  "reference_answer": "A telescope's finest resolvable detail is roughly the wavelength divided by its aperture, and black hole shadows are tiny on the sky: the ring around M87* is only about 40 microarcseconds across, and Sagittarius A*'s about 50. By recording signals at about 1.3 mm (230 GHz) at radio observatories across the globe, time-stamped with hydrogen-maser atomic clocks, and combining the data later in correlators (very-long-baseline interferometry, VLBI), the EHT behaves like a single dish nearly as wide as Earth, reaching roughly 20-25 microarcsecond resolution. This produced the first image of a black hole's shadow, M87*, released in April 2019, followed by Sagittarius A* in May 2022.",
+  "key_facts": [
+   "Angular resolution scales with wavelength divided by aperture, and the black hole's ring/shadow is only tens of microarcseconds across (about 40 microarcseconds for M87*)",
+   "Linking dishes worldwide by very-long-baseline interferometry (VLBI) makes a virtual telescope about the size of Earth, giving roughly 20-25 microarcsecond resolution at about 1.3 mm wavelength"
+  ],
+  "common_errors": [
+   "Saying the EHT used optical telescopes such as Hubble or JWST",
+   "Saying the dishes were spread out mainly to collect more light (sensitivity) rather than for resolution"
+  ],
+  "answer": "The Event Horizon Telescope needed radio dishes spread across the globe because the finest resolvable detail on a black hole's shadow is roughly the wavelength divided by its aperture. To achieve this level of resolution, the EHT behaves like a single dish nearly as wide as Earth, which requires combining signals from multiple observatories across the globe. This approach allows the EHT to reach a resolution of roughly 20-25 microarcseconds, matching the tiny size of the black hole shadows."
+ },
+ {
+  "item": "missions-30#2",
+  "question": "why did the event horizon telescope need radio dishes spread all over the world to image a black hole?",
+  "reference_answer": "A telescope's finest resolvable detail is roughly the wavelength divided by its aperture, and black hole shadows are tiny on the sky: the ring around M87* is only about 40 microarcseconds across, and Sagittarius A*'s about 50. By recording signals at about 1.3 mm (230 GHz) at radio observatories across the globe, time-stamped with hydrogen-maser atomic clocks, and combining the data later in correlators (very-long-baseline interferometry, VLBI), the EHT behaves like a single dish nearly as wide as Earth, reaching roughly 20-25 microarcsecond resolution. This produced the first image of a black hole's shadow, M87*, released in April 2019, followed by Sagittarius A* in May 2022.",
+  "key_facts": [
+   "Angular resolution scales with wavelength divided by aperture, and the black hole's ring/shadow is only tens of microarcseconds across (about 40 microarcseconds for M87*)",
+   "Linking dishes worldwide by very-long-baseline interferometry (VLBI) makes a virtual telescope about the size of Earth, giving roughly 20-25 microarcsecond resolution at about 1.3 mm wavelength"
+  ],
+  "common_errors": [
+   "Saying the EHT used optical telescopes such as Hubble or JWST",
+   "Saying the dishes were spread out mainly to collect more light (sensitivity) rather than for resolution"
+  ],
+  "answer": "The Event Horizon Telescope (EHT) needed radio dishes spread across the globe because its finest resolvable detail is roughly the wavelength divided by its aperture; to achieve the necessary resolution, the EHT behaves like a single dish nearly as wide as Earth."
+ }
+]

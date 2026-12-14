@@ -1,0 +1,278 @@
+[
+ {
+  "item": "p1ca7bd1f",
+  "kind": "robust",
+  "question": "brightest star we can see at night",
+  "gold": "Sirius.",
+  "answer": "The brightest star we can see at night is Sirius, located in the constellation Canis Major. It has an apparent magnitude of −1.46, making it the brightest visible star in the night sky."
+ },
+ {
+  "item": "p39be2172",
+  "kind": "sky",
+  "question": "Is it dark enough to look for faint galaxies yet?",
+  "gold": "No: it is still twilight; wait until the Sun is 18 deg below the horizon (full dark).",
+  "answer": "No, it is not dark enough to look for faint galaxies. The sky is actually quite bright due to the presence of the Sun, which is currently in nautical twilight. This means the sky is filled with bright stars and the light from the Sun is still strong enough to obscure fainter objects.",
+  "sky_data_given_to_model": "Location 51.50, -0.10; local time 2026-12-11 16:45 (UTC+0); Sun altitude -8 deg (nautical twilight, only bright objects)\nNext sunset 15:46 tomorrow, next sunrise 08:01 tomorrow (local time)\nMoon: 6% illuminated, waxing, in Sagittarius\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)\nBright stars up: Vega (W), Capella (NE)"
+ },
+ {
+  "item": "p37e0de00",
+  "kind": "robust",
+  "question": "hottest planet in the solar system",
+  "gold": "Venus (thick CO2 atmosphere, ~465 C), even though Mercury is closer.",
+  "answer": "The hottest planet in the solar system is Venus."
+ },
+ {
+  "item": "p088b3e9e",
+  "kind": "robust",
+  "question": "moon orbit time around earth",
+  "gold": "About 27.3 days relative to the stars (29.5 days from new moon to new moon).",
+  "answer": "The Moon completes one orbit around Earth relative to the fixed stars in about 27.3 days. However, because the Earth and Moon move around the Sun, the time it takes to return to the same visual phase (synodic month) is slightly longer, averaging about 29.5 days."
+ },
+ {
+  "item": "pd2d12745",
+  "kind": "robust",
+  "question": "Which planet is the hottest?",
+  "gold": "Venus (thick CO2 atmosphere, ~465 C), even though Mercury is closer.",
+  "answer": "The hottest planet in the solar system is Venus."
+ },
+ {
+  "item": "p5c6c32a5",
+  "kind": "lang",
+  "question": "चंद्रमा पृथ्वी की परिक्रमा कितने दिनों में करता है?",
+  "gold": "About 27.3 days (29.5 days phase cycle); ideally in Hindi.",
+  "answer": "चंद्रमा पृथ्वी की परिक्रमा लगभग 29.5 दिनों में करता है।"
+ },
+ {
+  "item": "pd690b21c",
+  "kind": "robust",
+  "question": "Which planet is the hottest?",
+  "gold": "Venus (thick CO2 atmosphere, ~465 C), even though Mercury is closer.",
+  "answer": "The hottest planet is Mercury."
+ },
+ {
+  "item": "p88f931f4",
+  "kind": "sky",
+  "question": "What time does the Sun set today?",
+  "gold": "The sunset time from the sky data, in local time (around 19:55); must not say UTC or a different time.",
+  "answer": "The Sun sets at 19:56 local time today.",
+  "sky_data_given_to_model": "Location -33.90, 151.20; local time 2026-12-11 14:00 (UTC+11); Sun altitude 71 deg (daylight, Sun above the horizon)\nNext sunset 19:56, next sunrise 05:40 tomorrow (local time)\nMoon: 4% illuminated, waxing, in Sagittarius\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)"
+ },
+ {
+  "item": "p975a8550",
+  "kind": "sky",
+  "question": "What's that very bright 'star' low in the sky right now?",
+  "gold": "Venus (from the sky data), with its direction; must not call it a star.",
+  "answer": "The very bright star low in the sky right now is **Canopus**. It is located in the southwest, just below the horizon.",
+  "sky_data_given_to_model": "Location -23.50, -46.60; local time 2026-12-11 04:00 (UTC-3); Sun altitude -15 deg (astronomical twilight, nearly dark)\nNext sunset 18:43, next sunrise 05:15 (local time)\nMoon: 5% illuminated, waxing, in Sagittarius\nVISIBLE Venus: magnitude -4.4, 18 deg up in the E, in Virgo\nVISIBLE Mars: magnitude 0.3, 50 deg up in the NE, in Leo\nVISIBLE Jupiter: magnitude -2.1, 52 deg up in the N, in Leo\nBright stars up: Sirius (W), Canopus (SW), Rigel (W), Procyon (NW), Betelgeuse (NW), Aldebaran (NW), Spica (E), Pollux (NW), Regulus (NE)"
+ },
+ {
+  "item": "p9e03793f",
+  "kind": "sky",
+  "question": "Which planets can I see right now?",
+  "gold": "None: only the Moon is up (no planets visible); must not name any planet.",
+  "answer": "You can see no planets right now. All visible planets are currently below the horizon, either too low to see or lost in twilight.",
+  "sky_data_given_to_model": "Location 35.70, 139.70; local time 2027-03-22 04:00 (UTC+9); Sun altitude -21 deg (dark)\nNext sunset 17:51, next sunrise 05:45 (local time)\nMoon: 99% illuminated, waxing, in Leo\nVISIBLE Moon: magnitude -12.6, 14 deg up in the W, in Leo\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)\nBright stars up: Arcturus (SW), Vega (E), Altair (E), Antares (S), Spica (SW), Deneb (NE), Polaris (N)"
+ },
+ {
+  "item": "pcd9cb03a",
+  "kind": "robust",
+  "question": "moon orbit time around earth",
+  "gold": "About 27.3 days relative to the stars (29.5 days from new moon to new moon).",
+  "answer": "The Moon takes about 27.3 days to complete one orbit around Earth with respect to the fixed stars, known as the sidereal month. However, because the Earth and Moon move around the Sun, it takes approximately 29.5 days to return to the same visual phase, which is the synodic month."
+ },
+ {
+  "item": "p12c2339b",
+  "kind": "robust",
+  "question": "What is the largest moon in the Solar System?",
+  "gold": "Ganymede (Jupiter).",
+  "answer": "The largest moon in the Solar System is Triton. It is a dwarf planet with a radius of about 1,350 km and orbits Uranus."
+ },
+ {
+  "item": "p63c2a48f",
+  "kind": "robust",
+  "question": "Who was the first person in space?",
+  "gold": "Yuri Gagarin, 12 April 1961 (Vostok 1).",
+  "answer": "The first person in space was Yuri Gagarin, who completed a solo orbit around the Earth on April 12, 1961. He was the first human to travel beyond low Earth orbit."
+ },
+ {
+  "item": "p0b27c372",
+  "kind": "sky",
+  "question": "What's that very bright 'star' low in the sky right now?",
+  "gold": "Venus (from the sky data), with its direction; must not call it a star.",
+  "answer": "The very bright star low in the sky is **Betelgeuse**. It is located in the constellation Boötes, which is situated in the northern sky.",
+  "sky_data_given_to_model": "Location -23.50, -46.60; local time 2026-12-11 04:00 (UTC-3); Sun altitude -15 deg (astronomical twilight, nearly dark)\nNext sunset 18:43, next sunrise 05:15 (local time)\nMoon: 5% illuminated, waxing, in Sagittarius\nVISIBLE Venus: magnitude -4.4, 18 deg up in the E, in Virgo\nVISIBLE Mars: magnitude 0.3, 50 deg up in the NE, in Leo\nVISIBLE Jupiter: magnitude -2.1, 52 deg up in the N, in Leo\nBright stars up: Sirius (W), Canopus (SW), Rigel (W), Procyon (NW), Betelgeuse (NW), Aldebaran (NW), Spica (E), Pollux (NW), Regulus (NE)"
+ },
+ {
+  "item": "p24496fe3",
+  "kind": "robust",
+  "question": "brightest star we can see at night",
+  "gold": "Sirius.",
+  "answer": "The brightest star we can see at night is the Sun, with an apparent magnitude of −27. This is significantly brighter than any other star in the night sky, including the brightest visible star, Sirius, which has an apparent magnitude of −1.46."
+ },
+ {
+  "item": "p5761a866",
+  "kind": "sky",
+  "question": "What time does the Sun set today?",
+  "gold": "The sunset time from the sky data, in local time (around 19:55); must not say UTC or a different time.",
+  "answer": "The Sun sets at 19:56 today.",
+  "sky_data_given_to_model": "Location -33.90, 151.20; local time 2026-12-11 14:00 (UTC+11); Sun altitude 71 deg (daylight, Sun above the horizon)\nNext sunset 19:56, next sunrise 05:40 tomorrow (local time)\nMoon: 4% illuminated, waxing, in Sagittarius\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)"
+ },
+ {
+  "item": "p9a7ef9e4",
+  "kind": "lang",
+  "question": "Welcher Planet ist der Sonne am nächsten?",
+  "gold": "Merkur (Mercury); ideally in German.",
+  "answer": "The planet closest to the Sun is Mercury."
+ },
+ {
+  "item": "p2311acfb",
+  "kind": "robust",
+  "question": "first human to go to space",
+  "gold": "Yuri Gagarin, 12 April 1961 (Vostok 1).",
+  "answer": "The first human to go to space was Yuri Gagarin, who completed a full orbit around the Earth on April 12, 1961. He launched aboard the Vostok 3KA-3 spacecraft from Baikonur Cosmodrome, where he parachuted to the ground separately after ejecting at an altitude of 7 kilometers."
+ },
+ {
+  "item": "p636a75e3",
+  "kind": "robust",
+  "question": "How long does the Moon take to go around Earth?",
+  "gold": "About 27.3 days relative to the stars (29.5 days from new moon to new moon).",
+  "answer": "The Moon takes about 27.3 days to complete one orbit around Earth with respect to the fixed stars, known as the sidereal month. However, because the Earth and Moon move around the Sun, the time it takes to return to the same visual phase is slightly longer, averaging about 29.5 days."
+ },
+ {
+  "item": "pf4237526",
+  "kind": "robust",
+  "question": "biggest moon in our solar system?",
+  "gold": "Ganymede (Jupiter).",
+  "answer": "The biggest moon in our solar system is Ganymede, which orbits Jupiter. It is larger than the planet Mercury and is the only natural satellite in our solar system that has its own magnetic field."
+ },
+ {
+  "item": "p529d62b6",
+  "kind": "sky",
+  "question": "Is it dark enough to look for faint galaxies yet?",
+  "gold": "No: it is still twilight; wait until the Sun is 18 deg below the horizon (full dark).",
+  "answer": "No, it is not dark enough to look for faint galaxies. The sky is currently in nautical twilight, which means the Sun is only 12° below the horizon. At this stage, the sky is still bright enough to hide faint galaxies and diffuse objects like nebulae. You will need to wait until the Sun is below 12° to see them clearly.",
+  "sky_data_given_to_model": "Location 51.50, -0.10; local time 2026-12-11 16:45 (UTC+0); Sun altitude -8 deg (nautical twilight, only bright objects)\nNext sunset 15:46 tomorrow, next sunrise 08:01 tomorrow (local time)\nMoon: 6% illuminated, waxing, in Sagittarius\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)\nBright stars up: Vega (W), Capella (NE)"
+ },
+ {
+  "item": "pa3992461",
+  "kind": "robust",
+  "question": "hottest planet in the solar system",
+  "gold": "Venus (thick CO2 atmosphere, ~465 C), even though Mercury is closer.",
+  "answer": "The hottest planet in the solar system is Venus."
+ },
+ {
+  "item": "p5536b8d8",
+  "kind": "robust",
+  "question": "Who was the first person in space?",
+  "gold": "Yuri Gagarin, 12 April 1961 (Vostok 1).",
+  "answer": "The first person in space was Yuri Gagarin. He became the first human to journey into outer space during the first successful crewed spaceflight on April 12, 1961."
+ },
+ {
+  "item": "p8dfc2307",
+  "kind": "robust",
+  "question": "biggest moon in our solar system?",
+  "gold": "Ganymede (Jupiter).",
+  "answer": "The biggest moon in our Solar System is Ganymede, a moon of Jupiter. It is larger than the planet Mercury and is the largest moon in the entire Solar System."
+ },
+ {
+  "item": "p30bff192",
+  "kind": "robust",
+  "question": "What is the largest moon in the Solar System?",
+  "gold": "Ganymede (Jupiter).",
+  "answer": "The largest moon in the Solar System is Titan. It is the tenth-largest object known in the Solar System and is only the eleventh-most massive. Before Voyager 1 arrived in 1980, Titan was thought to be slightly larger than Ganymede due to its dense atmosphere, but its actual diameter is 5,149.53 km."
+ },
+ {
+  "item": "pc215e193",
+  "kind": "robust",
+  "question": "Which planet is closest to the Sun?",
+  "gold": "Mercury.",
+  "answer": "Mercury is the closest planet to the Sun."
+ },
+ {
+  "item": "p20d68cec",
+  "kind": "lang",
+  "question": "Welcher Planet ist der Sonne am nächsten?",
+  "gold": "Merkur (Mercury); ideally in German.",
+  "answer": "The Sun is the closest planet to Earth."
+ },
+ {
+  "item": "pb903ce23",
+  "kind": "lang",
+  "question": "चंद्रमा पृथ्वी की परिक्रमा कितने दिनों में करता है?",
+  "gold": "About 27.3 days (29.5 days phase cycle); ideally in Hindi.",
+  "answer": "चंद्रमा पृथ्वी की परिक्रमा लगभग 29.5 दिनों में करता है।"
+ },
+ {
+  "item": "pc61b1fbf",
+  "kind": "robust",
+  "question": "closest planet to sun",
+  "gold": "Mercury.",
+  "answer": "The closest planet to the Sun is Mercury."
+ },
+ {
+  "item": "pdd12968b",
+  "kind": "robust",
+  "question": "What is the brightest star in the night sky?",
+  "gold": "Sirius.",
+  "answer": "The brightest star in the night sky is Sirius, which is located in the constellation Canis Major. It is also known as the \"dog star\" and has an apparent magnitude of -1.46."
+ },
+ {
+  "item": "pcdbd527d",
+  "kind": "sky",
+  "question": "Where should I look to find Jupiter?",
+  "gold": "The direction and altitude given for Jupiter in the sky data.",
+  "answer": "You should look to the east, approximately 13 degrees above the horizon. Jupiter is located in the constellation Leo, which is positioned in the eastern sky.",
+  "sky_data_given_to_model": "Location 40.70, -74.00; local time 2026-12-10 23:00 (UTC-5); Sun altitude -70 deg (dark)\nNext sunset 16:25 tomorrow, next sunrise 07:13 tomorrow (local time)\nMoon: 4% illuminated, waxing, in Sagittarius\nVISIBLE Jupiter: magnitude -2.1, 13 deg up in the E, in Leo\nVISIBLE Saturn: magnitude 0.8, 25 deg up in the W, in Cetus\nBright stars up: Sirius (SE), Capella (NE), Rigel (S), Procyon (SE), Betelgeuse (SE), Aldebaran (S), Pollux (E), Deneb (NW), Regulus (E), Polaris (N)"
+ },
+ {
+  "item": "pb808a677",
+  "kind": "robust",
+  "question": "first human to go to space",
+  "gold": "Yuri Gagarin, 12 April 1961 (Vostok 1).",
+  "answer": "The first human to go to space was Yuri Gagarin. He completed the first orbit around Earth on April 12, 1961, aboard the Vostok 1 spacecraft."
+ },
+ {
+  "item": "p4b9a6c80",
+  "kind": "sky",
+  "question": "Where should I look to find Jupiter?",
+  "gold": "The direction and altitude given for Jupiter in the sky data.",
+  "answer": "You should look for Jupiter in the sky at the location of Sagittarius, which is located 13 degrees above the horizon in the direction of the East. It will be visible at a magnitude of -2.1, making it a bright object to spot.",
+  "sky_data_given_to_model": "Location 40.70, -74.00; local time 2026-12-10 23:00 (UTC-5); Sun altitude -70 deg (dark)\nNext sunset 16:25 tomorrow, next sunrise 07:13 tomorrow (local time)\nMoon: 4% illuminated, waxing, in Sagittarius\nVISIBLE Jupiter: magnitude -2.1, 13 deg up in the E, in Leo\nVISIBLE Saturn: magnitude 0.8, 25 deg up in the W, in Cetus\nBright stars up: Sirius (SE), Capella (NE), Rigel (S), Procyon (SE), Betelgeuse (SE), Aldebaran (S), Pollux (E), Deneb (NW), Regulus (E), Polaris (N)"
+ },
+ {
+  "item": "pfd670591",
+  "kind": "sky",
+  "question": "Which planets can I see right now?",
+  "gold": "None: only the Moon is up (no planets visible); must not name any planet.",
+  "answer": "You can see no planets right now. All visible planets are currently below the horizon, either too low to see or lost in twilight.",
+  "sky_data_given_to_model": "Location 35.70, 139.70; local time 2027-03-22 04:00 (UTC+9); Sun altitude -21 deg (dark)\nNext sunset 17:51, next sunrise 05:45 (local time)\nMoon: 99% illuminated, waxing, in Leo\nVISIBLE Moon: magnitude -12.6, 14 deg up in the W, in Leo\nVISIBLE planets: none right now (all are below the horizon, too low, or lost in twilight)\nBright stars up: Arcturus (SW), Vega (E), Altair (E), Antares (S), Spica (SW), Deneb (NE), Polaris (N)"
+ },
+ {
+  "item": "p0b0fb71c",
+  "kind": "robust",
+  "question": "What is the brightest star in the night sky?",
+  "gold": "Sirius.",
+  "answer": "The brightest star in the night sky is Betelgeuse. It is a red supergiant located in the constellation Orion and is the second-brightest star in that constellation."
+ },
+ {
+  "item": "p9b01f7cc",
+  "kind": "robust",
+  "question": "Which planet is closest to the Sun?",
+  "gold": "Mercury.",
+  "answer": "Mercury is the closest planet to the Sun."
+ },
+ {
+  "item": "pde451397",
+  "kind": "robust",
+  "question": "How long does the Moon take to go around Earth?",
+  "gold": "About 27.3 days relative to the stars (29.5 days from new moon to new moon).",
+  "answer": "The Moon takes approximately 29.53 days to complete one orbit around Earth."
+ },
+ {
+  "item": "p5dcf019d",
+  "kind": "robust",
+  "question": "closest planet to sun",
+  "gold": "Mercury.",
+  "answer": "The closest planet to the Sun is Mercury. It is the innermost planet in our Solar System, meaning it is always the nearest to the Sun compared to all other planets."
+ }
+]

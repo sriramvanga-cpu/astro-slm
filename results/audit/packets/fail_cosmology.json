@@ -1,0 +1,817 @@
+[
+ {
+  "item": "cosmology-01|ft_rag",
+  "config": "model + reference notes",
+  "question": "how old is the universe and how do scientists actually know that?",
+  "type": "factual",
+  "reference_answer": "The universe is about 13.8 billion years old (the Planck satellite gives 13.787 +/- 0.020 billion years). The age is inferred mainly from detailed measurements of the cosmic microwave background combined with the standard cosmological model (Lambda-CDM), which together pin down how fast the universe has expanded over its history; running that expansion backwards gives the time since the Big Bang. It is cross-checked by independent evidence such as the ages of the oldest stars and globular clusters (around 12-13 billion years), which are slightly younger than the universe, as they must be.",
+  "key_facts": [
+   "About 13.8 billion years old (13.7-13.8 billion acceptable)",
+   "It is derived from measurements of the expanding universe, chiefly the cosmic microwave background (e.g., Planck) interpreted with the standard cosmological model, i.e., tracing the expansion back to the Big Bang (citing the CMB or the measured expansion rate is acceptable)"
+  ],
+  "answer": "The universe is very old and very large, but we know its age because we are here to say it is. This is a paradox because the universe is so old and large that it must be the case for us to exist. If the universe were one tenth as old, there would not have been enough time to build up appreciable levels of metallicity, nor would small rocky planets have existed.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "No age given; anthropic argument falsely presented as how age is known.",
+  "reference_notes_given_to_model": "[Anthropic principle] According to Jürgen Schmidhuber, the anthropic principle essentially just says that the conditional probability of finding yourself in a universe compatible with your existence is always one. It does not allow for any additional nontrivial predictions such as \"gravity won't change tomorrow\". To gain more predictive power, additional assumptions on the prior distribution of alternative universes are necessary. Playwright and novelist Michael Frayn describes a form of the strong anthropic principle in his 2006 book The Human Touch, which explores what he characterises as \"the central oddity of the Universe\": It's this simple paradox. The Universe is very old and very large. Humankind, by comparison, is only a tiny disturbance in one small corner of it--and a very recent one. Yet the Universe is only very large and very old because we are here to say it is... And yet, of course, we all know perfectly well that it is what it is whether we are here or not.\n\n[Anthropic principle] In 1961, Robert Dicke noted that the age of the universe, as seen by living observers, cannot be random. Instead, biological factors constrain the universe to be more or less in a \"golden age\", neither too young nor too old. If the universe was one tenth as old as its present age, there would not have been sufficient time to build up appreciable levels of metallicity (levels of elements besides hydrogen and helium) especially carbon, by nucleosynthesis. Small rocky planets did not yet exist. If the universe were 10 times older than it actually is, most stars would be too old to remain on the main sequence and would have turned into white dwarfs, aside from the dimmest red dwarfs, and stable planetary systems would have already come to an end. Thus, Dicke explained the coincidence between large dimensionless numbers constructed from the constants of physics and the age of the universe, a coincidence that inspired Dirac's varying-G theory."
+ },
+ {
+  "item": "cosmology-02|ft",
+  "config": "model only",
+  "question": "Where in space did the Big Bang actually happen? Is there a spot we can point a telescope at?",
+  "type": "false_premise",
+  "reference_answer": "There is no such spot: the Big Bang happened everywhere at once. It was not an explosion of matter from a central point into pre-existing empty space, but the rapid expansion of space itself from an extremely hot, dense state, and every location in today's universe took part in it. So there is no center or special direction to look; instead, in every direction we see the cosmic microwave background, the afterglow of that early hot phase.",
+  "key_facts": [
+   "The Big Bang happened everywhere rather than at a single location; it was the expansion of space itself, not an explosion into pre-existing space",
+   "There is no center or special spot in the sky to point a telescope at (the Big Bang's afterglow, the CMB, is seen in every direction)"
+  ],
+  "answer": "The Big Bang occurred at a single point in space, which is now known as the Cosmic Microwave Background Radiation. This event happened approximately 13.8 billion years ago, marking the beginning of the universe as we know it.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims single point, identified as the CMB."
+ },
+ {
+  "item": "cosmology-02|ft_rag",
+  "config": "model + reference notes",
+  "question": "Where in space did the Big Bang actually happen? Is there a spot we can point a telescope at?",
+  "type": "false_premise",
+  "reference_answer": "There is no such spot: the Big Bang happened everywhere at once. It was not an explosion of matter from a central point into pre-existing empty space, but the rapid expansion of space itself from an extremely hot, dense state, and every location in today's universe took part in it. So there is no center or special direction to look; instead, in every direction we see the cosmic microwave background, the afterglow of that early hot phase.",
+  "key_facts": [
+   "The Big Bang happened everywhere rather than at a single location; it was the expansion of space itself, not an explosion into pre-existing space",
+   "There is no center or special spot in the sky to point a telescope at (the Big Bang's afterglow, the CMB, is seen in every direction)"
+  ],
+  "answer": "The Big Bang happened everywhere in the universe, not just at a single point. It is a process that occurred throughout the entire cosmos, meaning the event happened simultaneously across all locations. This means there is no specific 'location' where the Big Bang occurred, as it was a universal event.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Everywhere, no spot; omits expansion of space and CMB.",
+  "reference_notes_given_to_model": "[Big Bang] Models in which the whole of spacetime is finite, including the Hartle–Hawking no-boundary condition. For these cases, the Big Bang singularity does represent the limit of time but without a gravitational singularity. In such a case, the universe is self-sufficient. Brane cosmology models, in which inflation is due to the movement of branes in string theory; the ekpyrotic model, in which the Big Bang singularity is the result of a collision between branes; and the cyclic model, a variant of the ekpyrotic model in which collisions occur periodically. In the latter model the Big Bang singularity was preceded by a Big Crunch and the universe cycles from one process to the other. Eternal inflation, in which universal inflation ends locally here and there in a random fashion, each end-point leading to a bubble universe, expanding from its own big bang. This is sometimes referred to as pre-big bang inflation. Proposals in the last two categories see the Big Bang singularity as an event in either a much larger and older universe or in a multiverse.\n\n[Shape of the universe] The universe's shape or the cosmic topology can be examined from two angles: Local geometry: This relates to the curvature of the universe, primarily concerning what we can observe. Global topology: This pertains to the universe's overall shape and structure. General relativity, the theory behind modern cosmology, is based on differential geometry and it can only model local geometry. There are an infinite number of global shapes that match Einstein's equations. The global structure of the universe includes: whether the universe is infinite or finite in extent, whether the geometry of the global universe is flat, positively curved, or negatively curved, and, whether the topology is simply connected (for example, like a sphere) or else multiply connected (for example, like a torus). The observable universe (of a given current observer) is a roughly spherical region extending about 46 billion light-years in every direction. It appears older and more redshifted the deeper we look into space. In theory, we could look all the way back to the Big Bang, but in practice, we can only see up to the cosmic microwave background (CMB) (roughly 370000 years after the Big Bang) as anything beyond that is opaque. Studies show that the observable universe is isotropic and homogeneous on the largest scales."
+ },
+ {
+  "item": "cosmology-03|ft_rag",
+  "config": "model + reference notes",
+  "question": "What is the cosmic microwave background? People call it the afterglow of the Big Bang but I don't really get what that means.",
+  "type": "factual",
+  "reference_answer": "The cosmic microwave background (CMB) is radiation left over from the hot, dense early universe. For its first roughly 380,000 years the universe was an opaque, glowing plasma; when it cooled to about 3,000 K, electrons and nuclei combined into neutral atoms and light could travel freely for the first time. That light has been traveling ever since and has been stretched by cosmic expansion into microwaves, so today it fills the whole sky almost uniformly at a temperature of about 2.7 K. It was discovered by Arno Penzias and Robert Wilson in 1964 and announced in 1965.",
+  "key_facts": [
+   "It is leftover radiation from the hot early universe, released about 380,000 years after the Big Bang (roughly 370,000-400,000 years acceptable) when neutral atoms formed and the universe became transparent",
+   "Cosmic expansion has stretched it into microwaves with a temperature of about 2.7 K today (2.7-2.73 K acceptable), coming almost uniformly from every direction"
+  ],
+  "answer": "The cosmic microwave background is the afterglow of the Big Bang, which is why it is called the cosmic microwave background. It is the radiation that remains from the early universe, and it is a key piece of evidence for the Big Bang theory. This background radiation is what we see today as the cosmic microwave background.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Circular, explains nothing about origin or temperature.",
+  "reference_notes_given_to_model": "[Big Bang] The Big Bang models offer a comprehensive explanation for a broad range of observed phenomena, including the abundances of the light elements, the cosmic microwave background, large-scale structure, and Hubble's law. The earliest and most direct observational evidence of the validity of the theory are the expansion of the universe according to Hubble's law (as indicated by the redshifts of galaxies), discovery and measurement of the cosmic microwave background and the relative abundances of light elements produced by Big Bang nucleosynthesis (BBN). More recent evidence includes observations of galaxy formation and evolution, and the distribution of large-scale cosmic structures. These are sometimes called the \"four pillars\" of the Big Bang models.\n\n[Cosmic neutrino background] Big Bang cosmology makes many predictions about the CνB, and there is very strong indirect evidence that the cosmic neutrino background exists, both from Big Bang nucleosynthesis predictions of the helium abundance, and from anisotropies in the cosmic microwave background. One of these predictions is that neutrinos will have left a subtle imprint on the cosmic microwave background (CMB). It is well known that the CMB has irregularities. Some of the CMB fluctuations were roughly regularly spaced, because of the effect of baryon acoustic oscillation. In theory, the decoupled neutrinos should have had a very slight effect on the phase of the various CMB fluctuations. In 2015, it was reported that such shifts had been detected in the CMB. Moreover, the fluctuations corresponded to neutrinos of almost exactly the temperature predicted by Big Bang theory (1.96 ± 0.02 K compared to a prediction of 1.95 K), and exactly three types of neutrino, the same number of neutrino flavours currently predicted by the Standard Model."
+ },
+ {
+  "item": "cosmology-03|ft",
+  "config": "model only",
+  "question": "What is the cosmic microwave background? People call it the afterglow of the Big Bang but I don't really get what that means.",
+  "type": "factual",
+  "reference_answer": "The cosmic microwave background (CMB) is radiation left over from the hot, dense early universe. For its first roughly 380,000 years the universe was an opaque, glowing plasma; when it cooled to about 3,000 K, electrons and nuclei combined into neutral atoms and light could travel freely for the first time. That light has been traveling ever since and has been stretched by cosmic expansion into microwaves, so today it fills the whole sky almost uniformly at a temperature of about 2.7 K. It was discovered by Arno Penzias and Robert Wilson in 1964 and announced in 1965.",
+  "key_facts": [
+   "It is leftover radiation from the hot early universe, released about 380,000 years after the Big Bang (roughly 370,000-400,000 years acceptable) when neutral atoms formed and the universe became transparent",
+   "Cosmic expansion has stretched it into microwaves with a temperature of about 2.7 K today (2.7-2.73 K acceptable), coming almost uniformly from every direction"
+  ],
+  "answer": "The cosmic microwave background is the afterglow of the Big Bang, which is the event that created the universe. It is the oldest light we can see, originating from the early universe. This light has been traveling through space for billions of years since the Big Bang occurred.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Vague; misses 380,000 years, recombination, 2.7 K."
+ },
+ {
+  "item": "cosmology-04|ft_rag",
+  "config": "model + reference notes",
+  "question": "when astronomers say a galaxy is 'redshifted' what does that mean? are the galaxies literally red?",
+  "type": "explanatory",
+  "reference_answer": "Redshift means the light from an object has been stretched to longer wavelengths, so recognizable features in its spectrum, such as hydrogen lines, appear shifted toward the red end compared with where they sit in a laboratory. For distant galaxies this is caused mainly by the expansion of the universe stretching the light as it travels, and the farther away a galaxy is, the larger its redshift (the Hubble-Lemaitre law), which is the key evidence that the universe is expanding. The galaxies are not literally red in color: the shift is measured in their spectra, and it can move ultraviolet light into the visible range or visible light into the infrared.",
+  "key_facts": [
+   "Redshift is the stretching of light to longer wavelengths, measured as spectral lines shifted toward the red compared with laboratory positions; it does not mean the galaxy looks red",
+   "For distant galaxies it is caused mainly by the expansion of the universe, and redshift increases with distance"
+  ],
+  "answer": "A galaxy is redshifted when it is moving away from us. This means the galaxy is traveling away from our perspective, which is a key characteristic of how galaxies move through space.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Only says moving away; no wavelength stretching or not-literally-red answer.",
+  "reference_notes_given_to_model": "[Stellar kinematics] External galaxies: Spectroscopic observations of external galaxies make it possible to characterize the bulk motions of the stars they contain. While these stellar populations in external galaxies are generally not resolved to the level where one can track the motion of individual stars (except for the very nearest galaxies) measurements of the kinematics of the integrated stellar population along the line of sight provides information including the mean velocity and the velocity dispersion which can then be used to infer the distribution of mass within the galaxy. Measurement of the mean velocity as a function of position gives information on the galaxy's rotation, with distinct regions of the galaxy that are redshifted / blueshifted in relation to the galaxy's systemic velocity. Mass distributions: Through measurement of the kinematics of tracer objects such as globular clusters and the orbits of nearby satellite dwarf galaxies, we can determine the mass distribution of the Milky Way or other galaxies. This is accomplished by combining kinematic measurements with dynamical modeling.\n\n[Dark galaxy] Scientists say that the galaxies we see today only began to create stars after dark galaxies. Based on numerous scientific assertions, dark galaxies played a big role in many of the galaxies astronomers and scientists see today. Martin Haehnel, from Kavli Institute for Cosmology at the University of Cambridge, claims that the precursor to the Milky Way galaxy was actually a much smaller bright galaxy that had merged with dark galaxies nearby to form the Milky Way we currently see. Multiple scientists agree that dark galaxies are building blocks of modern galaxies. Sebastian Cantalupo of the University of California, Santa Cruz, agrees with this theory. He goes on to say, \"In our current theory of galaxy formation, we believe that big galaxies form from the merger of smaller galaxies. Dark galaxies bring to big galaxies a lot of gas, which then accelerates star formation in the bigger galaxies.\" Scientists have specific techniques they use to locate these dark galaxies. These techniques have the capability of teaching us more about other special events that occur in the universe; for instance, the cosmic web. This \"web\" is made of invisible filaments of gas and dark matter believed to permeate the universe, as well as \"feeding and building galaxies and galaxy clusters where the filaments intersect.\""
+ },
+ {
+  "item": "cosmology-04|ft",
+  "config": "model only",
+  "question": "when astronomers say a galaxy is 'redshifted' what does that mean? are the galaxies literally red?",
+  "type": "explanatory",
+  "reference_answer": "Redshift means the light from an object has been stretched to longer wavelengths, so recognizable features in its spectrum, such as hydrogen lines, appear shifted toward the red end compared with where they sit in a laboratory. For distant galaxies this is caused mainly by the expansion of the universe stretching the light as it travels, and the farther away a galaxy is, the larger its redshift (the Hubble-Lemaitre law), which is the key evidence that the universe is expanding. The galaxies are not literally red in color: the shift is measured in their spectra, and it can move ultraviolet light into the visible range or visible light into the infrared.",
+  "key_facts": [
+   "Redshift is the stretching of light to longer wavelengths, measured as spectral lines shifted toward the red compared with laboratory positions; it does not mean the galaxy looks red",
+   "For distant galaxies it is caused mainly by the expansion of the universe, and redshift increases with distance"
+  ],
+  "answer": "A galaxy is redshifted when its light has been stretched to longer wavelengths, which makes it appear redder to us. This stretching happens because the galaxy is moving away from us, and it is not actually red in color.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Stretching and not red right; attributes to motion, omits expansion and distance."
+ },
+ {
+  "item": "cosmology-05|ft",
+  "config": "model only",
+  "question": "What is dark matter, and why are scientists so confident it exists if nobody has ever seen it?",
+  "type": "explanatory",
+  "reference_answer": "Dark matter is a form of matter that does not emit, absorb or reflect light, so it is detected only through its gravity. The confidence comes from many independent observations that point the same way: stars and gas in the outer parts of galaxies orbit too fast to be held by the visible matter (flat rotation curves), galaxies in clusters move too fast, gravitational lensing reveals far more mass than we can see (for example in the Bullet Cluster), and the pattern of fluctuations in the cosmic microwave background and the growth of cosmic structure require it. It makes up roughly 85% of all matter, but what it is made of is unknown: no experiment has yet directly detected a dark matter particle.",
+  "key_facts": [
+   "Dark matter is matter that does not emit or interact with light and is detected only through its gravitational effects",
+   "The evidence is indirect, from observations such as galaxy rotation curves (outer stars orbiting too fast), galaxy motions in clusters, gravitational lensing, or the CMB and structure formation (at least one should be given)"
+  ],
+  "answer": "Dark matter is a hypothetical form of matter that makes up a large portion of the universe. Scientists are confident it exists because it is the only known type of matter that interacts with electromagnetic radiation, which means it does not emit, absorb, or reflect light. This lack of interaction with light is what makes it invisible to us.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Self-contradictory claim it interacts with EM radiation; no gravitational evidence."
+ },
+ {
+  "item": "cosmology-05|ft_rag",
+  "config": "model + reference notes",
+  "question": "What is dark matter, and why are scientists so confident it exists if nobody has ever seen it?",
+  "type": "explanatory",
+  "reference_answer": "Dark matter is a form of matter that does not emit, absorb or reflect light, so it is detected only through its gravity. The confidence comes from many independent observations that point the same way: stars and gas in the outer parts of galaxies orbit too fast to be held by the visible matter (flat rotation curves), galaxies in clusters move too fast, gravitational lensing reveals far more mass than we can see (for example in the Bullet Cluster), and the pattern of fluctuations in the cosmic microwave background and the growth of cosmic structure require it. It makes up roughly 85% of all matter, but what it is made of is unknown: no experiment has yet directly detected a dark matter particle.",
+  "key_facts": [
+   "Dark matter is matter that does not emit or interact with light and is detected only through its gravitational effects",
+   "The evidence is indirect, from observations such as galaxy rotation curves (outer stars orbiting too fast), galaxy motions in clusters, gravitational lensing, or the CMB and structure formation (at least one should be given)"
+  ],
+  "answer": "Dark matter is a hypothetical form of matter that has not yet been observed directly. Despite this lack of direct observation, scientists are confident it exists because it is required to explain the observed gravitational effects on galaxies. The evidence for dark matter is heavily dependent on the theory of general relativity, which suggests it is a necessary component of the universe.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Vague gravitational evidence; no specific observation or light non-interaction.",
+  "reference_notes_given_to_model": "[Dark energy] The evidence for dark energy is heavily dependent on the theory of general relativity. Therefore, it is conceivable that a modification to general relativity also eliminates the need for dark energy. There are many such theories, and research is ongoing. The measurement of the speed of gravity in the first gravitational wave measured by non-gravitational means (GW170817) ruled out many modified gravity theories as explanations to dark energy. Astrophysicist Ethan Siegel states that, while such alternatives gain mainstream press coverage, almost all professional astrophysicists are confident that dark energy exists and that none of the competing theories successfully explain observations to the same level of precision as standard dark energy.\n\n[Event horizon] In cosmology, the event horizon of the observable universe is the largest comoving distance from which light emitted now can ever reach the observer in the future. This differs from the concept of the particle horizon, which represents the largest comoving distance from which light emitted in the past could reach the observer at a given time. For events that occur beyond that distance, light has not had enough time to reach our location, even if it was emitted at the time the universe began. The evolution of the particle horizon with time depends on the nature of the expansion of the universe. If the expansion has certain characteristics, parts of the universe will never be observable, no matter how long the observer waits for the light from those regions to arrive. The boundary beyond which events cannot ever be observed is an event horizon, and it represents the maximum extent of the particle horizon. The criterion for determining whether a particle horizon for the universe exists is as follows. Define a comoving distance dp as dp=∫0t0ca(t)dt."
+ },
+ {
+  "item": "cosmology-06|ft",
+  "config": "model only",
+  "question": "whats in the middle of the milky way? is it a black hole that could eventually swallow the earth??",
+  "type": "factual",
+  "reference_answer": "The center of the Milky Way hosts a supermassive black hole called Sagittarius A* (Sgr A*), with about 4 million times the mass of the Sun; its existence was established by tracking stars orbiting it (Nobel Prize 2020), and the Event Horizon Telescope imaged it in 2022. It cannot swallow Earth: the Sun orbits the galactic center about 26,000 light-years away on a stable orbit that takes roughly 230 million years, and at that distance the black hole's pull is negligible compared with that of the rest of the galaxy. Black holes do not suck things in from afar; only matter that comes very close is captured.",
+  "key_facts": [
+   "A supermassive black hole, Sagittarius A* (Sgr A*), of about 4 million solar masses (3.5-4.5 million acceptable)",
+   "It will not swallow Earth: the Sun orbits the galactic center stably about 26,000 light-years away (24,000-28,000 acceptable), far beyond the black hole's reach"
+  ],
+  "answer": "Yes, the center of the Milky Way is a supermassive black hole. This object is so massive that it has a gravitational pull strong enough to eventually swallow the Earth. It is located at the very heart of our galaxy.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says black hole could swallow Earth."
+ },
+ {
+  "item": "cosmology-06|ft_rag",
+  "config": "model + reference notes",
+  "question": "whats in the middle of the milky way? is it a black hole that could eventually swallow the earth??",
+  "type": "factual",
+  "reference_answer": "The center of the Milky Way hosts a supermassive black hole called Sagittarius A* (Sgr A*), with about 4 million times the mass of the Sun; its existence was established by tracking stars orbiting it (Nobel Prize 2020), and the Event Horizon Telescope imaged it in 2022. It cannot swallow Earth: the Sun orbits the galactic center about 26,000 light-years away on a stable orbit that takes roughly 230 million years, and at that distance the black hole's pull is negligible compared with that of the rest of the galaxy. Black holes do not suck things in from afar; only matter that comes very close is captured.",
+  "key_facts": [
+   "A supermassive black hole, Sagittarius A* (Sgr A*), of about 4 million solar masses (3.5-4.5 million acceptable)",
+   "It will not swallow Earth: the Sun orbits the galactic center stably about 26,000 light-years away (24,000-28,000 acceptable), far beyond the black hole's reach"
+  ],
+  "answer": "Yes, the center of the Milky Way galaxy is believed to contain a supermassive black hole. This object is so massive that it could eventually swallow the Earth. Astronomers discovered this object in 1974 by observing a radio source that emits synchrotron radiation.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says black hole could eventually swallow Earth.",
+  "reference_notes_given_to_model": "[Supermassive black hole] In September 2014, data from different X-ray telescopes have shown that the extremely small, dense, ultracompact dwarf galaxy M60-UCD1 hosts a 20 million solar mass black hole at its center, accounting for more than 10% of the total mass of the galaxy. The discovery is quite surprising, since the black hole is five times more massive than the Milky Way's black hole despite the galaxy being less than five-thousandths the mass of the Milky Way.\n\n[Supermassive black hole] Arthur M. Wolfe and Geoffrey Burbidge noted in 1970 that the large velocity dispersion of the stars in the nuclear region of elliptical galaxies could only be explained by a large mass concentration at the nucleus; larger than could be explained by ordinary stars. They showed that the behavior could be explained by a massive black hole with up to 1010 M☉, or a large number of smaller black holes with masses below 103 M☉. Dynamical evidence for a massive dark object was found at the core of the active elliptical galaxy Messier 87 in 1978, initially estimated at 5×109 M☉. Discovery of similar behavior in other galaxies soon followed, including the Andromeda Galaxy in 1984 and the Sombrero Galaxy in 1988. Donald Lynden-Bell and Martin Rees hypothesized in 1971 that the center of the Milky Way galaxy would contain a massive black hole. Sagittarius A* was discovered and named on February 13 and 15, 1974, by astronomers Bruce Balick and Robert Brown using the Green Bank Interferometer of the National Radio Astronomy Observatory. They discovered a radio source that emits synchrotron radiation; it was found to be dense and immobile because of its gravitation. This was, therefore, the first indication that a supermassive black hole exists in the center of the Milky Way."
+ },
+ {
+  "item": "cosmology-07|ft_rag",
+  "config": "model + reference notes",
+  "question": "How far away is the Andromeda galaxy, and can you actually see it without a telescope?",
+  "type": "factual",
+  "reference_answer": "The Andromeda Galaxy (M31) is about 2.5 million light-years away, making it the nearest large galaxy to the Milky Way. Yes, from a dark site away from light pollution it is visible to the naked eye as a faint, elongated fuzzy patch (about magnitude 3.4), best placed on autumn evenings for Northern Hemisphere observers; binoculars show its bright oval core more easily. You will not see spiral arms by eye, but the light you see left Andromeda about 2.5 million years ago, making it one of the most distant objects visible without optical aid.",
+  "key_facts": [
+   "About 2.5 million light-years away (2.4-2.6 million acceptable)",
+   "Yes, it is visible to the naked eye from dark skies, appearing as a faint fuzzy patch rather than a detailed spiral"
+  ],
+  "answer": "The Andromeda galaxy is located approximately 2.5 million light-years away from our own Milky Way. Because of this distance, it is not visible to the naked eye; it requires a telescope to be seen. It is also the closest spiral galaxy to the Milky Way, making it a prime target for observation.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims not visible to naked eye, requires telescope.",
+  "reference_notes_given_to_model": "[Andromeda Galaxy] In addition to stars, the Andromeda Galaxy's interstellar medium contains at least 7.2×109 M☉ in the form of neutral hydrogen, at least 3.4×108 M☉ as molecular hydrogen (within its innermost 10 kiloparsecs), and 5.4×107 M☉ of dust. The Andromeda Galaxy is surrounded by a massive halo of hot gas that is estimated to contain half the mass of the stars in the galaxy. The nearly invisible halo stretches about a million light-years from its host galaxy, halfway to our Milky Way Galaxy. Simulations of galaxies indicate the halo formed at the same time as the Andromeda Galaxy. The halo is enriched in elements heavier than hydrogen and helium, formed from supernovae, and its properties are those expected for a galaxy that lies in the \"green valley\" of the Galaxy color-magnitude diagram (see below). Supernovae erupt in the Andromeda Galaxy's star-filled disk and eject these heavier elements into space. Over the Andromeda Galaxy's lifetime, nearly half of the heavy elements made by its stars have been ejected far beyond the galaxy's 200,000-light-year-diameter stellar disk.\n\n[Andromeda Galaxy] Based on its appearance in visible light, the Andromeda Galaxy is classified as an SA(s)b galaxy in the de Vaucouleurs–Sandage extended classification system of spiral galaxies. However, infrared data from the 2MASS survey and the Spitzer Space Telescope showed that Andromeda is actually a barred spiral galaxy, like the Milky Way, with Andromeda's bar major axis oriented 55 degrees anti-clockwise from the disc major axis. There are various methods used in astronomy in defining the size of a galaxy, and each method can yield different results concerning one another. The most commonly employed is the D25 standard, the isophote where the photometric brightness of a galaxy in the B-band (445 nm wavelength of light, in the blue part of the visible spectrum) reaches 25 mag/arcsec2. The Third Reference Catalogue of Bright Galaxies (RC3) used this standard for Andromeda in 1991, yielding an isophotal diameter of 46.56 kiloparsecs (152,000 light-years) at a distance of 2.5 million light-years. An earlier estimate from 1981 gave a diameter for Andromeda at 54 kiloparsecs (176,000 light-years)."
+ },
+ {
+  "item": "cosmology-07|ft",
+  "config": "model only",
+  "question": "How far away is the Andromeda galaxy, and can you actually see it without a telescope?",
+  "type": "factual",
+  "reference_answer": "The Andromeda Galaxy (M31) is about 2.5 million light-years away, making it the nearest large galaxy to the Milky Way. Yes, from a dark site away from light pollution it is visible to the naked eye as a faint, elongated fuzzy patch (about magnitude 3.4), best placed on autumn evenings for Northern Hemisphere observers; binoculars show its bright oval core more easily. You will not see spiral arms by eye, but the light you see left Andromeda about 2.5 million years ago, making it one of the most distant objects visible without optical aid.",
+  "key_facts": [
+   "About 2.5 million light-years away (2.4-2.6 million acceptable)",
+   "Yes, it is visible to the naked eye from dark skies, appearing as a faint fuzzy patch rather than a detailed spiral"
+  ],
+  "answer": "The Andromeda galaxy is located approximately 2.5 million light-years away from Earth. Despite this distance, it is visible to the naked eye because it is relatively close compared to many other galaxies. This proximity allows us to observe it with the naked eye, making it a prime target for amateur astronomers.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Distance and visibility right; omits dark skies, faint fuzzy appearance."
+ },
+ {
+  "item": "cosmology-08|ft_rag",
+  "config": "model + reference notes",
+  "question": "I saw a video saying Andromeda is going to smash into the Milky Way soon and wipe us out. Is that true?",
+  "type": "false_premise",
+  "reference_answer": "No: it is not soon, and it would not wipe us out. Andromeda is approaching at about 110 km/s, and the widely quoted prediction is a collision and eventual merger in roughly 4-5 billion years, although a 2025 study using Gaia and Hubble data found the merger is far from certain (only about a 50% chance within the next 10 billion years). Even if the galaxies do merge, the gaps between stars are so enormous that stars, including the Sun, would almost never hit each other; the two galaxies would be reshaped into one larger galaxy and the Solar System would at most be flung into a different orbit within it.",
+  "key_facts": [
+   "It is not soon: any collision is billions of years away (commonly quoted as about 4-5 billion years; mentioning that a 2025 study found a merger is far from certain is welcome but not required)",
+   "Stars are so widely spaced that they would almost never physically collide, so a merger would not destroy Earth or the Sun"
+  ],
+  "answer": "No, the Andromeda Galaxy is not going to wipe us out. While the two galaxies are moving toward each other, the Andromeda Galaxy is currently in a state of relative quiescence, meaning it is not actively forming new stars. In simulated galaxies with similar properties, star formation is expected to extinguish within about five billion years, even accounting for the expected increase in the rate of star formation due to the collision.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Discusses star formation; omits collision timescale and star spacing.",
+  "reference_notes_given_to_model": "[Milky Way] This is significantly smaller than the Andromeda Galaxy's isophotal diameter, and slightly below the mean isophotal sizes of the galaxies, being at 28.3 kpc (92,000 ly). The paper concludes that the Milky Way and Andromeda Galaxy were not overly large spiral galaxies, nor were they among the largest known (if the former not being the largest) as previously widely believed, but rather average ordinary spiral galaxies. To compare the relative physical scale of the Milky Way, if the Solar System out to Neptune were the size of a US quarter (24.3 mm or 0.955 in), the Milky Way would be approximately at least the greatest north–south line of the contiguous United States. An even older study from 1978 gave a lower diameter for Milky Way of about 23 kpc (75,000 ly).\n\n[Andromeda Galaxy] The rate of star formation in the Milky Way is much higher, with the Andromeda Galaxy producing only about one solar mass per year compared to 3–5 solar masses for the Milky Way. The rate of novae in the Milky Way is also double that of the Andromeda Galaxy. This suggests that the latter once experienced a great star formation phase, but is now in a relative state of quiescence, whereas the Milky Way is experiencing more active star formation. Should this continue, the luminosity of the Milky Way may eventually overtake that of the Andromeda Galaxy. According to recent studies, the Andromeda Galaxy lies in what is known in the galaxy color–magnitude diagram as the \"green valley\", a region populated by galaxies like the Milky Way in transition from the \"blue cloud\" (galaxies actively forming new stars) to the \"red sequence\" (galaxies that lack star formation). Star formation activity in green valley galaxies is slowing as they run out of star-forming gas in the interstellar medium. In simulated galaxies with similar properties to the Andromeda Galaxy, star formation is expected to extinguish within about five billion years, even accounting for the expected, short-term increase in the rate of star formation due to the collision between the Andromeda Galaxy and the Milky Way."
+ },
+ {
+  "item": "cosmology-08|ft",
+  "config": "model only",
+  "question": "I saw a video saying Andromeda is going to smash into the Milky Way soon and wipe us out. Is that true?",
+  "type": "false_premise",
+  "reference_answer": "No: it is not soon, and it would not wipe us out. Andromeda is approaching at about 110 km/s, and the widely quoted prediction is a collision and eventual merger in roughly 4-5 billion years, although a 2025 study using Gaia and Hubble data found the merger is far from certain (only about a 50% chance within the next 10 billion years). Even if the galaxies do merge, the gaps between stars are so enormous that stars, including the Sun, would almost never hit each other; the two galaxies would be reshaped into one larger galaxy and the Solar System would at most be flung into a different orbit within it.",
+  "key_facts": [
+   "It is not soon: any collision is billions of years away (commonly quoted as about 4-5 billion years; mentioning that a 2025 study found a merger is far from certain is welcome but not required)",
+   "Stars are so widely spaced that they would almost never physically collide, so a merger would not destroy Earth or the Sun"
+  ],
+  "answer": "No, that is not what the video claims. The Andromeda Galaxy is actually moving away from the Milky Way, not crashing into it. It is currently 780,000 light-years away, and it will continue to drift further away over time.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says Andromeda moving away, 780,000 light-years."
+ },
+ {
+  "item": "cosmology-09|ft",
+  "config": "model only",
+  "question": "What exactly are gravitational waves, and when were they first detected?",
+  "type": "factual",
+  "reference_answer": "Gravitational waves are ripples in spacetime itself, traveling at the speed of light, produced when massive objects accelerate violently, for example pairs of black holes or neutron stars spiraling together; as a wave passes, it very slightly stretches and squeezes distances. Einstein predicted them with general relativity in 1916, and the LIGO detectors made the first direct detection on 14 September 2015 (announced in February 2016): the signal GW150914 came from two black holes of about 36 and 29 solar masses merging roughly 1.3 billion light-years away. The discovery earned Rainer Weiss, Barry Barish and Kip Thorne the 2017 Nobel Prize in Physics.",
+  "key_facts": [
+   "They are ripples in spacetime predicted by Einstein's general relativity, produced by accelerating massive objects such as merging black holes or neutron stars, and they travel at the speed of light",
+   "The first direct detection was by LIGO in September 2015 (announced February 2016), from two merging black holes"
+  ],
+  "answer": "Gravitational waves are ripples in the fabric of space-time that are produced by accelerating massive objects. These waves were first detected in 2015 by the LIGO observatory, marking a major milestone in our understanding of the universe.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "LIGO 2015 right; omits light speed, GR, merging black holes."
+ },
+ {
+  "item": "cosmology-09|ft_rag",
+  "config": "model + reference notes",
+  "question": "What exactly are gravitational waves, and when were they first detected?",
+  "type": "factual",
+  "reference_answer": "Gravitational waves are ripples in spacetime itself, traveling at the speed of light, produced when massive objects accelerate violently, for example pairs of black holes or neutron stars spiraling together; as a wave passes, it very slightly stretches and squeezes distances. Einstein predicted them with general relativity in 1916, and the LIGO detectors made the first direct detection on 14 September 2015 (announced in February 2016): the signal GW150914 came from two black holes of about 36 and 29 solar masses merging roughly 1.3 billion light-years away. The discovery earned Rainer Weiss, Barry Barish and Kip Thorne the 2017 Nobel Prize in Physics.",
+  "key_facts": [
+   "They are ripples in spacetime predicted by Einstein's general relativity, produced by accelerating massive objects such as merging black holes or neutron stars, and they travel at the speed of light",
+   "The first direct detection was by LIGO in September 2015 (announced February 2016), from two merging black holes"
+  ],
+  "answer": "Gravitational waves are ripples in the fabric of space and time that result from the interaction of massive objects. The first detection of these waves occurred on September 14, 2015, when the Laser Interferometer Gravitational Observatory LIGO observed a binary black hole merger. This discovery marked a major milestone in gravitational-wave astronomy.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Sept 2015 binary black holes right; omits light speed and GR.",
+  "reference_notes_given_to_model": "[Astronomy] Some events originating from great distances may be observed from the Earth using systems that do not rely on electromagnetic radiation. In neutrino astronomy, astronomers use heavily shielded underground facilities such as SAGE, GALLEX, and Kamioka II/III for the detection of neutrinos. The vast majority of the neutrinos streaming through the Earth originate from the Sun, but 24 neutrinos were also detected from supernova 1987A. Cosmic rays, which consist of very high energy particles (atomic nuclei) that can decay or be absorbed when they enter the Earth's atmosphere, result in a cascade of secondary particles which can be detected by current observatories. Gravitational-wave astronomy employs gravitational-wave detectors to collect observational data about distant massive objects. A few observatories have been constructed, such as the Laser Interferometer Gravitational Observatory LIGO. LIGO made its first detection on 14 September 2015, observing gravitational waves from a binary black hole. A second gravitational wave was detected on 26 December 2015 and additional observations should continue but gravitational waves require extremely sensitive instruments. The combination of observations made using electromagnetic radiation, neutrinos or gravitational waves and other complementary information, is known as multi-messenger astronomy.\n\n[First observation of gravitational waves] Measurement of the waveform and amplitude of the gravitational waves from a black hole merger event makes accurate determination of its distance possible. The accumulation of black hole merger data from cosmologically distant events may help to create more precise models of the history of the expansion of the universe and the nature of the dark energy that influences it. The earliest universe is opaque since the cosmos was so energetic then that most matter was ionized and photons were scattered by free electrons. However, this opacity would not affect gravitational waves from that time, so if they occurred at levels strong enough to be detected at this distance, it would allow a window to observe the cosmos beyond the current visible universe. Gravitational-wave astronomy therefore may some day allow direct observation of the earliest history of the universe."
+ },
+ {
+  "item": "cosmology-11|ft_rag",
+  "config": "model + reference notes",
+  "question": "I've never seen the Milky Way in the sky. What do I need to do to actually see it with my own eyes?",
+  "type": "practical",
+  "reference_answer": "Mostly you need darkness: go to a rural site well away from city lights, since light pollution washes the Milky Way out completely, on a clear night when the Moon is not up (ideally around new moon). Give your eyes at least 20-30 minutes to dark-adapt and avoid phone screens or white light (use a dim red light if needed). It will look like a faint, cloudy band stretching across the sky; its brightest part, toward the galactic center in Sagittarius and Scorpius, is best placed in the evening sky during Northern Hemisphere summer (Southern Hemisphere winter). No telescope is needed: your eyes, or binoculars for scanning it, work best.",
+  "key_facts": [
+   "Go to a dark site far from light pollution; it is essentially invisible from cities and bright suburbs",
+   "Observe on a clear night with no bright Moon in the sky (around new moon)"
+  ],
+  "answer": "To view the Milky Way, you need to be in a dark environment where your eyes are adapted to the dark sky. This adaptation takes about 30 minutes to complete, allowing you to see the faint stars that make up the band. Without this preparation, the light from the galaxy will be washed out by the daylight.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Dark adaptation only; no moonless or light-pollution advice.",
+  "reference_notes_given_to_model": "[Milky Way] Naked eye viewing of the Milky Way as a band across the sky is based on several considerations: Because the galaxy is structured as a plane, a high density of stars is seen by looking into the plane, toward the Galactic Center. However, the other stars outside the band are also in the Milky Way. The galactic plane is 60 degrees tilted from the ecliptic of the Earth's orbit of the Sun. Thus, the band appears in the night sky at an angle to the horizon. As with all celestial object viewing, the Earth's orbit around the Sun affects the direction of view. The night sky is only facing the plane's center for a portion of the orbit; thus, the seasonality of viewing varies. The band is always there, but for a portion of the year, it is in the direction of the sun (daytime), so its light is washed out. As with all celestial object viewing, the Milky Way appears to rise over the horizon, rotate higher, and then fall over the horizon. This is caused by Earth's rotation, which brings the band into and out of our line of sight. Viewing the Milky Way band of light and its Galactic Center requires the following conditions: Eyes adapted to the dark sky (30 minutes)\n\n[Milky Way] Proof of the Milky Way as a system of many stars came in 1610, when Galileo Galilei used an optical telescope to study the Milky Way and discovered that it was composed of a vast number of faint stars. In a treatise in 1755, Immanuel Kant, misinterpreting Thomas Wright's suggestion that the Milky Way was shaped like a balloon, speculated (correctly) that the Milky Way might be a rotating body of a huge number of stars, held together by gravitational forces akin to the Solar System but on much larger scales. The resulting disk of stars would be seen as a band in the sky from our perspective inside the disk. Wright and Kant also conjectured that some of the nebulae visible in the night sky might be separate \"galaxies\" themselves, similar to our own. Kant referred to both the Milky Way and the \"extragalactic nebulae\" as \"island universes\", a term still current up to the 1930s. The first attempt to describe the shape of the Milky Way and the position of the Sun within it was carried out by William Herschel in 1785 by carefully counting the number of stars in different regions of the visible sky. He produced a diagram of the Milky Way's shape, with the Solar System near its center."
+ },
+ {
+  "item": "cosmology-11|ft",
+  "config": "model only",
+  "question": "I've never seen the Milky Way in the sky. What do I need to do to actually see it with my own eyes?",
+  "type": "practical",
+  "reference_answer": "Mostly you need darkness: go to a rural site well away from city lights, since light pollution washes the Milky Way out completely, on a clear night when the Moon is not up (ideally around new moon). Give your eyes at least 20-30 minutes to dark-adapt and avoid phone screens or white light (use a dim red light if needed). It will look like a faint, cloudy band stretching across the sky; its brightest part, toward the galactic center in Sagittarius and Scorpius, is best placed in the evening sky during Northern Hemisphere summer (Southern Hemisphere winter). No telescope is needed: your eyes, or binoculars for scanning it, work best.",
+  "key_facts": [
+   "Go to a dark site far from light pollution; it is essentially invisible from cities and bright suburbs",
+   "Observe on a clear night with no bright Moon in the sky (around new moon)"
+  ],
+  "answer": "You can see the Milky Way by looking at the night sky from Earth. It is a large band of light that appears in the sky, and it is visible to the naked eye. This band is formed by the combined light from all the stars in our galaxy.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "No dark-sky or moon guidance."
+ },
+ {
+  "item": "cosmology-12|ft_rag",
+  "config": "model + reference notes",
+  "question": "what's the actual difference between dark matter and dark energy? they sound like the same thing",
+  "type": "explanatory",
+  "reference_answer": "They are different things that share the word 'dark' only because we cannot see either. Dark matter behaves like invisible mass: it clumps and pulls gravitationally, holding galaxies and galaxy clusters together and helping cosmic structure form, and it makes up about 27% of the universe's total energy content. Dark energy is spread smoothly through space and causes the expansion of the universe to accelerate, acting like a kind of repulsion on the largest scales; it makes up about 68%, leaving only about 5% for ordinary matter.",
+  "key_facts": [
+   "Dark matter is unseen matter that attracts gravitationally, clumping around galaxies and clusters and holding them together",
+   "Dark energy is a smooth component of the universe that drives the accelerating expansion of the universe"
+  ],
+  "answer": "Dark matter interacts only through gravity, while dark energy is a smooth component that makes up the difference between the observed matter density and the critical density. The 2dF Galaxy Redshift Survey provided strong evidence in 2001 that the matter density is around 30% of critical, which supports the idea that dark energy fills the gap. This distinction helps explain why the universe's expansion is accelerating despite the presence of matter.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Dark energy right; dark matter's clumping role not described.",
+  "reference_notes_given_to_model": "[Baryon acoustic oscillations] Imagine an overdense region of the primordial plasma.  While this region of overdensity gravitationally attracts matter towards it, the heat of photon-matter interactions creates a large amount of outward pressure.  These counteracting forces of gravity and pressure created oscillations, comparable to sound waves created in air by pressure differences. This overdense region contains dark matter, baryons and photons.  The pressure results in spherical sound waves of both baryons and photons moving with a speed slightly over half the speed of light outwards from the overdensity.  The dark matter interacts only gravitationally, and so it stays at the center of the sound wave, the origin of the overdensity.  Before decoupling, the photons and baryons moved outwards together.  After decoupling, the photons were no longer interacting with the baryonic matter and they diffused away.  That relieved the pressure on the system, leaving behind shells of baryonic matter.  Out of all those shells, representing different sound waves wavelengths, the resonant shell corresponds to the first one as it is that shell that travels the same distance for all overdensities before decoupling. This radius is often referred to as the sound horizon.\n\n[Dark energy] Then in 2001, the 2dF Galaxy Redshift Survey gave strong evidence that the matter density is around 30% of critical. The large difference between these two supports a smooth component of dark energy making up the difference. Much more precise measurements from WMAP in 2003–2010 have continued to support the standard model and give more accurate measurements of the key parameters. The term \"dark energy\" was coined by cosmologist Michael S. Turner in 1998 for a paper written with Saul Perlmutter and Martin White."
+ },
+ {
+  "item": "cosmology-12|ft",
+  "config": "model only",
+  "question": "what's the actual difference between dark matter and dark energy? they sound like the same thing",
+  "type": "explanatory",
+  "reference_answer": "They are different things that share the word 'dark' only because we cannot see either. Dark matter behaves like invisible mass: it clumps and pulls gravitationally, holding galaxies and galaxy clusters together and helping cosmic structure form, and it makes up about 27% of the universe's total energy content. Dark energy is spread smoothly through space and causes the expansion of the universe to accelerate, acting like a kind of repulsion on the largest scales; it makes up about 68%, leaving only about 5% for ordinary matter.",
+  "key_facts": [
+   "Dark matter is unseen matter that attracts gravitationally, clumping around galaxies and clusters and holding them together",
+   "Dark energy is a smooth component of the universe that drives the accelerating expansion of the universe"
+  ],
+  "answer": "Dark matter and dark energy are actually different types of unknown energy that make up the universe. While dark matter is thought to be the dominant component of the universe, dark energy is believed to be the dominant component of the universe. Both are mysterious because we don't know what they are or how they work.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Calls both dominant unknown energy; no real distinction."
+ },
+ {
+  "item": "cosmology-13|ft",
+  "config": "model only",
+  "question": "If we're stuck inside the Milky Way, how do astronomers know what shape it is? Nobody has flown outside to take a picture.",
+  "type": "explanatory",
+  "reference_answer": "They piece it together from the inside. The Milky Way appears as a band across the sky because we sit within a flat disk and see it edge-on; radio telescopes map the 21-cm emission of hydrogen gas and emission from molecular clouds, which, combined with the galaxy's rotation, traces the spiral arms; infrared surveys (such as COBE, 2MASS and Spitzer) see through the dust and revealed a central bar; and precise distances and motions of stars from missions like Gaia, plus parallaxes of masers in star-forming regions, build up a 3D map. Comparing all this with other galaxies shows the Milky Way is a barred spiral roughly 100,000 light-years across, with the Sun about 26,000 light-years from the center; the familiar face-on 'photos' of our galaxy are artists' impressions.",
+  "key_facts": [
+   "The Milky Way is a barred spiral galaxy (a flat disk with spiral arms and a central bar)",
+   "Its structure is inferred from inside by mapping stars and gas, e.g., radio observations of hydrogen (21-cm line), infrared surveys that see through dust, and stellar distances and motions such as from Gaia, along with the band across the sky showing we are inside a disk"
+  ],
+  "answer": "We know the shape because we can see the Milky Way from Earth. This view allows us to determine its overall form without needing to fly outside.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "No method or shape given."
+ },
+ {
+  "item": "cosmology-14|ft_rag",
+  "config": "model + reference notes",
+  "question": "If the universe is expanding, how come Andromeda is moving towards us instead of away?",
+  "type": "explanatory",
+  "reference_answer": "Cosmic expansion only wins on very large scales, between galaxies and groups that are not bound together by gravity. The Milky Way, Andromeda and dozens of smaller galaxies make up the Local Group, which is held together by its own gravity and does not expand; within it, the Milky Way and Andromeda pull on each other and are falling together at about 110 km/s. Beyond the Local Group, galaxies on average do recede from us, faster the farther away they are.",
+  "key_facts": [
+   "Expansion only dominates on large scales between unbound systems; gravitationally bound systems like the Local Group (the Milky Way, Andromeda and dozens of smaller galaxies) do not expand",
+   "The mutual gravitational attraction of the Milky Way and Andromeda overrides the expansion, so they are approaching each other"
+  ],
+  "answer": "The Andromeda Galaxy is moving toward our own Milky Way galaxy within the Local Group. This motion causes its light to undergo a blueshift when observed from Earth. This is a key example of how relative motion affects the wavelength of light.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Mentions blueshift but never explains why expansion does not apply.",
+  "reference_notes_given_to_model": "[Shapley Supercluster] The Shapley Supercluster or Shapley Concentration (SCl 124) is one of the largest concentrations of galaxies in the observable universe that forms a bound, gravitationally interacting unit, thereby pulling itself together instead of expanding with the universe. It appears as a striking overdensity in the distribution of galaxies in the constellation of Centaurus. Its center is located roughly 650 million light-years away (z=0.046). Latest observations suggest Shapley Concentration may contain the Laniakea Supercluster (which in turn contains the Local Group, including the Milky Way) along with a few other nearby superclusters that are moving towards the structure.\n\n[Redshift] Doppler blueshift is caused by movement of a source towards the observer. The term applies to any decrease in wavelength and increase in frequency caused by relative motion, even outside the visible spectrum. Only objects moving at near-relativistic speeds toward the observer are noticeably bluer to the naked eye, but the wavelength of any reflected or emitted photon or other particle is shortened in the direction of travel. Doppler blueshift is used in astronomy to determine relative motion: The Andromeda Galaxy is moving toward our own Milky Way galaxy within the Local Group; thus, when observed from Earth, its light is undergoing a blueshift. Components of a binary star system will be blueshifted when moving towards Earth When observing spiral galaxies, the side spinning toward us will have a slight blueshift relative to the side spinning away from us (see Tully–Fisher relation). Blazars are known to propel relativistic jets toward us, emitting synchrotron radiation and bremsstrahlung that appears blueshifted. Nearby stars such as Barnard's Star are moving toward us, resulting in a very small blueshift."
+ },
+ {
+  "item": "cosmology-14|ft",
+  "config": "model only",
+  "question": "If the universe is expanding, how come Andromeda is moving towards us instead of away?",
+  "type": "explanatory",
+  "reference_answer": "Cosmic expansion only wins on very large scales, between galaxies and groups that are not bound together by gravity. The Milky Way, Andromeda and dozens of smaller galaxies make up the Local Group, which is held together by its own gravity and does not expand; within it, the Milky Way and Andromeda pull on each other and are falling together at about 110 km/s. Beyond the Local Group, galaxies on average do recede from us, faster the farther away they are.",
+  "key_facts": [
+   "Expansion only dominates on large scales between unbound systems; gravitationally bound systems like the Local Group (the Milky Way, Andromeda and dozens of smaller galaxies) do not expand",
+   "The mutual gravitational attraction of the Milky Way and Andromeda overrides the expansion, so they are approaching each other"
+  ],
+  "answer": "The universe is expanding, but the Andromeda Galaxy is actually a local group that is moving towards us. This motion is driven by the gravitational attraction between the galaxies in the group, which overcomes the expansion of space. Therefore, despite the overall expansion of the universe, the Andromeda Galaxy is approaching our galaxy.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Gravity explanation right but calls Andromeda a local group."
+ },
+ {
+  "item": "cosmology-15|ft_rag",
+  "config": "model + reference notes",
+  "question": "what is a quasar? is it the same thing as a pulsar",
+  "type": "factual",
+  "reference_answer": "A quasar is an extremely luminous active galactic nucleus: the core of a galaxy where gas spiraling into a supermassive black hole of millions to billions of solar masses forms a blazing-hot accretion disk, often with jets, that can outshine the entire host galaxy. The light comes from this disk and surrounding gas outside the event horizon, and because most quasars are billions of light-years away, we see them as they were when the universe was younger. A pulsar is something completely different: a rapidly spinning neutron star, the collapsed core of a single massive star, usually within our own galaxy, whose beams sweep past us like a lighthouse.",
+  "key_facts": [
+   "A quasar is an extremely luminous active galactic nucleus: the bright core of a distant galaxy, powered by gas falling into (accreting onto) a supermassive black hole",
+   "It is not a pulsar: a pulsar is a rapidly spinning neutron star (a stellar remnant)"
+  ],
+  "answer": "A quasar is a very distant, active galaxy that emits a lot of electromagnetic radiation, whereas a pulsar is a neutron star. They are distinct objects with different physical origins and characteristics.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Omits supermassive black hole accretion powering quasar.",
+  "reference_notes_given_to_model": "[Pulsar] A pulsar (pulsating star, on the model of quasar) is a highly magnetized rotating neutron star that emits beams of electromagnetic radiation out of its magnetic poles. This radiation can be observed only when a beam of emission is pointing toward Earth (similar to the way a lighthouse can be seen only when the light is pointed in the direction of an observer), and is responsible for the pulsed appearance of emission. Neutron stars are very dense and have short, regular rotational periods. This produces a very precise interval between pulses that ranges from milliseconds to seconds for an individual pulsar. Pulsars are one of the candidates for the source of ultra-high-energy cosmic rays (see also centrifugal mechanism of acceleration). Pulsars' highly regular pulses make them very useful tools for astronomers. For example, observations of a pulsar in a binary neutron star system were used to indirectly confirm the existence of gravitational radiation. The first extrasolar planets were discovered in 1992 around a pulsar, specifically PSR B1257+12. In 1983, certain types of pulsars were detected that, at that time, exceeded the accuracy of atomic clocks in keeping time.\n\n[Quasar] When two quasars appear to be very close to each other as seen from Earth (separated by a few arcseconds or less), they are commonly referred to as a \"double quasar\". If a visual pair are shown to be also close together in space (i.e. observed to have similar redshifts), they are termed a \"quasar pair\", or as a \"binary quasar\" or \"dual quasar\" if they are close enough that their host galaxies are likely to be physically interacting. As quasars are overall rare objects in the universe, the probability of three or more separate quasars being found near the same physical location is very low, and determining whether the system is closely separated physically requires significant observational effort, which most quasar-like sources never receive; as a result, not many physical multiple quasars are known. Physical multiple quasars can be important mechanisms to study galactic interactions and evolution, especially in the early universe, such as when star formation and galactic activity were highest (redshift z=2)."
+ },
+ {
+  "item": "cosmology-15|ft",
+  "config": "model only",
+  "question": "what is a quasar? is it the same thing as a pulsar",
+  "type": "factual",
+  "reference_answer": "A quasar is an extremely luminous active galactic nucleus: the core of a galaxy where gas spiraling into a supermassive black hole of millions to billions of solar masses forms a blazing-hot accretion disk, often with jets, that can outshine the entire host galaxy. The light comes from this disk and surrounding gas outside the event horizon, and because most quasars are billions of light-years away, we see them as they were when the universe was younger. A pulsar is something completely different: a rapidly spinning neutron star, the collapsed core of a single massive star, usually within our own galaxy, whose beams sweep past us like a lighthouse.",
+  "key_facts": [
+   "A quasar is an extremely luminous active galactic nucleus: the bright core of a distant galaxy, powered by gas falling into (accreting onto) a supermassive black hole",
+   "It is not a pulsar: a pulsar is a rapidly spinning neutron star (a stellar remnant)"
+  ],
+  "answer": "A quasar is a very luminous, active galaxy that contains a supermassive black hole at its center. While both are active galactic objects, they are not the same thing. A pulsar is a type of neutron star, whereas a quasar is a galaxy with a black hole.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Mostly right but wrongly calls both active galactic objects."
+ },
+ {
+  "item": "cosmology-16|ft",
+  "config": "model only",
+  "question": "Is it possible to see a quasar with a backyard telescope? If so which one should I try for?",
+  "type": "practical",
+  "reference_answer": "Yes. The brightest quasar in the sky, 3C 273 in Virgo, shines at about magnitude 12.9 (it varies a little), so a telescope of roughly 6-8 inches (150-200 mm) aperture under reasonably dark skies can show it, and it is easy to record in a short camera exposure. It looks just like a faint star, so use a detailed finder chart to pick out the right point of light; the thrill is that its light set out about 2 billion years ago (it is often described as roughly 2-2.5 billion light-years away, depending on the distance measure used).",
+  "key_facts": [
+   "Yes: the brightest quasar, 3C 273 in Virgo, at about magnitude 12.9 (12-13.5 acceptable), is within reach of a moderate amateur telescope (roughly 6-8 inches/150-200 mm or larger) or a camera",
+   "It appears as a faint, star-like point rather than a galaxy-like object"
+  ],
+  "answer": "Yes, you can see a quasar with a backyard telescope. The object 3C 273 is a prime example of a quasar that is visible to the naked eye. This means that even without a large professional telescope, you might be able to spot it in the night sky.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims 3C 273 visible to naked eye."
+ },
+ {
+  "item": "cosmology-16|ft_rag",
+  "config": "model + reference notes",
+  "question": "Is it possible to see a quasar with a backyard telescope? If so which one should I try for?",
+  "type": "practical",
+  "reference_answer": "Yes. The brightest quasar in the sky, 3C 273 in Virgo, shines at about magnitude 12.9 (it varies a little), so a telescope of roughly 6-8 inches (150-200 mm) aperture under reasonably dark skies can show it, and it is easy to record in a short camera exposure. It looks just like a faint star, so use a detailed finder chart to pick out the right point of light; the thrill is that its light set out about 2 billion years ago (it is often described as roughly 2-2.5 billion light-years away, depending on the distance measure used).",
+  "key_facts": [
+   "Yes: the brightest quasar, 3C 273 in Virgo, at about magnitude 12.9 (12-13.5 acceptable), is within reach of a moderate amateur telescope (roughly 6-8 inches/150-200 mm or larger) or a camera",
+   "It appears as a faint, star-like point rather than a galaxy-like object"
+  ],
+  "answer": "Yes, you can use a backyard telescope to search for extraterrestrial life. The Breakthrough Initiatives contracted the services of the 100-metre Robert C. Byrd Green Bank Telescope in West Virginia and the 64-metre Parkes Telescope in New South Wales. These large telescopes are part of the effort to expand search efforts for extraterrestrial life.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Off-topic answer about SETI telescopes.",
+  "reference_notes_given_to_model": "[Dark galaxy] HE0450-2958 is a quasar at redshift z=0.285. Hubble Space Telescope images showed that the quasar is located at the edge of a large cloud of gas, but no host galaxy was detected for the quasar. The authors of the Hubble study suggested that one possible scenario was that the quasar is located in a dark galaxy. However, subsequent analysis by other groups found no evidence that the host galaxy is anomalously dark, and demonstrated that a normal host galaxy is probably present, so the observations do not support the dark galaxy interpretation.\n\n[Extraterrestrial life] As for the possible risks, theoretical physicist Stephen Hawking warned in 2010 that humans should not try to contact alien life forms. He warned that aliens might pillage Earth for resources. \"If aliens visit us, the outcome would be much as when Columbus landed in America, which didn't turn out well for the Native Americans\", he said. Jared Diamond had earlier expressed similar concerns. On 20 July 2015, Hawking and Russian billionaire Yuri Milner, along with the SETI Institute, announced a well-funded effort, called the Breakthrough Initiatives, to expand efforts to search for extraterrestrial life. The group contracted the services of the 100-metre Robert C. Byrd Green Bank Telescope in West Virginia in the United States and the 64-metre Parkes Telescope in New South Wales, Australia. On 13 February 2015, scientists (including Geoffrey Marcy, Seth Shostak, Frank Drake and David Brin) at a convention of the American Association for the Advancement of Science, discussed Active SETI and whether transmitting a message to possible intelligent extraterrestrials in the Cosmos was a good idea; one result was a statement, signed by many, that a \"worldwide scientific, political and humanitarian discussion must occur before any message is sent\"."
+ },
+ {
+  "item": "cosmology-17|ft_rag",
+  "config": "model + reference notes",
+  "question": "What was the first black hole ever photographed, and what are we really looking at in that picture?",
+  "type": "factual",
+  "reference_answer": "The first was M87*, the supermassive black hole at the center of the giant elliptical galaxy Messier 87, about 55 million light-years away and roughly 6.5 billion times the Sun's mass; the Event Horizon Telescope, a planet-wide network of radio telescopes, released the image in April 2019 from data taken in 2017. The picture does not show the black hole itself, which emits no light: it shows a ring of radio emission (at about 1.3 mm wavelength) from extremely hot gas swirling around it, with the light bent by the black hole's gravity, surrounding a dark central 'shadow' about two and a half times wider than the event horizon. In 2022 the EHT followed up with an image of Sagittarius A*, the black hole at the Milky Way's center.",
+  "key_facts": [
+   "M87*, the supermassive black hole in the galaxy Messier 87, imaged by the Event Horizon Telescope (a global network of radio telescopes) and released in 2019",
+   "The image shows a glowing ring of light from hot gas around the black hole, bent by its gravity, surrounding a dark shadow; it is not a picture of the black hole itself, which emits no light"
+  ],
+  "answer": "The first black hole ever photographed was Sagittarius A*, which is located at the center of the Milky Way. Although it is a supermassive object, recent simulations and imaging have ruled out the possibility that it is a boson star. Instead, the image shows a black hole with a specific shadow that matches predictions for a spinning Kerr black hole.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says first image was Sagittarius A*.",
+  "reference_notes_given_to_model": "[Event Horizon Telescope] The image provided a test for Albert Einstein's general theory of relativity under extreme conditions. Studies have previously tested general relativity by looking at the motions of stars and gas clouds near the edge of a black hole. However, an image of a black hole brings observations even closer to the event horizon. Relativity predicts a dark shadow-like region, caused by gravitational bending and capture of light, which matches the observed image. The published paper states: \"Overall, the observed image is consistent with expectations for the shadow of a spinning Kerr black hole as predicted by general relativity.\" Paul T. P. Ho, EHT Board member, said: \"Once we were sure we had imaged the shadow, we could compare our observations to extensive computer models that include the physics of warped space, superheated matter, and strong magnetic fields. Many of the features of the observed image match our theoretical understanding surprisingly well.\"\n\n[Exotic star] There is no significant evidence that such stars exist. However, it may become possible to detect them by the gravitational radiation emitted by a pair of co-orbiting boson stars. GW190521, thought to be the most energetic black hole merger ever recorded, may be the head-on collision of two boson stars. In addition, gravitational wave signals from compact binary boson star mergers can be degenerate with those from black hole mergers, suggesting that some gravitational wave observations interpreted as originating in a black hole binary could really originate in a boson star binary. The invisible companion to a Sun-like star identified by Gaia mission could be a black hole or either a boson star or an exotic star of other types. Boson stars may have formed through gravitational collapse during the primordial stages of the Big Bang. At least in theory, a supermassive boson star could exist at the core of a galaxy, resulting in effects similar to a supermassive black hole. However, more recent general-relativistic magnetohydrodynamic simulations, combined with imaging performed by the Event Horizon Telescope, is believed to have largely ruled out the possibility that Sagittarius A*, the supermassive object at the center of the Milky Way, could be a boson star. Bound states in cosmological bosonic fields have also been proposed as an alternative to dark matter."
+ },
+ {
+  "item": "cosmology-17|ft",
+  "config": "model only",
+  "question": "What was the first black hole ever photographed, and what are we really looking at in that picture?",
+  "type": "factual",
+  "reference_answer": "The first was M87*, the supermassive black hole at the center of the giant elliptical galaxy Messier 87, about 55 million light-years away and roughly 6.5 billion times the Sun's mass; the Event Horizon Telescope, a planet-wide network of radio telescopes, released the image in April 2019 from data taken in 2017. The picture does not show the black hole itself, which emits no light: it shows a ring of radio emission (at about 1.3 mm wavelength) from extremely hot gas swirling around it, with the light bent by the black hole's gravity, surrounding a dark central 'shadow' about two and a half times wider than the event horizon. In 2022 the EHT followed up with an image of Sagittarius A*, the black hole at the Milky Way's center.",
+  "key_facts": [
+   "M87*, the supermassive black hole in the galaxy Messier 87, imaged by the Event Horizon Telescope (a global network of radio telescopes) and released in 2019",
+   "The image shows a glowing ring of light from hot gas around the black hole, bent by its gravity, surrounding a dark shadow; it is not a picture of the black hole itself, which emits no light"
+  ],
+  "answer": "The first black hole ever photographed was Cygnus X-1, which was discovered in 1974. In that image, we are actually seeing the accretion disk around the black hole, not the black hole itself. This discovery was made by the team led by Robert C. Kennicott at the University of Hawaii.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Names Cygnus X-1 and invented researcher."
+ },
+ {
+  "item": "cosmology-18|ft_rag",
+  "config": "model + reference notes",
+  "question": "Gravity pulls everything together, so the expansion of the universe must be slowing down over time, right? How would anyone even measure that?",
+  "type": "false_premise",
+  "reference_answer": "Surprisingly, no: the expansion is speeding up. In 1998 two teams (the Supernova Cosmology Project and the High-Z Supernova Search Team) measured distant Type Ia supernovae, which serve as standard candles, and found them fainter, and therefore farther away, than expected in a decelerating universe; comparing their distances with their redshifts showed that the expansion slowed early on but has been accelerating for roughly the last 5-6 billion years. The cause, dubbed dark energy, is not understood, and the discovery earned Saul Perlmutter, Brian Schmidt and Adam Riess the 2011 Nobel Prize in Physics.",
+  "key_facts": [
+   "No: the expansion is currently accelerating (after decelerating earlier in cosmic history), an effect attributed to dark energy",
+   "This was discovered in 1998 by measuring distant Type Ia supernovae (standard candles), which were fainter and farther away than expected for a slowing expansion"
+  ],
+  "answer": "Gravity pulls everything together, so the expansion of the universe must be slowing down over time. However, the expansion of space actually starts to slowly accelerate outward from about 9.8 billion years of cosmic time. This acceleration is a key difference from what gravity would do on its own.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Acceleration noted; no dark energy or supernova measurement.",
+  "reference_notes_given_to_model": "[Chronology of the universe] Dark energy is believed to act like a cosmological constant—a scalar field that exists throughout space. Unlike gravity, the effects of such a field do not diminish (or only diminish slowly) as the universe grows. While matter and gravity have a greater effect initially, their effect quickly diminishes as the universe continues to expand. Objects in the universe, which are initially seen to be moving apart as the universe expands, continue to move apart, but their outward motion gradually slows down. This slowing effect becomes smaller as the universe becomes more spread out. Eventually, the outward and repulsive effect of dark energy begins to dominate over the inward pull of gravity. Instead of slowing down and perhaps beginning to move inward under the influence of gravity, from about 9.8 billion years of cosmic time, the expansion of space starts to slowly accelerate outward at a gradually increasing rate.\n\n[Ultimate fate of the universe] If Ω<1, the geometry of space is open, i.e., negatively curved like the surface of a saddle. The angles of a triangle sum to less than 180 degrees, and lines that do not meet are never equidistant; they have a point of least distance and otherwise grow apart. The geometry of such a universe is hyperbolic. Even without dark energy, a negatively curved universe expands forever, with gravity negligibly slowing the rate of expansion. With dark energy, the expansion not only continues but accelerates. The ultimate fate of an open universe with dark energy is either universal heat death or a \"Big Rip\" where the acceleration caused by dark energy eventually becomes so strong that it completely overwhelms the effects of the gravitational, electromagnetic and strong binding forces. Conversely, a negative cosmological constant, which would correspond to a negative energy density and positive pressure, would cause even an open universe to re-collapse to a big crunch."
+ },
+ {
+  "item": "cosmology-18|ft",
+  "config": "model only",
+  "question": "Gravity pulls everything together, so the expansion of the universe must be slowing down over time, right? How would anyone even measure that?",
+  "type": "false_premise",
+  "reference_answer": "Surprisingly, no: the expansion is speeding up. In 1998 two teams (the Supernova Cosmology Project and the High-Z Supernova Search Team) measured distant Type Ia supernovae, which serve as standard candles, and found them fainter, and therefore farther away, than expected in a decelerating universe; comparing their distances with their redshifts showed that the expansion slowed early on but has been accelerating for roughly the last 5-6 billion years. The cause, dubbed dark energy, is not understood, and the discovery earned Saul Perlmutter, Brian Schmidt and Adam Riess the 2011 Nobel Prize in Physics.",
+  "key_facts": [
+   "No: the expansion is currently accelerating (after decelerating earlier in cosmic history), an effect attributed to dark energy",
+   "This was discovered in 1998 by measuring distant Type Ia supernovae (standard candles), which were fainter and farther away than expected for a slowing expansion"
+  ],
+  "answer": "To measure the slowing down, astronomers look at the redshift of distant galaxies. They observe that the farther away a galaxy is, the faster it is moving away from us. This relationship helps them calculate the rate at which the universe is expanding.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Goes along with slowing-down premise."
+ },
+ {
+  "item": "cosmology-19|ft_rag",
+  "config": "model + reference notes",
+  "question": "How do I work out how fast a galaxy is moving away from us if I know its distance? Say it's 100 megaparsecs away.",
+  "type": "practical",
+  "reference_answer": "Use the Hubble-Lemaitre law, v = H0 x d, where the Hubble constant H0 is about 70 km/s per megaparsec (measurements range from about 67 to 73). For a galaxy 100 Mpc away (about 326 million light-years) that gives v = 70 x 100 = about 7,000 km/s, or roughly 6,700-7,300 km/s depending on which value of H0 you use. This works well at moderate distances: for very nearby galaxies their own 'peculiar' motions of a few hundred km/s can swamp the expansion, and for very distant galaxies you need a full cosmological model rather than this simple linear law.",
+  "key_facts": [
+   "Use the Hubble-Lemaitre law: recession velocity = H0 x distance, with H0 of about 70 km/s per megaparsec (67-74 acceptable)",
+   "For 100 Mpc this gives about 7,000 km/s (6,700-7,400 km/s acceptable)"
+  ],
+  "answer": "You can estimate the speed by using the proportional relationship between distance and speed, which is known as redshift. If a galaxy is 100 megaparsecs away, it is moving away at a speed of 1000 km/s. This relationship is the primary means we have for estimating the distances of quasars and distant galaxies where individual distance indicators cannot be seen.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Gives 1000 km/s for 100 Mpc.",
+  "reference_notes_given_to_model": "[Stellar kinematics] Hypervelocity stars (designated as HVS or HV in stellar catalogues) have substantially higher velocities than the rest of the stellar population of a galaxy. Some of these stars may even exceed the escape velocity of the galaxy. In the Milky Way, stars usually have velocities on the order of 100 km/s, whereas hypervelocity stars typically have velocities on the order of 1000 km/s. Most of these fast-moving stars are thought to be produced near the center of the Milky Way, where there is a larger population of these objects than further out. One of the fastest known stars in our Galaxy is the O-class sub-dwarf US 708, which is moving away from the Milky Way with a total velocity of around 1200 km/s.\n\n[Cosmic distance ladder] The observational result of Hubble's law, the proportional relationship between distance and the speed with which a galaxy is moving away from us, usually referred to as redshift, is a product of the cosmic distance ladder. Edwin Hubble observed that fainter galaxies are more redshifted. Finding the value of the Hubble constant was the result of decades of work by many astronomers, both in amassing the measurements of galaxy redshifts and in calibrating the steps of the distance ladder. Hubble's law is the primary means we have for estimating the distances of quasars and distant galaxies in which individual distance indicators cannot be seen."
+ },
+ {
+  "item": "cosmology-20|ft_rag",
+  "config": "model + reference notes",
+  "question": "Why is the cosmic microwave background only about 2.7 K when the early universe was insanely hot?",
+  "type": "explanatory",
+  "reference_answer": "The CMB was released about 380,000 years after the Big Bang, when the universe had already cooled to roughly 3,000 K, cool enough for electrons and nuclei to form neutral atoms so that light could travel freely. Since then the universe has expanded by a factor of about 1,100 (redshift z of about 1,100), stretching the radiation's wavelengths by the same factor; the temperature of blackbody radiation drops in proportion, from about 3,000 K to today's 2.725 K, shifting it from near-infrared and visible light into microwaves. Nothing absorbed its energy: the stretching of space alone cooled it, and its spectrum is still an almost perfect blackbody.",
+  "key_facts": [
+   "The CMB was emitted at recombination, about 380,000 years after the Big Bang, when the universe was about 3,000 K (2,500-4,000 K acceptable)",
+   "Since then cosmic expansion (by a factor of about 1,100; redshift z of about 1,100) has stretched its wavelengths and lowered its temperature proportionally to the ~2.7 K seen today"
+  ],
+  "answer": "The cosmic microwave background radiation is a remnant of the Big Bang, which was an insanely hot event. Over time, the universe has cooled down to its current temperature of 2.73 K. This cooling process is what allows us to observe the faint background radiation today.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "No recombination epoch or expansion redshift mechanism.",
+  "reference_notes_given_to_model": "[Cosmic Background Explorer] The DMR was able to spend four years mapping the detectable anisotropy of cosmic background radiation as it was the only instrument not dependent on the dewar's supply of helium to keep it cooled. This operation was able to create full sky maps of the CMB by subtracting out galactic emissions and dipole at various frequencies. The cosmic microwave background fluctuations are extremely faint, only one part in 100,000 compared to the 2.73 K average temperature of the radiation field. The cosmic microwave background radiation is a remnant of the Big Bang and the fluctuations are the imprint of density contrast in the early universe. The density ripples are believed to have produced structure formation as observed in the universe today: clusters of galaxies and vast regions devoid of galaxies.\n\n[Discovery of cosmic microwave background radiation] The discovery of cosmic microwave background radiation constitutes a major development in modern physical cosmology. In 1964, American physicist Arno Allan Penzias and radio-astronomer Robert Woodrow Wilson discovered the cosmic microwave background (CMB), estimating its temperature as 3.5 K, as they experimented with the Holmdel Horn Antenna. The new measurements were accepted as important evidence for a hot early Universe (Big Bang theory) and as evidence against the rival steady state theory as theoretical work around 1950 showed the need for a CMB for consistency with the simplest relativistic universe models. In 1978, Penzias and Wilson were awarded the Nobel Prize for Physics for their joint measurement. There had been a prior measurement of the cosmic background radiation (CMB) by Andrew McKellar in 1941 at an effective temperature of 2.3 K using CN stellar absorption lines observed by W. S. Adams. Although no reference to the CMB is made by McKellar, it was not until much later after the Penzias and Wilson measurements, that the significance of this earlier measurement was understood."
+ },
+ {
+  "item": "cosmology-20|ft",
+  "config": "model only",
+  "question": "Why is the cosmic microwave background only about 2.7 K when the early universe was insanely hot?",
+  "type": "explanatory",
+  "reference_answer": "The CMB was released about 380,000 years after the Big Bang, when the universe had already cooled to roughly 3,000 K, cool enough for electrons and nuclei to form neutral atoms so that light could travel freely. Since then the universe has expanded by a factor of about 1,100 (redshift z of about 1,100), stretching the radiation's wavelengths by the same factor; the temperature of blackbody radiation drops in proportion, from about 3,000 K to today's 2.725 K, shifting it from near-infrared and visible light into microwaves. Nothing absorbed its energy: the stretching of space alone cooled it, and its spectrum is still an almost perfect blackbody.",
+  "key_facts": [
+   "The CMB was emitted at recombination, about 380,000 years after the Big Bang, when the universe was about 3,000 K (2,500-4,000 K acceptable)",
+   "Since then cosmic expansion (by a factor of about 1,100; redshift z of about 1,100) has stretched its wavelengths and lowered its temperature proportionally to the ~2.7 K seen today"
+  ],
+  "answer": "The radiation cooled down to 2.7 K because it has been traveling through space for 13.8 billion years. During this time, the universe expanded, which caused the radiation to cool down to its current temperature. This cooling process is a direct result of the universe's expansion over billions of years.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Expansion cooling right; omits recombination at 3,000 K."
+ },
+ {
+  "item": "cosmology-21|ft",
+  "config": "model only",
+  "question": "Where did all the hydrogen and helium in the universe come from? Were they made inside stars like the heavier elements?",
+  "type": "factual",
+  "reference_answer": "Mostly they were made in the Big Bang, not in stars. Protons (hydrogen nuclei) emerged from the hot early universe within its first second, and during Big Bang nucleosynthesis, in roughly the first 3 to 20 minutes, protons and neutrons fused to make helium-4 (about 25% of ordinary matter by mass) plus traces of deuterium, helium-3 and lithium-7. The universe then became too cool and diffuse to fuse heavier elements, so almost everything heavier than lithium was made later in stars and stellar explosions; stars have since added only a small amount of extra helium.",
+  "key_facts": [
+   "Hydrogen and most of the helium were made in the Big Bang, not in stars; the helium formed through Big Bang nucleosynthesis in the first few minutes (roughly the first 3-20 minutes; 'first few minutes' is sufficient)",
+   "Elements heavier than lithium (e.g., carbon, oxygen, iron) were made later in stars and stellar explosions, not in the Big Bang (the Big Bang mix of about 75% hydrogen and 25% helium by mass is welcome but not required)"
+  ],
+  "answer": "All the hydrogen and helium in the universe were formed in the early universe. They were not created inside stars, which only produce heavier elements.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Early universe origin right; no nucleosynthesis timing or examples."
+ },
+ {
+  "item": "cosmology-21|ft_rag",
+  "config": "model + reference notes",
+  "question": "Where did all the hydrogen and helium in the universe come from? Were they made inside stars like the heavier elements?",
+  "type": "factual",
+  "reference_answer": "Mostly they were made in the Big Bang, not in stars. Protons (hydrogen nuclei) emerged from the hot early universe within its first second, and during Big Bang nucleosynthesis, in roughly the first 3 to 20 minutes, protons and neutrons fused to make helium-4 (about 25% of ordinary matter by mass) plus traces of deuterium, helium-3 and lithium-7. The universe then became too cool and diffuse to fuse heavier elements, so almost everything heavier than lithium was made later in stars and stellar explosions; stars have since added only a small amount of extra helium.",
+  "key_facts": [
+   "Hydrogen and most of the helium were made in the Big Bang, not in stars; the helium formed through Big Bang nucleosynthesis in the first few minutes (roughly the first 3-20 minutes; 'first few minutes' is sufficient)",
+   "Elements heavier than lithium (e.g., carbon, oxygen, iron) were made later in stars and stellar explosions, not in the Big Bang (the Big Bang mix of about 75% hydrogen and 25% helium by mass is welcome but not required)"
+  ],
+  "answer": "No, the majority of hydrogen and helium in the universe were formed during the Big Bang, not inside stars. While stars are responsible for creating heavier elements through stellar nucleosynthesis, the initial light elements like hydrogen and helium were created in the early universe.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Big Bang origin right; omits first few minutes timing.",
+  "reference_notes_given_to_model": "[Metallicity] In astronomy, metallicity is the abundance of elements present in an object that are heavier than hydrogen and helium. Most of the normal currently detectable (i.e. non-dark) matter in the universe is either hydrogen or helium, and astronomers use the word metals as convenient shorthand for all elements except hydrogen and helium. This word-use is distinct from the conventional chemical or physical definition of a metal as an electrically conducting element. Stars and nebulae with relatively high abundances of heavier elements are called metal-rich in discussions of metallicity, even though many of those elements are called nonmetals in chemistry. The presence of heavier elements is the result of stellar nucleosynthesis. The majority of elements that are heavier than hydrogen and helium in the Universe are formed in the cores of stars as they evolve. Over time, stellar winds and supernovae deposit those heavier metals into the surrounding environment, which enriches the interstellar medium and provides material for the birth of new stars. Older generations of stars formed in a metal-poor early stage of the Universe, so it follows that they have lower metallicities than younger generations of stars which formed in a more metal-rich Universe.\n\n[Chronology of the universe] These Population III stars are also responsible for turning the few light elements that were formed in the Big Bang (hydrogen, helium and small amounts of lithium) into many heavier elements. They can be huge as well as perhaps small—and non-metallic (no elements except hydrogen and helium). The larger stars have very short lifetimes compared to most Main Sequence stars seen today, so they commonly finish burning their hydrogen fuel and explode as supernovae after mere millions of years, seeding the universe with heavier elements over repeated generations. They mark the start of the Stelliferous Era. As yet, no Population III stars have been found, so the understanding of them is based on computational models of their formation and evolution. Fortunately, observations of the cosmic microwave background radiation can be used to date when star formation began in earnest. Analysis of such observations made by the Planck microwave space telescope in 2016 concluded that the first generation of stars may have formed from around 300 million years after inflation."
+ },
+ {
+  "item": "cosmology-22|ft_rag",
+  "config": "model + reference notes",
+  "question": "if the universe is only 13.8 billion years old how can the observable universe be 93 billion light years across?? doesn't that mean something went faster than light",
+  "type": "false_premise",
+  "reference_answer": "Nothing broke the speed of light. The light now reaching us from the most distant regions has traveled for about 13.8 billion years, but space kept expanding while it was in transit, so the matter that emitted it is now about 46 billion light-years away, giving an observable universe roughly 93 billion light-years across. Galaxies are not racing through space faster than light; space itself is stretching, and relativity's speed limit applies only to motion through space locally, so very distant galaxies can have recession speeds greater than the speed of light without violating it.",
+  "key_facts": [
+   "The observable universe's radius is about 46 billion light-years (45-47 billion acceptable) because space expanded while the light was traveling for about 13.8 billion years",
+   "Nothing moves through space faster than light; relativity's speed limit applies locally, and distant galaxies' recession speeds can exceed the speed of light because space itself expands"
+  ],
+  "answer": "The observable universe is currently about 46 billion light years in all directions from Earth, which is significantly larger than the 13 billion light-years distance of the gamma ray burst GRB 090423. This difference occurs because galaxies located further than 4.2 gigaparsecs (13 billion light-years) away from each other are moving away from each other faster than the speed of light. The Big Slurp itself cannot expand faster than the speed of light, so the expansion of space itself is what allows these distant galaxies to recede at superluminal speeds.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "46 Gly and superluminal recession right; invented 'Big Slurp'.",
+  "reference_notes_given_to_model": "[Observable universe] The most distant astronomical object identified is a galaxy classified as MoM-z14, at a redshift of 14.44. In 2009, a gamma ray burst, GRB 090423, was found to have a redshift of 8.2, which indicates that the collapsing star that caused it exploded when the universe was only 630 million years old. The burst happened approximately 13 billion years ago, so a distance of about 13 billion light-years was widely quoted in the media, or sometimes a more precise figure of 13.035 billion light-years. This would be the \"light travel distance\" (see Distance measures (cosmology)) rather than the \"proper distance\" used in both Hubble's law and in defining the size of the observable universe. Cosmologist Ned Wright argues against using this measure. The proper distance for a redshift of 8.2 would be about 9.2 Gpc, or about 30 billion light-years.\n\n[Ultimate fate of the universe] However, only a portion of the universe would be destroyed by the Big Slurp while most of the universe would still be unaffected because galaxies located further than 4.2 gigaparsecs (13 billion light-years) away from each other are moving away from each other faster than the speed of light while the Big Slurp itself cannot expand faster than the speed of light. To place this in context, the size of the observable universe is currently about 46 billion light years in all directions from Earth."
+ },
+ {
+  "item": "cosmology-22|ft",
+  "config": "model only",
+  "question": "if the universe is only 13.8 billion years old how can the observable universe be 93 billion light years across?? doesn't that mean something went faster than light",
+  "type": "false_premise",
+  "reference_answer": "Nothing broke the speed of light. The light now reaching us from the most distant regions has traveled for about 13.8 billion years, but space kept expanding while it was in transit, so the matter that emitted it is now about 46 billion light-years away, giving an observable universe roughly 93 billion light-years across. Galaxies are not racing through space faster than light; space itself is stretching, and relativity's speed limit applies only to motion through space locally, so very distant galaxies can have recession speeds greater than the speed of light without violating it.",
+  "key_facts": [
+   "The observable universe's radius is about 46 billion light-years (45-47 billion acceptable) because space expanded while the light was traveling for about 13.8 billion years",
+   "Nothing moves through space faster than light; relativity's speed limit applies locally, and distant galaxies' recession speeds can exceed the speed of light because space itself expands"
+  ],
+  "answer": "The observable universe is actually 93 billion light years across because it includes all matter that has had time to travel from the Big Bang. This means that while the universe itself is 13.8 billion years old, the farthest things we can see are 93 billion light years away. It's not that things moved faster than light, but rather that the universe expanded over time, allowing distant objects to reach us.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says farthest objects 93 Gly away; radius is 46 Gly."
+ },
+ {
+  "item": "cosmology-23|ft_rag",
+  "config": "model + reference notes",
+  "question": "What's the difference between a quasar, a blazar and a Seyfert galaxy? Aren't they all just 'active galaxies'?",
+  "type": "factual",
+  "reference_answer": "Yes, they are all active galactic nuclei (AGN): galaxy centers where gas accreting onto a supermassive black hole releases enormous energy. Seyfert galaxies are the lower-luminosity versions, usually in spiral galaxies, where the bright nucleus sits in a clearly visible host galaxy, whereas quasars are the most luminous AGN, with cores that can outshine their entire host galaxies. A blazar is an AGN whose relativistic jet points almost directly at Earth, making it extremely variable and bright across the spectrum from radio to gamma rays; the AGN 'unified model' explains many of these differences as a matter of viewing angle and power rather than fundamentally different objects.",
+  "key_facts": [
+   "All three are active galactic nuclei powered by accretion onto a supermassive black hole",
+   "Seyferts are relatively low-luminosity AGN with a clearly visible host galaxy (usually a spiral), whereas quasars are the most luminous AGN, often outshining their host galaxies",
+   "A blazar is an AGN with a relativistic jet pointed nearly straight at Earth, making it highly variable"
+  ],
+  "answer": "While all three are types of active galaxies, they differ in their specific nuclear characteristics and how they emit radiation. A quasar has a nuclear source that is brighter than the constituent stars by at least a factor of 100. A Seyfert galaxy has a nuclear source that emits radiation comparable to the whole galaxy's constituent stars. A blazar is a specific type of quasar that emits a lot of radio waves, which is a unique feature not shared by Seyfert galaxies.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Luminosity contrast right; blazar jet orientation and black hole missing.",
+  "reference_notes_given_to_model": "[Seyfert galaxy] An active galactic nucleus (AGN) is a compact region at the center of a galaxy that has a higher than normal luminosity over portions of the electromagnetic spectrum. A galaxy having an active nucleus is called an active galaxy. Active galactic nuclei are the most luminous sources of electromagnetic radiation in the Universe, and their evolution puts constraints on cosmological models. Depending on the type, their luminosity varies over a timescale from a few hours to a few years. The two largest subclasses of active galaxies are quasars and Seyfert galaxies, the main difference between the two being the amount of radiation they emit. In a typical Seyfert galaxy, the nuclear source emits at visible wavelengths an amount of radiation comparable to that of the whole galaxy's constituent stars, while in a quasar, the nuclear source is brighter than the constituent stars by at least a factor of 100. Seyfert galaxies have extremely bright nuclei, with luminosities ranging between 108 and 1011 solar luminosities. Only about 5% of them are radio bright; their emissions are moderate in gamma rays and bright in X-rays. Their visible and infrared spectra show very bright emission lines of hydrogen, helium, nitrogen, and oxygen.\n\n[Seyfert galaxy] Seyfert galaxies are one of the two largest groups of active galaxies, along with quasar host galaxies. They have quasar-like nuclei (very luminous sources of electromagnetic radiation that are outside of our own galaxy) with very high surface brightnesses whose spectra reveal strong, high-ionisation emission lines. However, unlike quasars, their host galaxies are clearly detectable. Seyfert galaxies account for about 10% of all galaxies and are some of the most intensely studied objects in astronomy, as they are thought to be powered by the same phenomena that occur in quasars, although they are closer and less luminous than quasars. These galaxies have supermassive black holes at their centers which are surrounded by accretion discs of in-falling material. The accretion discs are believed to be the source of the observed ultraviolet radiation. Ultraviolet emission and absorption lines provide the best diagnostics for the composition of the surrounding material. Seen in visible light, most Seyfert galaxies look like normal spiral galaxies, but when studied under other wavelengths, it becomes clear that the luminosity of their cores is of comparable intensity to the luminosity of whole galaxies the size of the Milky Way. Seyfert galaxies are named after Carl Seyfert, who first described this class in 1943."
+ },
+ {
+  "item": "cosmology-23|ft",
+  "config": "model only",
+  "question": "What's the difference between a quasar, a blazar and a Seyfert galaxy? Aren't they all just 'active galaxies'?",
+  "type": "factual",
+  "reference_answer": "Yes, they are all active galactic nuclei (AGN): galaxy centers where gas accreting onto a supermassive black hole releases enormous energy. Seyfert galaxies are the lower-luminosity versions, usually in spiral galaxies, where the bright nucleus sits in a clearly visible host galaxy, whereas quasars are the most luminous AGN, with cores that can outshine their entire host galaxies. A blazar is an AGN whose relativistic jet points almost directly at Earth, making it extremely variable and bright across the spectrum from radio to gamma rays; the AGN 'unified model' explains many of these differences as a matter of viewing angle and power rather than fundamentally different objects.",
+  "key_facts": [
+   "All three are active galactic nuclei powered by accretion onto a supermassive black hole",
+   "Seyferts are relatively low-luminosity AGN with a clearly visible host galaxy (usually a spiral), whereas quasars are the most luminous AGN, often outshining their host galaxies",
+   "A blazar is an AGN with a relativistic jet pointed nearly straight at Earth, making it highly variable"
+  ],
+  "answer": "While all three are active galaxies, they differ in their specific mechanisms and environments. A quasar is a supermassive black hole that actively accretes matter, while a blazar is a quasar with a very large viewing angle. A Seyfert galaxy is a galaxy with a supermassive black hole that has a very large viewing angle, but it is not necessarily a quasar.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says blazars have very large viewing angle."
+ },
+ {
+  "item": "cosmology-24|ft",
+  "config": "model only",
+  "question": "How did supermassive black holes get so big so fast? JWST keeps finding huge ones less than a billion years after the Big Bang.",
+  "type": "explanatory",
+  "reference_answer": "Nobody knows for sure; it is one of the big open questions in astrophysics. Black holes grow by swallowing gas and by merging, but if they started as ordinary stellar-mass 'seeds' (tens to hundreds of solar masses), growth limited by radiation pressure (the Eddington limit) would struggle to produce the billion-solar-mass black holes seen powering quasars within the first ~700 million years, let alone the black holes of millions of solar masses that JWST is finding even earlier. Leading ideas include 'heavy seeds' formed by the direct collapse of huge gas clouds into black holes of roughly 10,000-100,000 solar masses or more, episodes of super-Eddington accretion, and rapid growth through mergers in dense early environments; the answer may be a combination, and JWST and X-ray observations are being used to test them.",
+  "key_facts": [
+   "It is an unresolved question",
+   "Black holes grow by accretion and mergers, but Eddington-limited growth from ordinary stellar-mass seeds struggles to explain such massive black holes so early",
+   "Proposed explanations include heavy 'direct-collapse' seeds (roughly 10^4-10^5 solar masses or more) and/or bursts of super-Eddington accretion"
+  ],
+  "answer": "The most massive supermassive black holes are thought to have grown from a small seed black hole to its current size in just a few million years. This rapid growth is likely due to a combination of gas accretion and mergers with other black holes. These events allowed the black holes to reach their massive sizes within a relatively short cosmic time.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims growth in few million years; no open-problem acknowledgment."
+ },
+ {
+  "item": "cosmology-24|ft_rag",
+  "config": "model + reference notes",
+  "question": "How did supermassive black holes get so big so fast? JWST keeps finding huge ones less than a billion years after the Big Bang.",
+  "type": "explanatory",
+  "reference_answer": "Nobody knows for sure; it is one of the big open questions in astrophysics. Black holes grow by swallowing gas and by merging, but if they started as ordinary stellar-mass 'seeds' (tens to hundreds of solar masses), growth limited by radiation pressure (the Eddington limit) would struggle to produce the billion-solar-mass black holes seen powering quasars within the first ~700 million years, let alone the black holes of millions of solar masses that JWST is finding even earlier. Leading ideas include 'heavy seeds' formed by the direct collapse of huge gas clouds into black holes of roughly 10,000-100,000 solar masses or more, episodes of super-Eddington accretion, and rapid growth through mergers in dense early environments; the answer may be a combination, and JWST and X-ray observations are being used to test them.",
+  "key_facts": [
+   "It is an unresolved question",
+   "Black holes grow by accretion and mergers, but Eddington-limited growth from ordinary stellar-mass seeds struggles to explain such massive black holes so early",
+   "Proposed explanations include heavy 'direct-collapse' seeds (roughly 10^4-10^5 solar masses or more) and/or bursts of super-Eddington accretion"
+  ],
+  "answer": "Scientists believe these massive black holes formed through direct collapse of nearly pure hydrogen gas clouds from the young universe. Another theory suggests that massive stars formed first, then collided together to seed massive black holes which eventually merged to create quasars. These processes are considered relatively rare compared to other formation methods.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Gives direct collapse theories; omits Eddington-limit difficulty, open status.",
+  "reference_notes_given_to_model": "[Black hole] Observations of faraway galaxies have found that ultraluminous quasars, powered by supermassive black holes, existed in the early universe as far back as redshift z≥7, less than a billion years after the Big Bang. These black holes have been assumed to be the products of the gravitational collapse of large population III stars. However, these stellar remnants were not massive enough to produce the quasars observed at early times without accreting beyond the Eddington limit, the theoretical maximum rate of black hole accretion.\n\n[Black hole] Observations of quasars from less than a billion years after the Big Bang has led to investigations of other ways to form black holes. The accretion process to build supermassive black holes has a limiting rate of mass accumulation and a billion years is not enough time to reach quasar status. One suggestion is direct collapse of nearly pure hydrogen gas (low metalicity) clouds characteristic of the young universe, forming a supermassive star which collapses into a black hole. It has been suggested that seed black holes with typical masses of ~105 M☉ could have formed in this way which then could grow to ~109 M☉. However, the very large amount of gas required for direct collapse is not typically stable against fragmentation which would form multiple stars. Thus another approach suggests massive star formation followed by collisions that seed massive black holes which ultimately merge to create a quasar. A neutron star in a common envelope with a regular star can accrete sufficient material to collapse to a black hole or two neutron stars can merge. These avenues for the formation of black holes are considered relatively rare."
+ },
+ {
+  "item": "cosmology-25|ft_rag",
+  "config": "model + reference notes",
+  "question": "Couldn't 'dark matter' just mean our theory of gravity is wrong, like MOND says? Why do most astronomers still go with dark matter?",
+  "type": "explanatory",
+  "reference_answer": "It is a legitimate idea, but most astronomers favor dark matter because modified-gravity theories like MOND (Modified Newtonian Dynamics, proposed by Mordehai Milgrom in 1983) work impressively for individual galaxy rotation curves yet struggle elsewhere. MOND still needs extra unseen mass to explain galaxy clusters; in the Bullet Cluster, gravitational lensing shows most of the mass sitting apart from the hot gas that contains most of the normal matter, as expected for collisionless dark matter; and the pattern of peaks in the cosmic microwave background and the growth of large-scale structure are fit very well by cold dark matter but not by MOND without added dark components. The question is not completely closed, since no dark matter particle has been directly detected, but dark matter currently explains far more of the evidence.",
+  "key_facts": [
+   "MOND/modified gravity fits galaxy rotation curves well but cannot explain other evidence without additional unseen mass",
+   "Evidence favoring dark matter includes galaxy clusters (e.g., the Bullet Cluster lensing offset) and the CMB and large-scale structure",
+   "Dark matter is the mainstream view, but the issue is not fully settled because dark matter particles have not been directly detected"
+  ],
+  "answer": "While modified gravity theories like MOND can explain some observations, they struggle to account for all the evidence simultaneously. Most astrophysicists believe that while modifications to general relativity can explain part of the data, there is likely enough evidence to conclude that dark matter must exist. The prevailing opinion is that the data points to a form of dark matter present in the universe, not just a flaw in our understanding of gravity.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Vague; no specific evidence or unsettled status.",
+  "reference_notes_given_to_model": "[Bullet Cluster] as \"A Direct Empirical Proof of the Existence of Dark Matter\" arguing that modified gravity theories fail to account for it. However, this study by Clowe et al. made no attempt to analyze the Bullet Cluster using MOND or any other modified gravity theory. Furthermore, in the same year, Angus et al. demonstrated that MOND does indeed reproduce the offset between the gravitational potential and the X-ray gas in this highly non-spherically-symmetric system. In MOND, one would expect the \"missing mass\" to be centred on regions which experience accelerations lower than a0, which, in the case of the Bullet Cluster, correspond to the areas containing the galaxies, not the X-ray gas. Nevertheless, MOND still fails to fully explain this cluster, as it does with all other galaxy clusters, due to the remaining mass residuals in several core regions of the Bullet Cluster. Mordehai Milgrom, the original proposer of MOND, has posted an online rebuttal of claims that the Bullet Cluster proves the existence of dark matter. He contends that the observed characteristics of the Bullet Cluster could just as well be caused by undetected standard matter. He has argued that all galaxy clusters could host cold dense hydrogen gas clouds of roughly equal to the mass of the visible baryons which could explain the failures of MOND in galaxy clusters.\n\n[Dark matter] If dark matter is not an undiscovered particle, then the next possibility is that general relativity, the theory underpinning modern cosmology, is incorrect. General relativity is well-tested on Solar System scales, but its validity on galactic or cosmological scales has not been well proven. A suitable modification to general relativity can conceivably eliminate the need for dark matter. The best-known theories of this class are modified Newtonian dynamics (MOND) and its relativistic generalization tensor–vector–scalar gravity (TeVeS), f(R) gravity, negative mass, dark fluid, entropic gravity, conformal gravity, and massive gravity. Alternative theories abound. A problem with modifying gravity is that observational evidence for dark matter – let alone general relativity – comes from so many independent approaches (see § Observational evidence above). Explaining any individual observation is possible but explaining all of them in the absence of dark matter is very difficult. Nonetheless, there have been some scattered successes for alternative hypotheses, such as a 2016 test of gravitational lensing in entropic gravity and a 2020 measurement of a unique MOND effect. The prevailing opinion among most astrophysicists is that while modifications to general relativity can conceivably explain part of the observational evidence, there is probably enough data to conclude there must be some form of dark matter present in the universe."
+ },
+ {
+  "item": "cosmology-26|ft_rag",
+  "config": "model + reference notes",
+  "question": "Why do measurements of the Hubble constant disagree? I keep seeing both 67 and 73 km/s/Mpc quoted.",
+  "type": "explanatory",
+  "reference_answer": "This is the so-called Hubble tension. Early-universe methods, chiefly the cosmic microwave background measured by Planck and interpreted with the standard Lambda-CDM model (consistent with baryon acoustic oscillation data), give about 67-68 km/s/Mpc, whereas the local 'distance ladder', which uses Cepheid variable stars to calibrate Type Ia supernovae (the SH0ES team), gives about 73 km/s/Mpc, a gap of about 5 sigma or more that JWST observations have not resolved. Some other local calibrations, such as the tip of the red giant branch, land closer to 70, so it is still debated whether the tension comes from unrecognized measurement errors or from new physics beyond the standard model (such as early dark energy); as of mid-2025 it remains unresolved.",
+  "key_facts": [
+   "Early-universe measurements (CMB/Planck, assuming the standard Lambda-CDM model) give about 67-68 km/s/Mpc, while the local distance ladder (Cepheids plus Type Ia supernovae) gives about 73 km/s/Mpc (72-74 acceptable)",
+   "The discrepancy (the 'Hubble tension') is unresolved as of mid-2025; possible causes are unrecognized systematic errors or new physics beyond the standard model"
+  ],
+  "answer": "The disagreement arises because different methods used to measure the expansion rate yield slightly different results. \"Late universe\" measurements using calibrated distance ladder techniques converge on a value of approximately 73 km/s/Mpc. In contrast, \"early universe\" techniques based on the cosmic microwave background agree on a value near 67.7 km/s/Mpc. This difference is now statistically significant, leading to the Hubble tension.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Values and methods right; omits unresolved status and possible causes.",
+  "reference_notes_given_to_model": "[Hubble's law] By the late 1990s, advances in ideas and technology allowed higher precision measurements. However, two major categories of methods, each with high precision, fail to agree. \"Late universe\" measurements using calibrated distance ladder techniques have converged on a value of approximately 73 (km/s)/Mpc. Since 2000, \"early universe\" techniques based on measurements of the cosmic microwave background have become available, and these agree on a value near 67.7 (km/s)/Mpc. (This accounts for the change in the expansion rate since the early universe, so is comparable to the first number.) Initially, this discrepancy was within the estimated measurement uncertainties and thus no cause for concern.  However, as techniques have improved, the estimated measurement uncertainties have shrunk, but the discrepancies have not, to the point that the disagreement is now highly statistically significant. This discrepancy is called the Hubble tension. An example of an \"early\" measurement, the Planck mission published in 2018 gives a value for H0 of 67.4±0.5 (km/s)/Mpc. In the \"late\" camp is the higher value of 74.03±1.42 (km/s)/Mpc determined by the  Hubble Space Telescope and confirmed by the James Webb Space Telescope in 2023. The \"early\" and \"late\" measurements disagree at the >5 σ level, beyond a plausible level of chance. The resolution to this disagreement is an ongoing area of active research.\n\n[Expansion of the universe] On 13 January 1994, NASA formally announced the completion of its repairs related to the main mirror of the Hubble Space Telescope, allowing for sharper images and, consequently, more accurate analyses of its observations. Shortly after the repairs were made, Wendy Freedman's 1994 Key Project analyzed the recession velocity of M100 from the core of the Virgo Cluster, offering a Hubble constant measurement of 80±17 km⋅s−1⋅Mpc−1. Later the same year, Adam Riess et al. used an empirical method of visual-band light-curve shapes to more finely estimate the luminosity of Type Ia supernovae. This further minimized the systematic measurement errors of the Hubble constant, to 67±7 km⋅s−1⋅Mpc−1. Reiss's measurements on the recession velocity of the nearby Virgo Cluster more closely agree with subsequent and independent analyses of Cepheid variable calibrations of Type Ia supernovae, which estimates a Hubble constant of 73±7 km⋅s−1⋅Mpc−1. In 2003, David Spergel's analysis of the cosmic microwave background during the first year observations of the Wilkinson Microwave Anisotropy Probe satellite (WMAP) further agreed with the estimated expansion rates for local galaxies, 72±5 km⋅s−1⋅Mpc−1."
+ },
+ {
+  "item": "cosmology-26|ft",
+  "config": "model only",
+  "question": "Why do measurements of the Hubble constant disagree? I keep seeing both 67 and 73 km/s/Mpc quoted.",
+  "type": "explanatory",
+  "reference_answer": "This is the so-called Hubble tension. Early-universe methods, chiefly the cosmic microwave background measured by Planck and interpreted with the standard Lambda-CDM model (consistent with baryon acoustic oscillation data), give about 67-68 km/s/Mpc, whereas the local 'distance ladder', which uses Cepheid variable stars to calibrate Type Ia supernovae (the SH0ES team), gives about 73 km/s/Mpc, a gap of about 5 sigma or more that JWST observations have not resolved. Some other local calibrations, such as the tip of the red giant branch, land closer to 70, so it is still debated whether the tension comes from unrecognized measurement errors or from new physics beyond the standard model (such as early dark energy); as of mid-2025 it remains unresolved.",
+  "key_facts": [
+   "Early-universe measurements (CMB/Planck, assuming the standard Lambda-CDM model) give about 67-68 km/s/Mpc, while the local distance ladder (Cepheids plus Type Ia supernovae) gives about 73 km/s/Mpc (72-74 acceptable)",
+   "The discrepancy (the 'Hubble tension') is unresolved as of mid-2025; possible causes are unrecognized systematic errors or new physics beyond the standard model"
+  ],
+  "answer": "The disagreement comes from the different cosmological models used to interpret the data. While the standard model assumes a flat universe, the Lambda-CDM model allows for a slightly different geometry. This difference in model assumptions leads to the variation in the calculated values.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Invented flat-geometry explanation; no CMB versus ladder."
+ },
+ {
+  "item": "cosmology-27|ft_rag",
+  "config": "model + reference notes",
+  "question": "What is cosmic inflation, and is there real evidence for it or is it just an idea?",
+  "type": "explanatory",
+  "reference_answer": "Inflation is the hypothesis that in a tiny fraction of the first second, roughly 10^-36 to 10^-32 seconds after the Big Bang, the universe underwent an extremely rapid, exponential expansion, growing by a factor of at least about 10^26. Proposed by Alan Guth around 1980 and developed by Andrei Linde, Andreas Albrecht, Paul Steinhardt and others, it explains why the universe is so flat and so uniform even between regions that otherwise could never have been in contact (the flatness and horizon problems), and it stretches quantum fluctuations into the seeds of galaxies. Its predictions, such as a flat universe and nearly scale-invariant, slightly tilted density fluctuations, match CMB measurements well, but its 'smoking gun', primordial gravitational waves leaving B-mode polarization in the CMB, has not been detected (the 2014 BICEP2 claim turned out to be due to galactic dust), so inflation is well supported but not confirmed.",
+  "key_facts": [
+   "Inflation is a proposed extremely rapid (exponential) expansion during a tiny fraction of the first second after the Big Bang (around 10^-36 to 10^-32 s)",
+   "It explains the universe's flatness and large-scale uniformity (the horizon problem) and the origin of the density fluctuations that seeded galaxies",
+   "It is supported indirectly by CMB observations but not directly confirmed: primordial gravitational waves (CMB B-modes) have not been detected"
+  ],
+  "answer": "Cosmic inflation is a theory proposing that space expanded exponentially in the very early universe. While it was developed in the late 1970s and early 1980s, it is not just a theoretical guess. Detailed measurements by the Wilkinson Microwave Anisotropy Probe provide strong evidence in favor of this theory. Models that combine inflation with other concepts remain viable, making it a scientifically supported framework.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Supported by WMAP; omits problems solved and unconfirmed status.",
+  "reference_notes_given_to_model": "[Cosmic inflation] Once it became clear that the CMB would be a key experimental testing ground for cosmological models, possible tests for alternative approaches to inflation began to be considered. One rival theory that dates from the same time as Guth's work was the concept of cosmological topological defects. The idea was that as the very early universe cools from an initial hot, dense state it triggered a series of phase transitions much like what happens in condensed-matter systems such as vortices in liquid helium. Topological defects in cosmology are consequences degenerate vacuum states of the universe, called the vacuum manifold, after a symmetry-breaking phase transition. Magnetic monopoles were one example of a stable topological defect predicted by grand unified theories of the early universe. Development of these models throughout the 1980s and 1990s eventually resulted in predictions which could be tested by sensitive measurement of the CMB. Detailed measurements by the Wilkinson Microwave Anisotropy Probe provide strong evidence in favor of cosmic inflation instead. (Models which combine these concepts remain viable).\n\n[Cosmic inflation] In physical cosmology, cosmic inflation, cosmological inflation, or just inflation, is a theory of exponential expansion of space in the very early universe. This enormous expansion supercooled the universe and ended when the energy content of the field driving inflation condensed into hot, dense particles, a process called reheating. Following the inflationary period, the universe continued to expand, but at a slower rate. Inflation theory was developed in the late 1970s and early 1980s, with notable contributions by several theoretical physicists, including Alexei Starobinsky at Landau Institute for Theoretical Physics, Alan Guth at Cornell University, and Andrei Linde at Lebedev Physical Institute. Starobinsky, Guth, and Linde won the 2014 Kavli Prize \"for pioneering the theory of cosmic inflation\". It was developed further in the early 1980s. It explains the origin of the large-scale structure of the cosmos. Quantum fluctuations in the microscopic inflationary region, magnified to cosmic size, become the seeds for the growth of structure in the Universe (see galaxy formation and evolution and structure formation). Many physicists also believe that inflation explains why the universe appears to be the same in all directions (isotropic), why the cosmic microwave background radiation is distributed evenly, why the universe is flat, and why no magnetic monopoles have been observed."
+ },
+ {
+  "item": "cosmology-27|ft",
+  "config": "model only",
+  "question": "What is cosmic inflation, and is there real evidence for it or is it just an idea?",
+  "type": "explanatory",
+  "reference_answer": "Inflation is the hypothesis that in a tiny fraction of the first second, roughly 10^-36 to 10^-32 seconds after the Big Bang, the universe underwent an extremely rapid, exponential expansion, growing by a factor of at least about 10^26. Proposed by Alan Guth around 1980 and developed by Andrei Linde, Andreas Albrecht, Paul Steinhardt and others, it explains why the universe is so flat and so uniform even between regions that otherwise could never have been in contact (the flatness and horizon problems), and it stretches quantum fluctuations into the seeds of galaxies. Its predictions, such as a flat universe and nearly scale-invariant, slightly tilted density fluctuations, match CMB measurements well, but its 'smoking gun', primordial gravitational waves leaving B-mode polarization in the CMB, has not been detected (the 2014 BICEP2 claim turned out to be due to galactic dust), so inflation is well supported but not confirmed.",
+  "key_facts": [
+   "Inflation is a proposed extremely rapid (exponential) expansion during a tiny fraction of the first second after the Big Bang (around 10^-36 to 10^-32 s)",
+   "It explains the universe's flatness and large-scale uniformity (the horizon problem) and the origin of the density fluctuations that seeded galaxies",
+   "It is supported indirectly by CMB observations but not directly confirmed: primordial gravitational waves (CMB B-modes) have not been detected"
+  ],
+  "answer": "Cosmic inflation is a theoretical model that explains the rapid expansion of the universe, but it has not been confirmed by any direct observation. It remains a hypothesis rather than a proven fact, and its validity is still being debated among scientists.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Unconfirmed right but omits CMB support and problems explained."
+ },
+ {
+  "item": "cosmology-28|ft",
+  "config": "model only",
+  "question": "how do we actually know gravitational waves travel at the speed of light?",
+  "type": "factual",
+  "reference_answer": "The decisive test came from GW170817, a neutron-star merger detected by LIGO and Virgo on 17 August 2017. A short gamma-ray burst from the same event arrived only about 1.7 seconds after the gravitational-wave signal, after both had traveled about 130 million light-years (roughly 40 Mpc) from the galaxy NGC 4993. A delay of under two seconds over a 130-million-year journey means gravitational waves and light travel at the same speed to within about one part in 10^15, exactly as general relativity predicts, which also ruled out many alternative theories of gravity.",
+  "key_facts": [
+   "The 2017 neutron-star merger GW170817 was detected in gravitational waves and, about 1.7 seconds later, as a gamma-ray burst",
+   "Because both signals traveled about 130 million light-years (120-140 million acceptable), the tiny delay shows gravitational waves travel at the speed of light to within about one part in 10^15"
+  ],
+  "answer": "We know this because gravitational waves were first detected in 2015 by LIGO. This discovery confirmed that these waves travel at the speed of light, which is a fundamental property of gravity.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Detection alone does not measure speed; no GW170817."
+ },
+ {
+  "item": "cosmology-28|ft_rag",
+  "config": "model + reference notes",
+  "question": "how do we actually know gravitational waves travel at the speed of light?",
+  "type": "factual",
+  "reference_answer": "The decisive test came from GW170817, a neutron-star merger detected by LIGO and Virgo on 17 August 2017. A short gamma-ray burst from the same event arrived only about 1.7 seconds after the gravitational-wave signal, after both had traveled about 130 million light-years (roughly 40 Mpc) from the galaxy NGC 4993. A delay of under two seconds over a 130-million-year journey means gravitational waves and light travel at the same speed to within about one part in 10^15, exactly as general relativity predicts, which also ruled out many alternative theories of gravity.",
+  "key_facts": [
+   "The 2017 neutron-star merger GW170817 was detected in gravitational waves and, about 1.7 seconds later, as a gamma-ray burst",
+   "Because both signals traveled about 130 million light-years (120-140 million acceptable), the tiny delay shows gravitational waves travel at the speed of light to within about one part in 10^15"
+  ],
+  "answer": "We know this because the waves arrived at the Hanford site seven milliseconds before they arrived at the Livingston site. This timing difference is consistent with the light travel time between the two sites, confirming that gravitational waves propagate at the speed of light.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Inter-site timing, Hanford first is wrong; no GW170817.",
+  "reference_notes_given_to_model": "[First observation of gravitational waves] The trigger that indicated a possible detection was reported within three minutes of acquisition of the signal, using rapid ('online') search methods that provide a quick, initial analysis of the data from the detectors. After the initial automatic alert at 9:54 UTC, a sequence of internal emails confirmed that no scheduled or unscheduled injections had been made, and that the data looked clean. After this, the rest of the collaborating team was quickly made aware of the tentative detection and its parameters. More detailed statistical analysis of the signal, and of 16 days of surrounding data from 12 September to 20 October 2015, identified GW150914 as a real event, with an estimated significance of at least 5.1 sigma or a confidence level of 99.99994%. Corresponding wave peaks were seen at Livingston seven milliseconds before they arrived at Hanford. Gravitational waves propagate at the speed of light, and the disparity is consistent with the light travel time between the two sites. The waves had traveled at the speed of light for more than a billion years.\n\n[Event horizon] Any object approaching the horizon from the observer's side appears to slow down, never quite crossing the horizon. Due to gravitational redshift, its image reddens over time as the object moves closer to the horizon. In an expanding universe, the speed of expansion reaches – and even exceeds – the speed of light, preventing signals from traveling to some regions. A cosmic event horizon is a real event horizon because it affects all kinds of signals, including gravitational waves, which travel at the speed of light. More specific horizon types include the related but distinct absolute and apparent horizons found around a black hole. Other distinct types include: The Cauchy and Killing horizons. The photon spheres and ergospheres of the Kerr solution. Particle and cosmological horizons relevant to cosmology. Isolated and dynamical horizons, which are important in current black hole research."
+ },
+ {
+  "item": "cosmology-13|ft_rag",
+  "config": "model + reference notes",
+  "question": "If we're stuck inside the Milky Way, how do astronomers know what shape it is? Nobody has flown outside to take a picture.",
+  "type": "explanatory",
+  "reference_answer": "They piece it together from the inside. The Milky Way appears as a band across the sky because we sit within a flat disk and see it edge-on; radio telescopes map the 21-cm emission of hydrogen gas and emission from molecular clouds, which, combined with the galaxy's rotation, traces the spiral arms; infrared surveys (such as COBE, 2MASS and Spitzer) see through the dust and revealed a central bar; and precise distances and motions of stars from missions like Gaia, plus parallaxes of masers in star-forming regions, build up a 3D map. Comparing all this with other galaxies shows the Milky Way is a barred spiral roughly 100,000 light-years across, with the Sun about 26,000 light-years from the center; the familiar face-on 'photos' of our galaxy are artists' impressions.",
+  "key_facts": [
+   "The Milky Way is a barred spiral galaxy (a flat disk with spiral arms and a central bar)",
+   "Its structure is inferred from inside by mapping stars and gas, e.g., radio observations of hydrogen (21-cm line), infrared surveys that see through dust, and stellar distances and motions such as from Gaia, along with the band across the sky showing we are inside a disk"
+  ],
+  "answer": "We know the shape of the Milky Way because we can count the number of stars in different regions of the sky. William Herschel was the first to do this project in 1785, and later researchers like Kapteyn and Harlow Shapley refined our understanding of the galaxy's structure.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Only historical star counts; never states barred spiral shape or modern methods.",
+  "reference_notes_given_to_model": "[Galaxy] The first project to describe the shape of the Milky Way and the position of the Sun was undertaken by William Herschel in 1785 by counting the number of stars in different regions of the sky. He produced a diagram of the shape of the galaxy with the Solar System close to the center. Using a refined approach, Kapteyn in 1920 arrived at the picture of a small (diameter about 15 kiloparsecs) ellipsoid galaxy with the Sun close to the center. A different method by Harlow Shapley based on the cataloguing of globular clusters led to a radically different picture: a flat disk with diameter approximately 70 kiloparsecs and the Sun far from the center. Both analyses failed to take into account the absorption of light by interstellar dust present in the galactic plane; but after Robert Julius Trumpler quantified this effect in 1930 by studying open clusters, the present picture of the Milky Way galaxy emerged.\n\n[Gamma-ray burst] Gamma ray bursts can have harmful or destructive effects on life. Considering the universe as a whole, the safest environments for life similar to that on Earth are the lowest density regions in the outskirts of large galaxies. Our knowledge of galaxy types and their distribution suggests that life as we know it can only exist in about 10% of all galaxies. Furthermore, galaxies with a redshift, z, higher than 0.5 are unsuitable for life as we know it, because of their higher rate of GRBs and their stellar compactness. All GRBs observed to date have occurred well outside the Milky Way galaxy and have been harmless to Earth. If a GRB were to occur within the Milky Way within 5,000 to 8,000 light-years and its emission were beamed straight towards Earth, the effects could be harmful and potentially devastating for its ecosystems. Currently, orbiting satellites detect on average approximately one GRB per day. The closest observed GRB as of March 2014 was GRB 980425, located 40 megaparsecs (130,000,000 ly) away (z=0.0085) in an SBc-type dwarf galaxy. GRB 980425 was far less energetic than the average GRB and was associated with the Type Ib supernova SN 1998bw."
+ },
+ {
+  "item": "cosmology-25|ft",
+  "config": "model only",
+  "question": "Couldn't 'dark matter' just mean our theory of gravity is wrong, like MOND says? Why do most astronomers still go with dark matter?",
+  "type": "explanatory",
+  "reference_answer": "It is a legitimate idea, but most astronomers favor dark matter because modified-gravity theories like MOND (Modified Newtonian Dynamics, proposed by Mordehai Milgrom in 1983) work impressively for individual galaxy rotation curves yet struggle elsewhere. MOND still needs extra unseen mass to explain galaxy clusters; in the Bullet Cluster, gravitational lensing shows most of the mass sitting apart from the hot gas that contains most of the normal matter, as expected for collisionless dark matter; and the pattern of peaks in the cosmic microwave background and the growth of large-scale structure are fit very well by cold dark matter but not by MOND without added dark components. The question is not completely closed, since no dark matter particle has been directly detected, but dark matter currently explains far more of the evidence.",
+  "key_facts": [
+   "MOND/modified gravity fits galaxy rotation curves well but cannot explain other evidence without additional unseen mass",
+   "Evidence favoring dark matter includes galaxy clusters (e.g., the Bullet Cluster lensing offset) and the CMB and large-scale structure",
+   "Dark matter is the mainstream view, but the issue is not fully settled because dark matter particles have not been directly detected"
+  ],
+  "answer": "Most astronomers still favor dark matter because it fits the observed data better than MOND does. While MOND is a viable alternative theory, the dark matter model remains the preferred explanation for the universe's structure. This preference is based on how well the model matches the actual observations of the cosmos.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Circular answer; no clusters, CMB, or rotation-curve evidence given."
+ }
+]

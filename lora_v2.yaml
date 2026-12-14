@@ -1,0 +1,26 @@
+# mlx_lm.lora -c lora_v2.yaml   v2 QLoRA on the 4-bit base, on the 8 GB M3 (Colab's free GPU ran out)
+model: mlx-community/Qwen3.5-2B-4bit
+train: true
+data: data/sft_v2_mac     # all targeted examples + a random 2.7k of the fact Q&A, so 4000 steps = 1 epoch (time-boxed overnight on the Mac)
+fine_tune_type: lora
+num_layers: 8             # top 8 of 24 blocks: what fits in 8 GB at 512 tokens
+batch_size: 1
+iters: 4000
+learning_rate: 1.0e-4
+lr_schedule:
+  name: cosine_decay
+  warmup: 50
+  arguments: [1.0e-4, 4000, 1.0e-6]
+mask_prompt: true         # loss only on the answer tokens
+grad_checkpoint: true
+max_seq_length: 512
+steps_per_report: 20
+steps_per_eval: 500
+val_batches: 25
+save_every: 250
+adapter_path: adapters/astro-v2
+seed: 0
+lora_parameters:
+  rank: 16
+  scale: 10.0
+  dropout: 0.05

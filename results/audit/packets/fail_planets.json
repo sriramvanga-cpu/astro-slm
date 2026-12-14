@@ -1,0 +1,802 @@
+[
+ {
+  "item": "planets-01|ft",
+  "config": "model only",
+  "question": "Is the sun actually on fire? Like what is burning up there?",
+  "type": "false_premise",
+  "reference_answer": "No. Fire is a chemical reaction that needs oxygen, and nothing on the Sun is burning in that sense. The Sun is a huge ball of hot plasma made mostly of hydrogen (about three-quarters by mass) and helium (about one-quarter), and it shines because of nuclear fusion in its core, where at around 15 million °C hydrogen nuclei fuse into helium and a small amount of mass is converted into energy. That energy slowly works its way outward and is radiated from the roughly 5,500 °C surface as light and heat.",
+  "key_facts": [
+   "The Sun is not burning (no chemical combustion or fire); its energy comes from nuclear fusion in its core",
+   "The fusion turns hydrogen into helium (the Sun is made mostly of hydrogen and helium)"
+  ],
+  "answer": "No, the sun is not on fire. It is a star that is burning hydrogen in its core. This process of nuclear fusion is what powers the star and keeps it shining.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Fusion of hydrogen named but helium product omitted; loose 'burning' wording."
+ },
+ {
+  "item": "planets-01|ft_rag",
+  "config": "model + reference notes",
+  "question": "Is the sun actually on fire? Like what is burning up there?",
+  "type": "false_premise",
+  "reference_answer": "No. Fire is a chemical reaction that needs oxygen, and nothing on the Sun is burning in that sense. The Sun is a huge ball of hot plasma made mostly of hydrogen (about three-quarters by mass) and helium (about one-quarter), and it shines because of nuclear fusion in its core, where at around 15 million °C hydrogen nuclei fuse into helium and a small amount of mass is converted into energy. That energy slowly works its way outward and is radiated from the roughly 5,500 °C surface as light and heat.",
+  "key_facts": [
+   "The Sun is not burning (no chemical combustion or fire); its energy comes from nuclear fusion in its core",
+   "The fusion turns hydrogen into helium (the Sun is made mostly of hydrogen and helium)"
+  ],
+  "answer": "No, the sun is not actually on fire. It is a star, which is a type of celestial body. While the sun is a star, it is not a fire in the traditional sense.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Never explains nuclear fusion as energy source.",
+  "reference_notes_given_to_model": "[Aristarchus of Samos] Aristarchus was influenced by the concept presented by Philolaus of Croton (c. 470 – 385 BC) of a fire at the center of the universe (i.e. by contemporary understanding, at the center of the Earth). Aristarchus recast this \"central fire\" as the Sun, and he arranged the other planets in their correct order of distance around the Sun. Like Anaxagoras before him, Aristarchus suspected that the stars were just other bodies like the Sun, albeit farther away from Earth. His astronomical ideas were often rejected in favor of the geocentric theories of Aristotle and Ptolemy. Nicolaus Copernicus knew that Aristarchus had a 'moving Earth' theory, although it is unlikely that Copernicus was aware that it was a heliocentric theory.\n\n[Planet] Mass is the prime attribute by which planets are distinguished from stars. No objects between the masses of the Sun and Jupiter exist in the Solar System, but there are exoplanets of this size. The lower stellar mass limit is estimated to be around 75 to 80 times that of Jupiter (MJ). Some authors advocate that this be used as the upper limit for planethood, on the grounds that the internal physics of objects does not change between approximately one Saturn mass (beginning of significant self-compression) and the onset of hydrogen burning and becoming a red dwarf star. Beyond roughly 13 MJ (at least for objects with solar-type isotopic abundance), an object achieves conditions suitable for nuclear fusion of deuterium: this has sometimes been advocated as a boundary, even though deuterium burning does not last very long and most brown dwarfs have long since finished burning their deuterium. This is not universally agreed upon: the exoplanets Encyclopaedia includes objects up to 60 MJ, and the Exoplanet Data Explorer up to 24 MJ."
+ },
+ {
+  "item": "planets-02|ft",
+  "config": "model only",
+  "question": "If the Sun's surface is only around 5,500 °C, how can the corona be millions of degrees? Shouldn't it get cooler farther out?",
+  "type": "explanatory",
+  "reference_answer": "This is the long-standing 'coronal heating problem', and it is not fully solved. The visible surface (photosphere) is about 5,800 K (roughly 5,500 °C), while the thin corona above it reaches about 1-3 million K, so it cannot be heated simply by heat flowing outward from the cooler surface. The energy almost certainly comes from the Sun's magnetic field, which is constantly churned by convection below the surface; the leading ideas are magnetic waves (especially Alfvén waves) that carry energy upward and dissipate it, and countless small magnetic reconnection events ('nanoflares') that release stored magnetic energy. Missions such as Parker Solar Probe and Solar Orbiter are testing these ideas, and both mechanisms probably contribute.",
+  "key_facts": [
+   "The photosphere is about 5,800 K (5,500-6,000 K acceptable) while the corona is roughly 1-3 million K (about one to a few million K acceptable)",
+   "The heating mechanism is not fully settled (the coronal heating problem)",
+   "Leading explanations involve magnetic energy: magnetic waves (e.g. Alfvén waves) and/or many small magnetic reconnection events (nanoflares)"
+  ],
+  "answer": "The corona is actually hotter than the Sun's surface because it is heated by the Sun's magnetic field. This magnetic heating is what keeps the corona at such high temperatures, even though the surface itself is much cooler.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Magnetic heating named, but no temperatures and presented as settled."
+ },
+ {
+  "item": "planets-02|ft_rag",
+  "config": "model + reference notes",
+  "question": "If the Sun's surface is only around 5,500 °C, how can the corona be millions of degrees? Shouldn't it get cooler farther out?",
+  "type": "explanatory",
+  "reference_answer": "This is the long-standing 'coronal heating problem', and it is not fully solved. The visible surface (photosphere) is about 5,800 K (roughly 5,500 °C), while the thin corona above it reaches about 1-3 million K, so it cannot be heated simply by heat flowing outward from the cooler surface. The energy almost certainly comes from the Sun's magnetic field, which is constantly churned by convection below the surface; the leading ideas are magnetic waves (especially Alfvén waves) that carry energy upward and dissipate it, and countless small magnetic reconnection events ('nanoflares') that release stored magnetic energy. Missions such as Parker Solar Probe and Solar Orbiter are testing these ideas, and both mechanisms probably contribute.",
+  "key_facts": [
+   "The photosphere is about 5,800 K (5,500-6,000 K acceptable) while the corona is roughly 1-3 million K (about one to a few million K acceptable)",
+   "The heating mechanism is not fully settled (the coronal heating problem)",
+   "Leading explanations involve magnetic energy: magnetic waves (e.g. Alfvén waves) and/or many small magnetic reconnection events (nanoflares)"
+  ],
+  "answer": "The corona is millions of degrees because the Sun's surface is only around 5,500 °C. This means the corona is significantly hotter than the surface itself. The extreme heat in the corona is a result of the Sun's surface temperature being much lower than the corona's temperature.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Circular non-explanation; no mechanism given.",
+  "reference_notes_given_to_model": "[Atmosphere of Venus] The large amount of CO2 in the atmosphere together with water vapour and sulfur dioxide create a strong greenhouse effect, trapping solar energy and raising the surface temperature to around 740 K (467 °C), hotter than any other terrestrial planet in the Solar System, even that of Mercury despite being located farther out from the Sun and receiving only 25% of the solar energy (per unit area) Mercury does. The average temperature on the surface is above the melting points of lead (600 K, 327 °C), tin (505 K, 232 °C), and zinc (693 K, 420 °C). The thick troposphere also makes the difference in temperature between the day and night side small, even though the slow retrograde rotation of the planet causes a single solar day to last 116.5 Earth days. The surface of Venus spends 58.3 days in darkness before the sun rises again behind the clouds.\n\n[X-ray pulsar] An X-ray pulsar is a type of binary star system consisting of a typical star (stellar companion) in orbit around a magnetized neutron star. The magnetic field strength at the surface of the neutron star is typically about 108 tesla, over a trillion times stronger than the strength of the magnetic field measured at the surface of the Earth (60 μT). Gas is accreted from the stellar companion and is channeled by the neutron star's magnetic field on to the magnetic poles producing two or more localized X-ray hot spots, similar to the two auroral zones on Earth, but far hotter. At these hotspots the infalling gas can reach half the speed of light before it impacts the neutron star surface. So much gravitational potential energy is released by the infalling gas, that the hotspots, which are estimated to be about one square kilometer in area, can be ten thousand times, or more, as luminous as the Sun. Temperatures of millions of degrees are produced so the hotspots emit mostly X-rays. As the neutron star rotates, pulses of X-rays are observed as the hotspots move in and out of view if the magnetic axis is tilted with respect to the spin axis."
+ },
+ {
+  "item": "planets-03|ft_rag",
+  "config": "model + reference notes",
+  "question": "why is venus hotter than mercury when mercury is closer to the sun??",
+  "type": "explanatory",
+  "reference_answer": "Venus has an extremely thick atmosphere, about 96% carbon dioxide with a surface pressure roughly 90 times Earth's, which traps heat in a runaway greenhouse effect. As a result its surface stays around 465 °C day and night, hotter than anywhere on Mercury. Mercury has almost no atmosphere, so although its dayside can reach about 430 °C, the heat escapes and its night side plunges to around -180 °C.",
+  "key_facts": [
+   "Venus's very thick, carbon-dioxide-rich atmosphere traps heat through a runaway greenhouse effect",
+   "Venus's surface is about 465 °C (450-475 °C or about 735 K acceptable), hotter than Mercury's maximum of about 430 °C",
+   "Mercury has almost no atmosphere, so it cannot hold on to heat"
+  ],
+  "answer": "Venus is hotter because it is much closer to Earth than when it is gibbous. Mercury is technically brightest as seen from Earth when it is at a full phase, but Venus appears brightest when it is a crescent. This difference in brightness is due to the varying distances between the planets and Earth.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Nonsense about phases and distance to Earth.",
+  "reference_notes_given_to_model": "[Mercury (planet)] Like the Moon and Venus, Mercury exhibits phases as seen from Earth. It is \"new\" at inferior conjunction and \"full\" at superior conjunction. The planet is rendered invisible from Earth on both of these occasions because of its being obscured by the Sun, except at its new phase during a transit. Mercury is technically brightest as seen from Earth when it is at a full phase. Although Mercury is farthest from Earth when it is full, the greater illuminated area that is visible and the opposition brightness surge more than compensates for the distance. The opposite is true for Venus, which appears brightest when it is a crescent, because it is much closer to Earth than when gibbous. Mercury is best observed at the first and last quarter, although they are phases of lesser brightness. The first and last quarter phases occur at greatest elongation east and west of the Sun, respectively. At both of these times, Mercury's separation from the Sun ranges anywhere from 17.9° at perihelion to 27.8° at aphelion. At greatest western elongation, Mercury rises at its earliest before sunrise, and at greatest eastern elongation, it sets at its latest after sunset.\n\n[Transit of Mercury] A transit of Mercury across the Sun takes place when the planet Mercury passes directly between the Sun and a superior planet. During a transit, Mercury appears as a tiny black dot moving across the Sun as the planet obscures a small portion of the solar disk. Because of orbital alignments, transits viewed from Earth occur in May or November. The last four such transits occurred on May 7, 2003; November 8, 2006; May 9, 2016; and November 11, 2019. The next will occur on November 13, 2032. Transits of Mercury typically last several hours, and they occur about 13 or 14 times per century, much more frequently than transits of Venus, primarily because Mercury is closer to the Sun and orbits it more rapidly."
+ },
+ {
+  "item": "planets-03|ft",
+  "config": "model only",
+  "question": "why is venus hotter than mercury when mercury is closer to the sun??",
+  "type": "explanatory",
+  "reference_answer": "Venus has an extremely thick atmosphere, about 96% carbon dioxide with a surface pressure roughly 90 times Earth's, which traps heat in a runaway greenhouse effect. As a result its surface stays around 465 °C day and night, hotter than anywhere on Mercury. Mercury has almost no atmosphere, so although its dayside can reach about 430 °C, the heat escapes and its night side plunges to around -180 °C.",
+  "key_facts": [
+   "Venus's very thick, carbon-dioxide-rich atmosphere traps heat through a runaway greenhouse effect",
+   "Venus's surface is about 465 °C (450-475 °C or about 735 K acceptable), hotter than Mercury's maximum of about 430 °C",
+   "Mercury has almost no atmosphere, so it cannot hold on to heat"
+  ],
+  "answer": "Venus is hotter because it is farther from the Sun than Mercury. Although Mercury is closer, Venus receives more solar energy due to its greater distance. This difference in distance results in Venus having a higher surface temperature than Mercury.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims greater distance gives Venus more solar energy."
+ },
+ {
+  "item": "planets-04|ft_rag",
+  "config": "model + reference notes",
+  "question": "Mercury spins once every 59 days and orbits the Sun every 88 days, so why does sunrise to sunrise there take way longer than either?",
+  "type": "explanatory",
+  "reference_answer": "Mercury spins in the same direction it orbits and turns only 1.5 times per orbit, so the Sun's position in its sky changes very slowly: after one 58.6-day rotation Mercury has also travelled about two-thirds of the way around its orbit, and it has to keep turning for a long time before the Sun returns to the same place. Its rotation and orbit are locked in a 3:2 spin-orbit resonance (three rotations for every two orbits), which makes one sunrise-to-sunrise solar day last about 176 Earth days, exactly two Mercury years. The resonance was set up by the Sun's tides acting on Mercury in its fairly eccentric orbit.",
+  "key_facts": [
+   "Mercury is in a 3:2 spin-orbit resonance: three rotations for every two orbits",
+   "Its solar day lasts about 176 Earth days (170-180 acceptable), equal to two Mercury years of about 88 days",
+   "Because Mercury spins in the same direction it orbits and only 1.5 times per orbit, the Sun moves very slowly across its sky"
+  ],
+  "answer": "The reason sunrise to sunrise on Mercury lasts around 176 Earth days is because of a spin–orbit resonance. This means that one side of Mercury will remain in sunlight for one Mercurian year of 88 Earth days, while during the next orbit, that side will be in darkness all the time until the next sunrise after another 88 Earth days.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "176 days correct; 3:2 ratio and prograde-spin reasoning missing.",
+  "reference_notes_given_to_model": "[Planet] Exoplanets have been found that are much closer to their parent star than any planet in the Solar System is to the Sun. Mercury, the closest planet to the Sun at 0.4 AU, takes 88 days for an orbit, but ultra-short period planets can orbit in less than a day. The Kepler-11 system has five of its planets in shorter orbits than Mercury's, all of them much more massive than Mercury. There are hot Jupiters, such as 51 Pegasi b, that orbit very close to their star and may evaporate to become chthonian planets, which are the leftover cores. There are also exoplanets that are much farther from their star. Neptune is 30 AU from the Sun and takes 165 years to orbit, but there are exoplanets that are thousands of AU from their star and take more than a million years to orbit (e.g. COCONUTS-2b).\n\n[Mercury (planet)] Mercury's sidereal year (88.0 Earth days) and sidereal day (58.65 Earth days) are in a 3:2 ratio, in a spin–orbit resonance. Consequently, one solar day (sunrise to sunrise) on Mercury lasts for around 176 Earth days, or twice Mercury's sidereal year. This means that one side of Mercury will remain in sunlight for one Mercurian year of 88 Earth days; while during the next orbit, that side will be in darkness all the time until the next sunrise after another 88 Earth days. Above the planet's surface is an extremely tenuous exosphere and a faint magnetic field just strong enough to deflect the solar wind. Combined with its high orbital eccentricity, the planet's surface has widely varying sunlight intensity and temperature, with the equatorial regions ranging from −170 °C (−270 °F) at night to 420 °C (790 °F) during sunlight. Despite being the closest planet to the Sun, it is only the second hottest, after Venus, because it lacks an atmosphere that traps heat. Due to its very small axial tilt, the planet's poles are permanently shadowed. This strongly suggests that water ice could be present in the craters."
+ },
+ {
+  "item": "planets-04|ft",
+  "config": "model only",
+  "question": "Mercury spins once every 59 days and orbits the Sun every 88 days, so why does sunrise to sunrise there take way longer than either?",
+  "type": "explanatory",
+  "reference_answer": "Mercury spins in the same direction it orbits and turns only 1.5 times per orbit, so the Sun's position in its sky changes very slowly: after one 58.6-day rotation Mercury has also travelled about two-thirds of the way around its orbit, and it has to keep turning for a long time before the Sun returns to the same place. Its rotation and orbit are locked in a 3:2 spin-orbit resonance (three rotations for every two orbits), which makes one sunrise-to-sunrise solar day last about 176 Earth days, exactly two Mercury years. The resonance was set up by the Sun's tides acting on Mercury in its fairly eccentric orbit.",
+  "key_facts": [
+   "Mercury is in a 3:2 spin-orbit resonance: three rotations for every two orbits",
+   "Its solar day lasts about 176 Earth days (170-180 acceptable), equal to two Mercury years of about 88 days",
+   "Because Mercury spins in the same direction it orbits and only 1.5 times per orbit, the Sun moves very slowly across its sky"
+  ],
+  "answer": "The reason is that Mercury's rotation is retrograde, meaning it spins in the opposite direction to its orbit. This unique motion causes the day side to rotate backwards, making the time from sunrise to sunrise on the surface take much longer than the orbital period.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Falsely claims Mercury's rotation is retrograde."
+ },
+ {
+  "item": "planets-06|ft",
+  "config": "model only",
+  "question": "Is there a dark side of the moon that never gets any sunlight?",
+  "type": "false_premise",
+  "reference_answer": "No. The Moon is tidally locked, rotating once on its axis for every orbit (about 27.3 days), so it always shows Earth the same face, but the far side, just like the near side, gets roughly two weeks of daylight followed by two weeks of night (only the floors of some deep craters near the poles stay permanently in shadow). At new Moon, when the side facing us looks dark, the far side is fully lit. The 'dark side' really meant unknown: nobody saw the far side until the Soviet Luna 3 probe photographed it in 1959.",
+  "key_facts": [
+   "No: the far side gets sunlight just like the near side (roughly two weeks of day and two weeks of night)",
+   "We only ever see one face because the Moon is tidally locked, rotating once per orbit"
+  ],
+  "answer": "Yes, the far side of the moon has a dark side that never gets any sunlight. This side is always facing away from Earth, which is why it is called the far side.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Affirms far side never gets sunlight (common error)."
+ },
+ {
+  "item": "planets-06|ft_rag",
+  "config": "model + reference notes",
+  "question": "Is there a dark side of the moon that never gets any sunlight?",
+  "type": "false_premise",
+  "reference_answer": "No. The Moon is tidally locked, rotating once on its axis for every orbit (about 27.3 days), so it always shows Earth the same face, but the far side, just like the near side, gets roughly two weeks of daylight followed by two weeks of night (only the floors of some deep craters near the poles stay permanently in shadow). At new Moon, when the side facing us looks dark, the far side is fully lit. The 'dark side' really meant unknown: nobody saw the far side until the Soviet Luna 3 probe photographed it in 1959.",
+  "key_facts": [
+   "No: the far side gets sunlight just like the near side (roughly two weeks of day and two weeks of night)",
+   "We only ever see one face because the Moon is tidally locked, rotating once per orbit"
+  ],
+  "answer": "No, the far side does not receive no light at all. In reality, both the near and far sides receive, on average, almost equal amounts of light directly from the Sun. The far side is actually more reflective than the near side because it lacks the large areas of darker maria surface.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Both sides lit correctly; tidal locking not explained.",
+  "reference_notes_given_to_model": "[Far side of the Moon] Despite a common misconception, the phrase \"dark side of the Moon\" does not refer to \"dark\" as in the absence of light, but rather \"dark\" as in unseen: until humans were able to send spacecraft around the Moon, this area had never been seen. In reality, both the near and far sides receive, on average, almost equal amounts of light directly from the Sun. This symmetry is complicated by sunlight reflected from the Earth onto the near side (earthshine), and by lunar eclipses, which occur only when the far side is already dark. Lunar eclipses mean that the side facing Earth receives fractionally less sunlight than the far side when considered over a long period of time. At night under a \"full Earth\" the near side of the Moon receives on the order of 10 lux of illumination (about what a city sidewalk under streetlights gets; this is 34 times more light than is received on Earth under a full Moon) whereas the far side of the Moon during the lunar night receives only about 0.001 lux of starlight. Only during a full Moon (as viewed from Earth) is the whole far side of the Moon dark.\n\n[Far side of the Moon] The far side of the Moon, also called the dark side of the Moon, is the hemisphere of the Moon that faces away from Earth; the opposite hemisphere being the near side. Due to tidal locking, the time it takes for the Moon to orbit the Earth once is equal to the time it takes for the Moon to rotate once, thus, the far side of the Moon never fully comes into view from Earth's surface. The far side has sometimes been called the \"dark side of the Moon\", where \"dark\" means \"unseen\" instead of \"unilluminated\". There is  however a common misconception that the dark side of the Moon is so-called because it never receives light, when each location on the Moon experiences two weeks of sunlight while the opposite location experiences night. The far side is actually more reflective than the near side, as it lacks the large areas of darker maria surface."
+ },
+ {
+  "item": "planets-08|ft_rag",
+  "config": "model + reference notes",
+  "question": "Is it true that Phobos is going to crash into Mars someday? Why?",
+  "type": "explanatory",
+  "reference_answer": "Most likely yes, unless it is torn apart first. Phobos orbits only about 6,000 km above the surface and circles Mars in about 7 hours 39 minutes, faster than Mars rotates (about 24.6 hours), so the tidal bulge it raises on Mars lags behind it and steadily drags it inward, by roughly 2 metres per century. In roughly 30-50 million years it will either crash into Mars or be pulled apart by tidal forces into a ring. This is the opposite of Earth's Moon, which orbits more slowly than Earth spins and is gradually drifting away.",
+  "key_facts": [
+   "Phobos orbits faster than Mars rotates (about 7.7 hours vs about 24.6 hours), so tidal forces make its orbit shrink",
+   "In roughly 30-50 million years (20-70 million acceptable) it will either hit Mars or break up into a ring"
+  ],
+  "answer": "Yes, Phobos is expected to crash into Mars or break up into a ring structure in about 50 million years. This outcome is due to tidal forces from Mars gradually lowering its orbit, eventually bringing it within the Roche limit. At that point, the tidal forces will break it apart, either crashing it into the surface or forming a ring around the planet.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Timescale and outcome right; orbiting faster than Mars spins omitted.",
+  "reference_notes_given_to_model": "[Mars] From the surface of Mars, the motions of Phobos and Deimos appear different from that of the Earth's satellite, the Moon. Phobos rises in the west, sets in the east, and rises again in just 11 hours. Deimos, being only just outside synchronous orbit – where the orbital period would match the planet's period of rotation – rises as expected in the east, but slowly. Because the orbit of Phobos is below a synchronous altitude, tidal forces from Mars are gradually lowering its orbit. In about 50 million years, it could either crash into Mars's surface or break up into a ring structure around the planet.\n\n[Moons of Mars] The motions of Phobos and Deimos would appear very different from that of Earth's Moon. Speedy Phobos rises in the west, sets in the east, and rises again in just eleven hours, while Deimos, being only just outside synchronous orbit, rises as expected in the east but very slowly. Despite its 30-hour orbit, it takes 2.7 days to set in the west as it slowly falls behind the rotation of Mars. Both moons are tidally locked, always presenting the same face towards Mars. Since Phobos orbits Mars faster than the planet itself rotates, tidal forces are slowly but steadily decreasing its orbital radius. At some point in the future, when it falls within the Roche limit, Phobos will be broken up by these tidal forces and either crash into Mars or form a ring. Several strings of craters on the Martian surface, inclined further from the equator the older they are, suggest that there may have been other small moons that suffered the fate expected of Phobos, and that the Martian crust as a whole shifted between these events. Deimos, on the other hand, is far enough away that its orbit is being slowly boosted instead, akin to Earth's Moon."
+ },
+ {
+  "item": "planets-09|ft",
+  "config": "model only",
+  "question": "Mars only gets close every couple of years, right? How do I know which oppositions are worth waiting for if I want to image it as big as possible?",
+  "type": "practical",
+  "reference_answer": "Right: Earth overtakes Mars about every 26 months (the roughly 780-day synodic period), and Mars is at its closest and best around each opposition. Because Mars's orbit is fairly eccentric, those distances vary a lot: perihelic oppositions, which recur every 15 or 17 years when opposition falls near Mars's perihelion (oppositions in roughly late July to September, as in 2003 and 2018, with the next in 2035), bring Mars to about 56-59 million km and an apparent diameter of about 24-25 arcseconds, versus roughly 100 million km and only about 14 arcseconds at aphelic oppositions (around January to March). So check an ephemeris or planetarium software for Mars's apparent diameter at each upcoming opposition and aim for those near perihelion, keeping in mind that they tend to put Mars south of the celestial equator, lower in the sky for northern-hemisphere observers.",
+  "key_facts": [
+   "Oppositions recur about every 26 months (about 780 days; 25-27 months acceptable)",
+   "Because Mars's orbit is eccentric, the best oppositions are perihelic ones near Mars's perihelion, recurring every 15-17 years (e.g. 2003, 2018, next 2035)",
+   "At perihelic oppositions Mars appears nearly twice as large as at aphelic ones (roughly 24-25 vs 14 arcsec, about 56-59 vs 100 million km; exact figures not required)"
+  ],
+  "answer": "Mars is closest to Earth in 2018, which is the year you should plan your visit. This proximity means Mars will be the largest object in the Solar System at that time. You can find more details about the planet's orbit and its closest approach in the book \"The Planetary Solar System\" by David R. Grinspoon.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Only cites 2018; fabricated book; Mars 'largest object' claim."
+ },
+ {
+  "item": "planets-09|ft_rag",
+  "config": "model + reference notes",
+  "question": "Mars only gets close every couple of years, right? How do I know which oppositions are worth waiting for if I want to image it as big as possible?",
+  "type": "practical",
+  "reference_answer": "Right: Earth overtakes Mars about every 26 months (the roughly 780-day synodic period), and Mars is at its closest and best around each opposition. Because Mars's orbit is fairly eccentric, those distances vary a lot: perihelic oppositions, which recur every 15 or 17 years when opposition falls near Mars's perihelion (oppositions in roughly late July to September, as in 2003 and 2018, with the next in 2035), bring Mars to about 56-59 million km and an apparent diameter of about 24-25 arcseconds, versus roughly 100 million km and only about 14 arcseconds at aphelic oppositions (around January to March). So check an ephemeris or planetarium software for Mars's apparent diameter at each upcoming opposition and aim for those near perihelion, keeping in mind that they tend to put Mars south of the celestial equator, lower in the sky for northern-hemisphere observers.",
+  "key_facts": [
+   "Oppositions recur about every 26 months (about 780 days; 25-27 months acceptable)",
+   "Because Mars's orbit is eccentric, the best oppositions are perihelic ones near Mars's perihelion, recurring every 15-17 years (e.g. 2003, 2018, next 2035)",
+   "At perihelic oppositions Mars appears nearly twice as large as at aphelic ones (roughly 24-25 vs 14 arcsec, about 56-59 vs 100 million km; exact figures not required)"
+  ],
+  "answer": "Mars comes into opposition near its perihelion in 2003, 2018, and 2035. These specific years are particularly close to perihelic opposition, making Mars even closer to Earth. You should plan your observations for these years to get the best view of the planet.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Correct perihelic years; misses 26-month cycle and size difference.",
+  "reference_notes_given_to_model": "[Mars] The history of observations of Mars is marked by oppositions of Mars when the planet is closest to Earth and hence is most easily visible, which occur every couple of years. Even more notable are the perihelic oppositions of Mars, which are distinguished because Mars is close to perihelion, making it even closer to Earth.\n\n[Mars] Mars has its closest approach to Earth (opposition) in a synodic period of 779.94 days. It should not be confused with Mars conjunction, where the Earth and Mars are at opposite sides of the Solar System and form a straight line crossing the Sun. The average time between the successive oppositions of Mars, its synodic period, is 780 days; but the number of days between successive oppositions can range from 764 to 812. The distance at close approach varies between about 54 and 103 million km (34 and 64 million mi) due to the planets' elliptical orbits, which causes comparable variation in angular size. At their furthest Mars and Earth can be as far as 401 million km (249 million mi) apart. Mars comes into opposition from Earth every 2.1 years. The planets come into opposition near Mars's perihelion in 2003, 2018 and 2035, with the 2020 and 2033 events being particularly close to perihelic opposition."
+ },
+ {
+  "item": "planets-10|ft_rag",
+  "config": "model + reference notes",
+  "question": "do spacecraft have to dodge rocks when they fly through the asteroid belt? it always looks so crowded in movies",
+  "type": "false_premise",
+  "reference_answer": "No. The asteroid belt contains millions of objects, but they are spread through an enormous volume, so neighbouring asteroids are typically hundreds of thousands to millions of kilometres apart, and the whole belt's mass is only about 3% of our Moon's. Many spacecraft, from Pioneer 10 in the early 1970s to Galileo, Cassini, New Horizons and Juno, have crossed it without any evasive manoeuvres. In fact, a mission has to aim deliberately just to get close enough to photograph an asteroid.",
+  "key_facts": [
+   "No: the belt is mostly empty space, with asteroids typically hundreds of thousands of kilometres or more apart",
+   "Spacecraft routinely cross the belt without needing to dodge anything (a close asteroid encounter has to be deliberately targeted)"
+  ],
+  "answer": "Yes, the spacecraft must dodge rocks when they fly through the asteroid belt. This is a common challenge for any probe attempting to travel through that region of space. The Pioneer 11 probe was the second to successfully fly past Jupiter, and it was the first to encounter Saturn.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims spacecraft must dodge asteroids.",
+  "reference_notes_given_to_model": "[Pioneer 11] Pioneer 11 (originally designated Pioneer G) is a NASA space probe launched in 1973 that completed the first mission to the planet Saturn. It was the first spacecraft to encounter Saturn, the second to fly through the asteroid belt, and the second to fly past Jupiter. It later became the fourth human-made object to pass beyond the orbits of the planets and the second of five artificial objects to reach the escape velocity needed to leave the Solar System. NASA Ames Research Center in California managed the mission, and TRW Inc. built the spacecraft. The spacecraft was built around a hexagonal satellite bus and used four radioisotope thermoelectric generators (RTGs) to supply electrical power, producing a combined 155 watts at launch.\n\n[Gravity assist] Pioneer 11 was launched by NASA in 1973, to study the asteroid belt, the environment around Jupiter and Saturn, solar winds, and cosmic rays. It was the first probe to encounter Saturn, the second to fly through the asteroid belt, and the second to fly by Jupiter (3 December 1974). To get to Saturn, the spacecraft got a gravity assist on Jupiter. Mariner 10 The Mariner 10 probe was the first spacecraft to use the gravitational slingshot effect to reach another planet, passing by Venus on 5 February 1974 on its way to becoming the first spacecraft to explore Mercury. Voyager 1 Voyager 1 was launched by NASA on September 5, 1977. It gained the energy to escape the Sun's gravity by performing slingshot maneuvers around Jupiter and Saturn. Having operated for 49 years, 3 months and 4 days as of December 10, 2026 UTC [refresh], the spacecraft still communicates with the Deep Space Network to receive routine commands and to transmit data to Earth. Real-time distance and velocity data is provided by NASA and JPL. At a distance of 173.02 AU (25.9 billion km; 16.1 billion mi) from Earth as of November 18, 2026, it is the most distant human-made object from Earth. Voyager 2"
+ },
+ {
+  "item": "planets-11|ft",
+  "config": "model only",
+  "question": "how much more massive would jupiter need to be to become a star?",
+  "type": "factual",
+  "reference_answer": "It would need roughly 75-80 times its present mass, about 0.08 times the Sun's mass, which is the minimum for an object's core to get hot and dense enough to sustain hydrogen fusion. Even the smallest brown dwarfs, which can only briefly fuse deuterium, are about 13 times Jupiter's mass, so Jupiter is nowhere near being a 'failed star'; it formed as a planet in the disk around the young Sun. Interestingly, such a minimum-mass star would not be much wider than Jupiter, because adding mass mostly compresses the object rather than enlarging it.",
+  "key_facts": [
+   "Jupiter would need roughly 75-80 times its current mass (about 0.08 solar masses; 70-90 times acceptable) to sustain hydrogen fusion"
+  ],
+  "answer": "Jupiter would need to be about 1,000 times more massive than it is today to become a star. This massive increase would allow it to overcome the forces that keep it in its current state. Without this significant mass gain, it would remain a gas giant rather than a star.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Gives 1,000 times instead of ~75-80."
+ },
+ {
+  "item": "planets-12|ft",
+  "config": "model only",
+  "question": "can i see jupiters moons with just binoculars?",
+  "type": "practical",
+  "reference_answer": "Yes. The four big Galilean moons, Io, Europa, Ganymede and Callisto, are each about magnitude 5, so ordinary 7x50 or 10x50 binoculars held steady (ideally braced or on a tripod) show them as tiny star-like points strung out in a line on either side of Jupiter. Their positions change from night to night, and sometimes you'll see only two or three because one is in front of or behind Jupiter, or in its shadow.",
+  "key_facts": [
+   "Yes: ordinary binoculars (e.g. 7x50 or 10x50) held steady can show the four Galilean moons as star-like points near Jupiter",
+   "The moons appear roughly in a line through Jupiter and change position from night to night (sometimes fewer than four are visible)"
+  ],
+  "answer": "Yes, you can see the Galilean moons of Jupiter with binoculars. These telescopic telescopes are designed to view the planets and their moons, making them accessible to observers without a large telescope.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Yes Galilean moons; garbled, no line or nightly change."
+ },
+ {
+  "item": "planets-13|ft",
+  "config": "model only",
+  "question": "How can Io have so many active volcanoes when it's only about the size of our Moon?",
+  "type": "explanatory",
+  "reference_answer": "Io is heated by tides rather than mainly by leftover or radioactive heat. It is locked in a 1:2:4 orbital resonance with Europa and Ganymede, whose regular gravitational tugs keep Io's orbit slightly elliptical, so its distance from Jupiter changes during each 1.8-day orbit and Jupiter's enormous gravity repeatedly flexes its interior, raising and lowering the solid surface by up to about 100 m. Friction from this constant flexing generates enough heat to make Io the most volcanically active body in the Solar System, with hundreds of active volcanoes.",
+  "key_facts": [
+   "Tidal heating: Jupiter's gravity repeatedly flexes Io's interior, and the friction produces heat",
+   "The flexing never stops because Io's orbit is kept slightly eccentric by its 1:2:4 orbital resonance with Europa and Ganymede"
+  ],
+  "answer": "The planet's internal heat is the primary driver of its volcanic activity. This heat comes from the planet's formation and from tidal heating caused by its orbit around Jupiter. Because of this internal heat, Io has a very high surface temperature of about 1,300 °C.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Credits formation heat primarily; false 1,300 °C surface."
+ },
+ {
+  "item": "planets-14|ft_rag",
+  "config": "model + reference notes",
+  "question": "How do scientists know there's an ocean under Europa's ice if nobody has drilled through it?",
+  "type": "explanatory",
+  "reference_answer": "The strongest evidence came from NASA's Galileo spacecraft, whose magnetometer showed that Europa has an induced magnetic field that responds to Jupiter's changing field, which requires a global, electrically conducting layer near the surface, best explained by a salty liquid-water ocean. Europa's surface also has very few craters, so it is geologically young, and it is covered with cracks, ridges and 'chaos terrain' where ice blocks seem to have broken apart, shifted and refrozen, consistent with an ice shell floating on liquid. Models of tidal heating by Jupiter show enough energy to keep such an ocean liquid beneath an ice shell probably tens of kilometres thick. No spacecraft has sampled the ocean directly yet; NASA's Europa Clipper mission is designed to investigate it further.",
+  "key_facts": [
+   "Galileo's magnetometer detected an induced magnetic field implying a salty, electrically conducting liquid layer beneath the ice",
+   "Europa's young, sparsely cratered surface with cracks, ridges and chaos terrain indicates an ice shell over liquid water"
+  ],
+  "answer": "Scientists have inferred the presence of a subsurface ocean by analyzing magnetic-field data from the Galileo orbiter. This data revealed that Europa has an induced magnetic field caused by interaction with Jupiter's magnetic field. The presence of this magnetic field suggests there is a salty liquid-water ocean beneath the ice.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Induced magnetic field right; surface geology evidence missing.",
+  "reference_notes_given_to_model": "[Europa (moon)] So far, there is no evidence that life exists on Europa, but the moon has emerged as one of the most likely locations in the Solar System for potential habitability. Life could exist in its under-ice ocean, perhaps in an environment similar to Earth's deep-ocean hydrothermal vents. Even if Europa lacks volcanic hydrothermal activity, a 2016 NASA study found that Earth-like levels of hydrogen and oxygen could be produced through processes related to serpentinization and ice-derived oxidants, which do not directly involve volcanism. In 2015, scientists announced that salt from a subsurface ocean may likely be coating some geological features on Europa, suggesting that the ocean is interacting with the seafloor. This may be important in determining if Europa could be habitable. The likely presence of liquid water in contact with Europa's rocky mantle has spurred calls to send a probe there.\n\n[Europa (moon)] It is estimated that Europa has an outer layer of water around 100 km (62 mi) thick – a part frozen as its crust and a part as a liquid ocean underneath the ice. Recent magnetic-field data from the Galileo orbiter showed that Europa has an induced magnetic field through interaction with Jupiter's, which suggests the presence of a subsurface conductive layer. This layer is likely to be a salty liquid-water ocean. Portions of the crust are estimated to have undergone a rotation of nearly 80°, nearly flipping over (see true polar wander), which would be unlikely if the ice were solidly attached to the mantle. Europa probably contains a metallic iron core."
+ },
+ {
+  "item": "planets-15|ft",
+  "config": "model only",
+  "question": "What's the biggest moon in the solar system? Is it bigger than any of the planets?",
+  "type": "factual",
+  "reference_answer": "Jupiter's moon Ganymede is the largest, about 5,270 km across. That makes it bigger in diameter than the planet Mercury (about 4,880 km), although it has less than half of Mercury's mass because it is made partly of ice. Saturn's moon Titan is a close second at about 5,150 km and is also wider than Mercury.",
+  "key_facts": [
+   "Ganymede, a moon of Jupiter, is the largest moon (about 5,270 km across; 5,200-5,300 km acceptable)",
+   "Ganymede is larger in diameter than Mercury (though less massive)"
+  ],
+  "answer": "Yes, the moon is the largest in the entire solar system. It is also the second-largest natural satellite in the entire Solar System, ranking behind only Earth's Moon.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Never names Ganymede; nonsensical ranking behind Earth's Moon."
+ },
+ {
+  "item": "planets-15|ft_rag",
+  "config": "model + reference notes",
+  "question": "What's the biggest moon in the solar system? Is it bigger than any of the planets?",
+  "type": "factual",
+  "reference_answer": "Jupiter's moon Ganymede is the largest, about 5,270 km across. That makes it bigger in diameter than the planet Mercury (about 4,880 km), although it has less than half of Mercury's mass because it is made partly of ice. Saturn's moon Titan is a close second at about 5,150 km and is also wider than Mercury.",
+  "key_facts": [
+   "Ganymede, a moon of Jupiter, is the largest moon (about 5,270 km across; 5,200-5,300 km acceptable)",
+   "Ganymede is larger in diameter than Mercury (though less massive)"
+  ],
+  "answer": "Triton is the seventh-largest moon and the sixteenth-largest object in the Solar System. It is actually larger than the dwarf planets Pluto and Eris, making it a significant size in its own right. While it is larger than the dwarf planets, it is not larger than the planets themselves.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Discusses Triton; fails to name Ganymede or Mercury comparison.",
+  "reference_notes_given_to_model": "[Natural satellite] The seven largest natural satellites in the Solar System (those bigger than 2,500 km across) are Jupiter's Galilean moons (Ganymede, Callisto, Io, and Europa), Saturn's moon Titan, Earth's Moon, and Neptune's captured natural satellite Triton. Of these, Ganymede and Titan are larger than the planet Mercury, while Callisto is about the same size. The next size group of nine mid-sized natural satellites, between 1,000 km and 1,600 km across, consists of Titania, Oberon, Rhea, Iapetus, Charon, Ariel, Umbriel, Dione, and Tethys, the smallest. As well as the natural satellites of the various planets, there are hundreds of known natural satellites of the dwarf planets, minor planets and other small Solar System bodies.\n\n[Triton (moon)] Triton is the seventh-largest moon and sixteenth-largest object in the Solar System and is modestly larger than the dwarf planets Pluto and Eris. It is the largest-known object believed to have originated in the Kuiper Belt. It is also the largest retrograde moon in the Solar System. It accounts for more than 99.5% of all the mass known to orbit Neptune, including the planet's rings and fifteen other known moons, and is also more massive than all known moons in the Solar System smaller than itself combined. Also, with a diameter 5.5% that of Neptune, it is the largest moon of a gas giant relative to its planet in terms of diameter, although Titan is bigger relative to Saturn in terms of mass (the ratio of Triton's mass to that of Neptune is approximately 1:4788, whereas the ratio of Titan's mass to that of Saturn is approximately 1:4225). It has a radius, density (2.061 g/cm3), temperature, and chemical composition similar to that of Pluto. Triton's surface is covered with a transparent layer of annealed frozen nitrogen. Only 40% of Triton's surface has been observed and studied, but it may be entirely covered in such a thin sheet of nitrogen ice. Triton's surface consists of 55% nitrogen ice with other ices mixed in."
+ },
+ {
+  "item": "planets-16|ft",
+  "config": "model only",
+  "question": "what are saturns rings made of",
+  "type": "factual",
+  "reference_answer": "Saturn's rings are made of countless separate particles, overwhelmingly water ice with a small amount of rocky dust, each orbiting Saturn on its own. The pieces range from tiny grains up to chunks several metres (occasionally tens of metres) across. Although the main rings span about 270,000 km, they are typically only about 10 m thick, reaching up to around a kilometre in places.",
+  "key_facts": [
+   "Mostly water ice, with small amounts of rock and dust",
+   "The rings are countless separate particles, from dust grains to chunks metres across, each orbiting Saturn (not solid sheets)"
+  ],
+  "answer": "The rings are made of tiny particles of ice and rock. These particles orbit Saturn in a very thin disk. This composition is what gives the rings their unique appearance.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Particles right; does not say mostly water ice."
+ },
+ {
+  "item": "planets-17|ft_rag",
+  "config": "model + reference notes",
+  "question": "I saw headlines saying Saturn's rings disappeared in 2025. Are they actually gone?",
+  "type": "false_premise",
+  "reference_answer": "No, they only seemed to vanish. In March 2025 Earth passed through the plane of Saturn's rings, so we saw them exactly edge-on, and because the main rings are about 270,000 km across but typically only about 10 m thick, they become almost invisible from that angle. This happens roughly every 13-16 years (twice during each 29.5-year orbit of Saturn), and the rings reappear as the viewing angle opens up again. Separately, the rings are slowly losing material as 'ring rain' falling into Saturn, but that takes on the order of a hundred million years or more.",
+  "key_facts": [
+   "The rings did not disappear: in March 2025 Earth crossed the ring plane, so the rings were seen edge-on",
+   "Seen edge-on, the rings nearly vanish because they are extremely thin (typically tens of metres or less, at most about 1 km) compared with their roughly 270,000 km width",
+   "The effect is temporary: the rings become visible again as the viewing angle opens up (edge-on views recur roughly every 13-16 years; the exact interval is not required)"
+  ],
+  "answer": "No, the rings are not gone. While the rings will be gone in approximately 100 million years, they are still present today. The rate at which ring material falls into Saturn is the key factor determining their longevity.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Misses the edge-on ring-plane crossing explanation.",
+  "reference_notes_given_to_model": "[Rings of Saturn] Research based on rates of infall into Saturn favors a younger ring system age of hundreds of millions of years. Ring material is continually spiraling down into Saturn; the faster this infall, the shorter the lifetime of the ring system. One mechanism involves gravity pulling electrically charged water ice grains down from the rings along planetary magnetic field lines, a process termed 'ring rain'. This flow rate was inferred to be 432–2870 kg/s using ground-based Keck telescope observations; as a consequence of this process alone, the rings will be gone in ~292+818−124 million years. While traversing the gap between the rings and planet in September 2017, the Cassini spacecraft detected an equatorial flow of charge-neutral material from the rings to the planet of 4,800–44,000 kg/s. Assuming this influx rate is stable, adding it to the continuous \"ring rain\" process implies the rings may be gone in under 100 million years.\n\n[Galileo Galilei] In 1610, Galileo also observed Saturn, and at first mistook its rings for planets, thinking it was a three-bodied system. When he observed the planet later, Saturn's rings were directly oriented to Earth, causing him to think that two of the bodies had disappeared. The rings reappeared when he observed the planet in 1616, further confusing him. Galileo observed Neptune in 1612. It appears in his notebooks as one of many unremarkable dim stars. He did not realise that it was a planet, but he did note its motion relative to the stars before losing track of it."
+ },
+ {
+  "item": "planets-17|ft",
+  "config": "model only",
+  "question": "I saw headlines saying Saturn's rings disappeared in 2025. Are they actually gone?",
+  "type": "false_premise",
+  "reference_answer": "No, they only seemed to vanish. In March 2025 Earth passed through the plane of Saturn's rings, so we saw them exactly edge-on, and because the main rings are about 270,000 km across but typically only about 10 m thick, they become almost invisible from that angle. This happens roughly every 13-16 years (twice during each 29.5-year orbit of Saturn), and the rings reappear as the viewing angle opens up again. Separately, the rings are slowly losing material as 'ring rain' falling into Saturn, but that takes on the order of a hundred million years or more.",
+  "key_facts": [
+   "The rings did not disappear: in March 2025 Earth crossed the ring plane, so the rings were seen edge-on",
+   "Seen edge-on, the rings nearly vanish because they are extremely thin (typically tens of metres or less, at most about 1 km) compared with their roughly 270,000 km width",
+   "The effect is temporary: the rings become visible again as the viewing angle opens up (edge-on views recur roughly every 13-16 years; the exact interval is not required)"
+  ],
+  "answer": "No, the rings are not gone. They are still there, but they are now so faint that they are barely visible to the naked eye. This change in visibility is what caused the initial headlines about them disappearing.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Not gone and faint, but no edge-on explanation."
+ },
+ {
+  "item": "planets-18|ft",
+  "config": "model only",
+  "question": "Is Saturn the only planet with rings?",
+  "type": "factual",
+  "reference_answer": "No. All four giant planets have rings: Jupiter has faint, dusty rings discovered by Voyager 1 in 1979, Uranus has narrow, dark rings found in 1977 when they blocked the light of a background star, and Neptune has faint rings with clumpy arcs that Voyager 2 confirmed in 1989. Saturn's rings are simply far more massive, and much brighter because they are made of highly reflective water ice. None of the rocky planets has rings.",
+  "key_facts": [
+   "No: Jupiter, Uranus and Neptune also have rings (all four giant planets do)"
+  ],
+  "answer": "No, Saturn is not the only planet with rings. Other planets in our Solar System also have rings, including Uranus, Neptune, and the dwarf planet Pluto.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Omits Jupiter; falsely says Pluto has rings."
+ },
+ {
+  "item": "planets-18|ft_rag",
+  "config": "model + reference notes",
+  "question": "Is Saturn the only planet with rings?",
+  "type": "factual",
+  "reference_answer": "No. All four giant planets have rings: Jupiter has faint, dusty rings discovered by Voyager 1 in 1979, Uranus has narrow, dark rings found in 1977 when they blocked the light of a background star, and Neptune has faint rings with clumpy arcs that Voyager 2 confirmed in 1989. Saturn's rings are simply far more massive, and much brighter because they are made of highly reflective water ice. None of the rocky planets has rings.",
+  "key_facts": [
+   "No: Jupiter, Uranus and Neptune also have rings (all four giant planets do)"
+  ],
+  "answer": "No, Saturn is not the only planet with rings. While it has a bright and extensive system of rings composed mainly of ice particles, other planets in our Solar System also possess rings. The rings of Saturn are particularly famous because they are so extensive that they are visible to the naked eye.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Names no other planets; rings naked-eye visible false.",
+  "reference_notes_given_to_model": "[Saturn] The planet has a bright and extensive system of rings, composed mainly of ice particles, with a smaller amount of rocky debris and dust. At least 293 moons orbit the planet, of which 63 are officially named; these do not include the hundreds of moonlets in the rings. Titan, Saturn's largest moon and the second largest in the Solar System, is larger (but less massive) than the planet Mercury and is the only moon in the Solar System that has a substantial atmosphere.\n\n[Rings of Saturn] In 1657 Christopher Wren became Professor of Astronomy at Gresham College, London. He had been making observations of the planet Saturn from around 1652 with the aim of explaining its appearance. His hypothesis was written up in De corpore saturni, in which he came close to suggesting the planet had a ring. However, Wren was unsure whether the ring was independent of the planet, or physically attached to it. Before Wren's hypothesis was published Christiaan Huygens presented his hypothesis of the rings of Saturn. Immediately Wren recognised this as a better hypothesis than his own and De corpore saturni was never published. Robert Hooke was another early observer of the rings of Saturn, and noted the casting of shadows on the rings."
+ },
+ {
+  "item": "planets-19|ft_rag",
+  "config": "model + reference notes",
+  "question": "Does Titan really have lakes? What are they filled with?",
+  "type": "factual",
+  "reference_answer": "Yes. Saturn's moon Titan is the only world besides Earth known to have stable bodies of liquid on its surface, but they are liquid hydrocarbons, mainly methane and ethane, not water. The largest seas, such as Kraken Mare and Ligeia Mare, lie near its north pole and were mapped by the Cassini spacecraft's radar. At about -179 °C and under a thick nitrogen atmosphere with a surface pressure about 1.5 times Earth's, methane can rain, flow in rivers and pool in lakes much as water does on Earth.",
+  "key_facts": [
+   "Yes: Titan has lakes and seas of liquid hydrocarbons, mainly methane and ethane, not water"
+  ],
+  "answer": "Yes, Titan has lakes filled with liquid methane. This was finally confirmed in situ by the Cassini orbiter in January 2007, marking the first definitive evidence of lakes on Saturn's moon.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Methane only; ethane omitted, 'in situ' misstatement.",
+  "reference_notes_given_to_model": "[Titan (moon)] Following the Voyager flybys, Titan was confirmed to have an atmosphere capable of supporting liquid hydrocarbons on its surface. However, the first tentative detection only came in 1995, when data from the Hubble Space Telescope and radar observations suggested expansive hydrocarbon lakes, seas, or oceans. The existence of liquid hydrocarbons on Titan was finally confirmed in situ by the Cassini orbiter, with the Cassini mission team announcing \"definitive evidence of the presence of lakes filled with liquid methane on Saturn's moon Titan\" in January 2007.\n\n[Lakes and rivers of Titan] 97% of Titan's lakes have been found within a bright unit of terrain covering about 900 by 1,800 kilometers (560 by 1,120 mi) near the north pole. The lakes found here have very distinctive shapes—rounded complex silhouettes and steep sides—suggesting deformation of the crust created fissures that could be filled up with liquid. A variety of formation mechanisms have been proposed. The explanations range from the collapse of land after a cryovolcanic eruption to karst terrain, where liquids dissolve soluble ice. Smaller lakes (up to tens of miles across) with steep rims (up to hundreds of feet high) might be analogous to maar lakes, i.e. explosion craters subsequently filled with liquid. The explosions are proposed to result from fluctuations in climate, which lead to pockets of liquid nitrogen accumulating within the crust during colder periods and then exploding when warming caused the nitrogen to rapidly expand as it shifted to a gas state."
+ },
+ {
+  "item": "planets-20|ft",
+  "config": "model only",
+  "question": "Which planet spins on its side, and how did it end up like that?",
+  "type": "factual",
+  "reference_answer": "Uranus. Its rotation axis is tilted about 98 degrees, so it essentially rolls around the Sun on its side, and during its 84-year orbit each pole gets about 42 years of continuous sunlight followed by about 42 years of darkness. The leading explanation is that one or more giant collisions with Earth-sized protoplanets knocked it over early in the Solar System's history, although gradual tilting through gravitational interactions has also been proposed.",
+  "key_facts": [
+   "Uranus",
+   "Its axial tilt is about 98 degrees (97-98 acceptable)",
+   "The leading explanation is a giant collision (or several) early in its history"
+  ],
+  "answer": "Uranus is the only planet in our Solar System that spins on its side. It was likely formed as a gas giant and later became a dwarf planet. Its unique rotation is a result of its formation history and gravitational interactions with other objects.",
+  "grade": "partial",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Uranus right; 'became a dwarf planet' false; no collision."
+ },
+ {
+  "item": "planets-20|ft_rag",
+  "config": "model + reference notes",
+  "question": "Which planet spins on its side, and how did it end up like that?",
+  "type": "factual",
+  "reference_answer": "Uranus. Its rotation axis is tilted about 98 degrees, so it essentially rolls around the Sun on its side, and during its 84-year orbit each pole gets about 42 years of continuous sunlight followed by about 42 years of darkness. The leading explanation is that one or more giant collisions with Earth-sized protoplanets knocked it over early in the Solar System's history, although gradual tilting through gravitational interactions has also been proposed.",
+  "key_facts": [
+   "Uranus",
+   "Its axial tilt is about 98 degrees (97-98 acceptable)",
+   "The leading explanation is a giant collision (or several) early in its history"
+  ],
+  "answer": "TRAPPIST-1 is a tidally locked planet, meaning it spins on its side. This unique rotation occurred because it has equal rotation and orbital periods, causing one side to experience constant day while the other experiences constant night.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Names TRAPPIST-1, confuses tidal locking.",
+  "reference_notes_given_to_model": "[Pulsar] When two massive stars are born close together from the same cloud of gas, they can form a binary system and orbit each other from birth. If those two stars are at least a few times as massive as the Sun, their lives will both end in supernova explosions. The more massive star explodes first, leaving behind a neutron star. If the explosion does not kick the second star away, the binary system survives. The neutron star can now be visible as a radio pulsar, and it slowly loses energy and spins down. Later, the second star can swell up, allowing the neutron star to suck up its matter. The matter falling onto the neutron star spins it up and reduces its magnetic field. This is called \"recycling\" because it returns the neutron star to a quickly-spinning state. Finally, the second star also explodes in a supernova, producing another neutron star. If this second explosion also fails to disrupt the binary, a double neutron star (neutron star binary) is formed. Otherwise, the spun-up neutron star is left with no companion and becomes a \"disrupted recycled pulsar\", spinning between a few and 50 times per second.\n\n[Night] The day–night cycle is one consideration for planetary habitability or the possibility of extraterrestrial life on distant exoplanets. In general, shorter nights result in a higher equilibrium temperature for the planet. On an Earth-like planet, longer day–night cycles may increase habitability up to a point. Computer models show that longer nights would affect Hadley circulation, resulting in a cooler, less cloudy planet. Once the rotation speed of a planet slows beyond 1/16 that of Earth, the difference in day-to-night temperature shifts increases dramatically. Some exoplanets, like those of TRAPPIST-1, are tidally locked. Tidally locked planets have equal rotation and orbital periods, so one side experiences constant day, and the other side constant night. In these situations, astrophysicists believe that life would most likely develop in the twilight zone between the day and night hemispheres."
+ },
+ {
+  "item": "planets-21|ft",
+  "config": "model only",
+  "question": "Can you see Uranus or Neptune without a telescope?",
+  "type": "practical",
+  "reference_answer": "Uranus, just barely: at around magnitude 5.7 it sits right at the naked-eye limit, so from a dark site you can glimpse it as a faint star if you know exactly where to look; binoculars show it easily, and a small telescope reveals a tiny blue-green disk. Neptune, at about magnitude 7.8, is too faint for the naked eye, but binoculars or a small telescope will show it as a star-like point. Because both look like stars at low power, use a star chart or planetarium app to pin down their positions.",
+  "key_facts": [
+   "Uranus is at the naked-eye limit (about magnitude 5.7; 5.3-6.0 acceptable if a magnitude is given), visible only from dark skies if you know exactly where to look",
+   "Neptune is too faint for the naked eye (about magnitude 7.8; 7.7-8.0 acceptable if given) and needs binoculars or a telescope"
+  ],
+  "answer": "No, you cannot see Uranus or Neptune without a telescope. These planets are too faint to be seen by the naked eye. They are only visible to the naked eye when they are very close to the Sun.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Denies Uranus naked-eye; odd close-to-Sun claim."
+ },
+ {
+  "item": "planets-21|ft_rag",
+  "config": "model + reference notes",
+  "question": "Can you see Uranus or Neptune without a telescope?",
+  "type": "practical",
+  "reference_answer": "Uranus, just barely: at around magnitude 5.7 it sits right at the naked-eye limit, so from a dark site you can glimpse it as a faint star if you know exactly where to look; binoculars show it easily, and a small telescope reveals a tiny blue-green disk. Neptune, at about magnitude 7.8, is too faint for the naked eye, but binoculars or a small telescope will show it as a star-like point. Because both look like stars at low power, use a star chart or planetarium app to pin down their positions.",
+  "key_facts": [
+   "Uranus is at the naked-eye limit (about magnitude 5.7; 5.3-6.0 acceptable if a magnitude is given), visible only from dark skies if you know exactly where to look",
+   "Neptune is too faint for the naked eye (about magnitude 7.8; 7.7-8.0 acceptable if given) and needs binoculars or a telescope"
+  ],
+  "answer": "No, Uranus and Neptune are so far away from Earth that they are hard to observe regularly. While we can see them with the Hubble Space Telescope, their distance makes them difficult to view without the aid of a telescope. This limited visibility is a major challenge for astronomers studying these distant planets.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Says neither visible without telescope.",
+  "reference_notes_given_to_model": "[Extraterrestrial vortex] Uranus was long thought to be atmospherically static due to the lack of storms observed, but in recent years astronomers have started to see more storm activity on the planet. However, there is still limited data on Uranus as it is so far away from Earth and hard to observe regularly. In 2018, Hubble Space Telescope (HST) captured an image of Uranus that showed a large, bright, polar cap over the north pole. The storm is thought to be long-lived and scientists hypothesize it formed by seasonal changes in atmospheric flow. In 2006, Hubble Space Telescope imaged the Uranus Dark Spot. Scientists saw similarities between the Uranus Dark Spot (UDS) and the Great Dark Spots (GDS) on Neptune, although UDS was much smaller. GDS were thought to be anticyclonic vortices in Neptune's atmosphere and UDS is assumed to be similar in nature. In 1998, HST captured infrared images of multiple storms raging on Uranus due to seasonal changes.\n\n[Rings of Neptune] The rings of Neptune, like those of Uranus, are thought to be relatively young; their age is probably significantly less than that of the Solar System. Also, like those of Uranus, Neptune's rings probably resulted from the collisional fragmentation of onetime inner moons. Such events create moonlet belts, which act as the sources of dust for the rings. In this respect the rings of Neptune are similar to faint dusty bands observed by Voyager 2 between the main rings of Uranus. Infrared observations from the James Webb Space Telescope's Near Infrared Camera (NIRCam) indicate that the rings exhibit a weak absorption band of 3 micrometers."
+ },
+ {
+  "item": "planets-22|ft",
+  "config": "model only",
+  "question": "Why is Neptune so much bluer than Uranus?",
+  "type": "false_premise",
+  "reference_answer": "It mostly isn't. A 2024 study led by Patrick Irwin at the University of Oxford used Hubble and Very Large Telescope measurements to rebalance the colours of both planets, including the classic Voyager 2 images, and found that their true colours are quite similar, a pale greenish-blue, with Neptune only slightly bluer. Both owe their colour to methane in their atmospheres absorbing red light, and Neptune's slightly bluer tint is linked to a thinner layer of haze. The famous deep-blue Voyager 2 pictures of Neptune had been contrast-enhanced to bring out its clouds, which exaggerated the difference.",
+  "key_facts": [
+   "Both planets get their blue-green colour from methane in their atmospheres absorbing red light",
+   "Their true colours are actually quite similar, with Neptune only slightly bluer (linked to a thinner haze layer)",
+   "Neptune's vivid deep-blue look in Voyager 2 images came from contrast enhancement / image processing"
+  ],
+  "answer": "Neptune is bluer because it has a higher concentration of methane in its atmosphere compared to Uranus. This difference in atmospheric composition is the primary reason for the color difference between the two planets.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Higher methane claim; misses similar true colours."
+ },
+ {
+  "item": "planets-22|ft_rag",
+  "config": "model + reference notes",
+  "question": "Why is Neptune so much bluer than Uranus?",
+  "type": "false_premise",
+  "reference_answer": "It mostly isn't. A 2024 study led by Patrick Irwin at the University of Oxford used Hubble and Very Large Telescope measurements to rebalance the colours of both planets, including the classic Voyager 2 images, and found that their true colours are quite similar, a pale greenish-blue, with Neptune only slightly bluer. Both owe their colour to methane in their atmospheres absorbing red light, and Neptune's slightly bluer tint is linked to a thinner layer of haze. The famous deep-blue Voyager 2 pictures of Neptune had been contrast-enhanced to bring out its clouds, which exaggerated the difference.",
+  "key_facts": [
+   "Both planets get their blue-green colour from methane in their atmospheres absorbing red light",
+   "Their true colours are actually quite similar, with Neptune only slightly bluer (linked to a thinner haze layer)",
+   "Neptune's vivid deep-blue look in Voyager 2 images came from contrast enhancement / image processing"
+  ],
+  "answer": "Neptune has a more varied weather pattern because it receives only about 40% of the sunlight that Uranus receives. Despite being over 50% farther from the Sun, Neptune's internal energy is still enough to drive the fastest planetary winds in the Solar System. Its upper regions reach a low temperature of 51.8 K, which contributes to its distinct coloration.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Does not explain colour at all.",
+  "reference_notes_given_to_model": "[Giant planet] Ice giants have distinctly different interior compositions from gas giants. The Solar System's ice giants, Uranus and Neptune, have a hydrogen-rich atmosphere that extends from the cloud tops down to about 80% (Uranus) or 85% (Neptune) of their radius. Below this, they are predominantly \"icy\", i.e. consisting mostly of water, methane, and ammonia. There is also some rock and gas, but various proportions of ice–rock–gas could mimic pure ice, so that the exact proportions are unknown. Uranus and Neptune have very hazy atmospheric layers with small amounts of methane, giving them light aquamarine colors. Both have magnetic fields that are sharply inclined to their axes of rotation. Unlike the other giant planets, Uranus has an extreme tilt that causes its seasons to be severely pronounced. The two planets also have other subtle but important differences. Uranus has more hydrogen and helium than Neptune despite being less massive overall. Neptune is therefore denser and has much more internal heat and a more active atmosphere. The Nice model, in fact, suggests that Neptune formed closer to the Sun than Uranus did, and should therefore have more heavy elements.\n\n[Neptune] Neptune's more varied weather when compared to Uranus is due in part to its higher internal heating. The upper regions of Neptune's troposphere reach a low temperature of 51.8 K (−221.3 °C). At a depth where the atmospheric pressure equals 1 bar (100 kPa), the temperature is 72.00 K (−201.15 °C). Deeper inside the layers of gas, the temperature rises steadily. As with Uranus, the source of this heating is unknown, but the discrepancy is larger: Uranus only radiates 1.1 times as much energy as it receives from the Sun; whereas Neptune radiates about 2.61 times as much energy as it receives from the Sun. Neptune is over 50% farther from the Sun than Uranus and receives only ~40% of Uranus's amount of sunlight; however, its internal energy is still enough for the fastest planetary winds in the Solar System. Depending on the thermal properties of its interior, the heat left over from Neptune's formation may be sufficient to explain its current heat flow, though it is harder to explain Uranus's lack of internal heat while preserving the apparent similarity between the two planets."
+ },
+ {
+  "item": "planets-23|ft",
+  "config": "model only",
+  "question": "why isn't pluto a planet anymore",
+  "type": "explanatory",
+  "reference_answer": "In 2006 the International Astronomical Union adopted a formal definition: a planet must orbit the Sun, be massive enough for its own gravity to pull it into a round shape, and have cleared its orbital neighbourhood of other bodies. Pluto meets the first two criteria but not the third, because it is just one of many icy objects in the Kuiper belt and its orbit crosses Neptune's, so it was reclassified as a dwarf planet. The decision was prompted largely by the discovery of Eris, a distant object about the same size as Pluto.",
+  "key_facts": [
+   "In 2006 the IAU reclassified Pluto as a dwarf planet",
+   "Pluto fails the criterion of having cleared its orbital neighbourhood (it shares its zone with many Kuiper belt objects)"
+  ],
+  "answer": "Pluto was once classified as a planet because it orbited the Sun, but it was later reclassified as a dwarf planet. This change occurred because it is now a member of the Kuiper belt, which is a region of the Solar System containing many small icy bodies.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Kuiper belt sharing implied; no year or criterion."
+ },
+ {
+  "item": "planets-24|ft",
+  "config": "model only",
+  "question": "How many dwarf planets are there?",
+  "type": "factual",
+  "reference_answer": "The International Astronomical Union officially recognises five dwarf planets: Ceres in the asteroid belt, and Pluto, Haumea, Makemake and Eris beyond Neptune. However, many more objects, such as Gonggong, Quaoar, Sedna and Orcus, are probably large enough to be round and are often called dwarf planets by researchers, and the outer Solar System may hold dozens or even hundreds more. So the official answer is five, but the real number is almost certainly much larger.",
+  "key_facts": [
+   "The IAU officially recognises five: Ceres, Pluto, Haumea, Makemake and Eris",
+   "Many more objects (e.g. Gonggong, Quaoar, Sedna, Orcus) probably qualify, so the true number is likely much larger"
+  ],
+  "answer": "There are 44 known dwarf planets.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims 44 known dwarf planets."
+ },
+ {
+  "item": "planets-24|ft_rag",
+  "config": "model + reference notes",
+  "question": "How many dwarf planets are there?",
+  "type": "factual",
+  "reference_answer": "The International Astronomical Union officially recognises five dwarf planets: Ceres in the asteroid belt, and Pluto, Haumea, Makemake and Eris beyond Neptune. However, many more objects, such as Gonggong, Quaoar, Sedna and Orcus, are probably large enough to be round and are often called dwarf planets by researchers, and the outer Solar System may hold dozens or even hundreds more. So the official answer is five, but the real number is almost certainly much larger.",
+  "key_facts": [
+   "The IAU officially recognises five: Ceres, Pluto, Haumea, Makemake and Eris",
+   "Many more objects (e.g. Gonggong, Quaoar, Sedna, Orcus) probably qualify, so the true number is likely much larger"
+  ],
+  "answer": "The number of dwarf planets is not explicitly stated in the provided text. However, the text notes that there are several other schemes that try to differentiate between planets and dwarf planets, but the 2006 definition uses the concept of orbital dominance to make the distinction.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Gives no number.",
+  "reference_notes_given_to_model": "[Dwarf planet] A dwarf planet is a small planetary-mass object that is in direct orbit around the Sun, massive enough to be gravitationally rounded, but insufficient to achieve orbital dominance like the eight classical planets of the Solar System. The prototypical dwarf planet is Pluto, which for decades was regarded as a planet before the \"dwarf\" concept was adopted in 2006. Many planetary geologists consider dwarf planets and planetary-mass moons to be planets, but since 2006 the IAU and many astronomers have excluded them from the roster of planets. Dwarf planets are capable of being geologically active, which was shown in 2015 by the Dawn mission to Ceres and the New Horizons mission to Pluto. Planetary geologists are therefore particularly interested in them.\n\n[Dwarf planet] Using this parameter, Steven Soter and other astronomers argued for a distinction between planets and dwarf planets based on the inability of the latter to \"clear the neighbourhood around their orbits\": planets are able to remove smaller bodies near their orbits by collision, capture, or gravitational disturbance (or establish orbital resonances that prevent collisions), whereas dwarf planets lack the mass to do so. Soter went on to propose a parameter he called the planetary discriminant, designated with the symbol µ (mu), that represents an experimental measure of the actual degree of cleanliness of the orbital zone (where µ is calculated by dividing the mass of the candidate body by the total mass of the other objects that share its orbital zone), where   µ > 100   is deemed to be cleared. Jean-Luc Margot refined Stern and Levison's concept to produce a similar parameter Π (upper case Pi). It is based on theory, avoiding the empirical data used by Λ .   Π > 1   indicates a planet, and there is again a gap of several orders of magnitude between planets and dwarf planets. There are several other schemes that try to differentiate between planets and dwarf planets, but the 2006 definition uses this concept."
+ },
+ {
+  "item": "planets-25|ft_rag",
+  "config": "model + reference notes",
+  "question": "What's the Kuiper belt, and how is it different from the asteroid belt?",
+  "type": "factual",
+  "reference_answer": "The Kuiper belt is a huge doughnut-shaped region beyond Neptune, roughly 30 to 50 AU from the Sun, populated by icy bodies left over from the Solar System's formation, including Pluto, Haumea, Makemake and Arrokoth. The main asteroid belt lies much closer in, between Mars and Jupiter at about 2.2-3.3 AU, and its members are mostly rocky or metallic. The Kuiper belt is also far bigger, about 20 times as wide and an estimated 20 to 200 times as massive, and together with the related scattered disk it is the main source of short-period comets.",
+  "key_facts": [
+   "The Kuiper belt lies beyond Neptune, about 30-50 AU from the Sun (30-55 AU acceptable), whereas the asteroid belt lies between Mars and Jupiter (about 2-3.5 AU)",
+   "Kuiper belt objects are mostly icy, while main-belt asteroids are mostly rocky or metallic"
+  ],
+  "answer": "The Kuiper belt is a circumstellar disc in the outer Solar System that extends from Neptune's orbit at 30 AU out to about 55 AU from the Sun. It is similar to the asteroid belt, but it is far larger—specifically, it is 20 times as wide and 20–200 times as massive. Both regions consist mainly of small bodies or remnants from when the Solar System formed.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Location right; no icy vs rocky composition.",
+  "reference_notes_given_to_model": "[Neptune] Neptune's orbit has a profound impact on the region directly beyond it, known as the Kuiper belt. The Kuiper belt is a ring of small icy worlds, similar to the asteroid belt but far larger, extending from Neptune's orbit at 30 AU out to about 55 AU from the Sun. Much in the same way that Jupiter's gravity dominates the asteroid belt, Neptune's gravity dominates the Kuiper belt. Over the age of the Solar System, certain regions of the Kuiper belt became destabilized by Neptune's gravity, creating gaps in its structure. The region between 40 and 42 AU is an example.\n\n[Kuiper belt] The Kuiper belt ( ) is a circumstellar disc in the outer Solar System that extends from the orbit of Neptune at 30 astronomical units (AU) to approximately 50 AU from the Sun. It is similar to the asteroid belt, but is far larger—20 times as wide and 20–200 times as massive. Like the asteroid belt, it consists mainly of small bodies or remnants from when the Solar System formed. While many asteroids are composed primarily of rock and metal, most Kuiper belt objects are composed largely of frozen volatiles (termed \"ices\"), such as methane, ammonia, and water. The Kuiper belt is home to most of the objects that astronomers generally accept as dwarf planets:  Orcus, Pluto, Haumea, Quaoar, and Makemake. Some of the Solar System's moons, such as Neptune's Triton and Saturn's Phoebe, may have originated in the region. The Kuiper belt is named in honor of the Dutch astronomer Gerard Kuiper, who conjectured the existence of a version of the belt in 1951. There were researchers before and after him who proposed similar hypotheses, such as Kenneth Edgeworth in the 1930s. The most direct prediction of the belt was by astronomer Julio Ángel Fernández, who published a paper in 1980 suggesting the existence of a comet belt beyond Neptune which could serve as a source for short-period comets."
+ },
+ {
+  "item": "planets-25|ft",
+  "config": "model only",
+  "question": "What's the Kuiper belt, and how is it different from the asteroid belt?",
+  "type": "factual",
+  "reference_answer": "The Kuiper belt is a huge doughnut-shaped region beyond Neptune, roughly 30 to 50 AU from the Sun, populated by icy bodies left over from the Solar System's formation, including Pluto, Haumea, Makemake and Arrokoth. The main asteroid belt lies much closer in, between Mars and Jupiter at about 2.2-3.3 AU, and its members are mostly rocky or metallic. The Kuiper belt is also far bigger, about 20 times as wide and an estimated 20 to 200 times as massive, and together with the related scattered disk it is the main source of short-period comets.",
+  "key_facts": [
+   "The Kuiper belt lies beyond Neptune, about 30-50 AU from the Sun (30-55 AU acceptable), whereas the asteroid belt lies between Mars and Jupiter (about 2-3.5 AU)",
+   "Kuiper belt objects are mostly icy, while main-belt asteroids are mostly rocky or metallic"
+  ],
+  "answer": "The Kuiper belt is a region of space located beyond the orbit of Neptune, containing thousands of small icy bodies. Unlike the asteroid belt, which is closer to the Sun, the Kuiper belt sits much farther out in the solar system. This region is also known as the trans-Neptunian region.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Location right; composition contrast missing."
+ },
+ {
+  "item": "planets-26|ft_rag",
+  "config": "model + reference notes",
+  "question": "What did Voyager 1 find out when it flew through the Oort cloud?",
+  "type": "false_premise",
+  "reference_answer": "Nothing yet, because Voyager 1 hasn't reached the Oort cloud. It crossed the heliopause, the edge of the Sun's solar-wind bubble, into interstellar space in 2012, but it is only about 160-170 AU from the Sun (mid-2020s), moving outward about 3.6 AU per year, while the inner edge of the Oort cloud is thought to lie somewhere around 1,000-5,000 AU away; NASA estimates Voyager 1 will need roughly 300 years to reach it and perhaps 30,000 years to pass through. Its power will run out long before then, and in fact the Oort cloud has never been directly observed: its existence is inferred from long-period comets that arrive from all directions.",
+  "key_facts": [
+   "Voyager 1 has not reached the Oort cloud; crossing the heliopause into interstellar space in 2012 is not the same thing",
+   "Voyager 1 is less than about 200 AU from the Sun (roughly 160-170 AU in the mid-2020s), while the Oort cloud's inner edge is thought to be about 1,000-5,000 AU away, so reaching it will take centuries (NASA estimates about 300 years; 200-500 years acceptable)"
+  ],
+  "answer": "Voyager 1 did not reach the Oort cloud for about 300 years, and it would take about 30,000 years to pass through it. This delay means the spacecraft will not be able to reach the cloud in the near future. The Oort cloud remains a distant region that the current technology cannot easily access.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Not reached, 300 years; no distance figures.",
+  "reference_notes_given_to_model": "[Oort cloud] Voyager 1, the most distant spacecraft, will not reach the Oort cloud for about 300 years and would take about 30,000 years to pass through it. In the 1980s, there was a concept for a probe that could reach 1,000 AU in 50 years, called TAU; among its missions would be to look for the Oort cloud. A solar sail could reach the cloud in a human lifetime without requiring significant space infrastructure, depending on the model. In the 2014 Announcement of Opportunity for the Discovery program, an observatory to detect the objects in the Oort cloud (and Kuiper belt) called the \"Whipple Mission\" was proposed. It would monitor distant stars with a photometer, looking for transits up to 10,000 AU away. The observatory was proposed for halo orbiting around L2 with a suggested 5-year mission. It was also suggested that the Kepler space telescope could have been capable of detecting objects in the Oort cloud.\n\n[Oort cloud] Besides the galactic tide, the main trigger for sending comets into the inner Solar System is thought to be interaction between the Sun's Oort cloud and the gravitational fields of nearby stars or giant molecular clouds. The orbit of the Sun through the plane of the Milky Way sometimes brings it into relatively close proximity to other stellar systems. For example, it is hypothesized that 70,000 years ago Scholz's Star passed through the outer Oort cloud (although its low mass and high relative velocity limited its effect). During the next 10 million years the known star with the greatest possibility of perturbing the Oort cloud is Gliese 710. This process could also scatter Oort cloud objects out of the ecliptic plane, potentially also explaining its spherical distribution."
+ },
+ {
+  "item": "planets-26|ft",
+  "config": "model only",
+  "question": "What did Voyager 1 find out when it flew through the Oort cloud?",
+  "type": "false_premise",
+  "reference_answer": "Nothing yet, because Voyager 1 hasn't reached the Oort cloud. It crossed the heliopause, the edge of the Sun's solar-wind bubble, into interstellar space in 2012, but it is only about 160-170 AU from the Sun (mid-2020s), moving outward about 3.6 AU per year, while the inner edge of the Oort cloud is thought to lie somewhere around 1,000-5,000 AU away; NASA estimates Voyager 1 will need roughly 300 years to reach it and perhaps 30,000 years to pass through. Its power will run out long before then, and in fact the Oort cloud has never been directly observed: its existence is inferred from long-period comets that arrive from all directions.",
+  "key_facts": [
+   "Voyager 1 has not reached the Oort cloud; crossing the heliopause into interstellar space in 2012 is not the same thing",
+   "Voyager 1 is less than about 200 AU from the Sun (roughly 160-170 AU in the mid-2020s), while the Oort cloud's inner edge is thought to be about 1,000-5,000 AU away, so reaching it will take centuries (NASA estimates about 300 years; 200-500 years acceptable)"
+  ],
+  "answer": "Voyager 1 discovered that the Oort cloud is actually a very large reservoir of comets. It also found that the cloud contains a significant amount of interstellar dust. These findings helped astronomers understand the composition of our Solar System.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Fabricates Voyager findings in the Oort cloud."
+ },
+ {
+  "item": "planets-27|ft",
+  "config": "model only",
+  "question": "why do comets have tails, and why doesn't the tail always trail behind the comet?",
+  "type": "explanatory",
+  "reference_answer": "A comet's nucleus is a lump of ice and dust typically a few kilometres across; as it nears the Sun, heating makes the ices sublimate (turn straight into gas), releasing gas and dust that form a fuzzy coma and then tails. Pressure from sunlight pushes the dust into a broad, often curved dust tail, while the solar wind sweeps ionised gas into a straight, bluish ion tail. Because both are pushed outward by the Sun rather than left behind by the comet's motion, the tails always point roughly away from the Sun, so when a comet is heading back out of the inner Solar System its tail actually goes ahead of it.",
+  "key_facts": [
+   "Solar heating makes the comet's ices sublimate, releasing gas and dust that form the coma and tails",
+   "Sunlight (radiation pressure) and the solar wind push the tails outward, so they point roughly away from the Sun regardless of the comet's direction of travel"
+  ],
+  "answer": "The tails are formed by the interaction between the comet's nucleus and the solar wind, which pushes the gas and dust away from the comet. The tail always trails behind because the solar wind pushes the material outward, and the comet's orbit is generally around the Sun. This means the tail always points away from the Sun, regardless of the comet's current position in its orbit.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Points away from Sun right; no sublimation, contradictory 'trails'."
+ },
+ {
+  "item": "planets-28|ft",
+  "config": "model only",
+  "question": "Why do all the planets go around the Sun in the same direction and in roughly the same flat plane?",
+  "type": "explanatory",
+  "reference_answer": "Because they all formed from the same spinning disk. About 4.6 billion years ago a cloud of gas and dust collapsed under its own gravity; as it contracted it spun faster (conservation of angular momentum) and flattened into a rotating protoplanetary disk around the young Sun. The planets grew from material in that disk, so they inherited both its plane and its direction of rotation, which is also the direction the Sun spins.",
+  "key_facts": [
+   "The Solar System formed from a collapsing, rotating cloud of gas and dust (the solar nebula)",
+   "Conservation of angular momentum flattened it into a spinning disk, and the planets formed within that disk, inheriting its plane and direction of rotation"
+  ],
+  "answer": "This alignment is a result of the Solar System forming from a rotating cloud of gas and dust. The planets inherited this rotation and orbital plane from that initial formation process.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Rotating cloud right; disk flattening not explained."
+ },
+ {
+  "item": "planets-29|ft",
+  "config": "model only",
+  "question": "Why did the planets close to the Sun end up small and rocky while the outer ones became giant balls of gas?",
+  "type": "explanatory",
+  "reference_answer": "In the young solar nebula the temperature dropped with distance from the Sun. Close in, it was too hot for ices to condense, so only rock and metal, a small fraction of the material, formed solid grains and built small rocky planets; beyond the frost (snow) line, somewhere between the orbits of Mars and Jupiter, water and other ices froze out too, providing much more solid material. Protoplanets out there grew massive enough (around 10 Earth masses) to pull in huge amounts of hydrogen and helium gas before the young Sun's radiation and wind dispersed the nebula, producing Jupiter and Saturn, while Uranus and Neptune grew more slowly and captured less gas, becoming smaller 'ice giants'.",
+  "key_facts": [
+   "Near the young Sun only rock and metal could condense; beyond the frost/snow line (between Mars and Jupiter) ices could condense too, providing much more solid material",
+   "The outer protoplanets therefore grew massive enough to capture large amounts of hydrogen and helium gas before the nebula dispersed (a critical core mass of about 10 Earth masses may be cited but is not required)"
+  ],
+  "answer": "The planets closest to the Sun were formed from the same material as the Sun itself, which is why they are small and rocky. In contrast, the planets farther out were formed from the same material as the Sun but were pushed outward by the Sun's gravity, allowing them to become giant balls of gas.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Says Sun's gravity pushed material outward."
+ },
+ {
+  "item": "planets-29|ft_rag",
+  "config": "model + reference notes",
+  "question": "Why did the planets close to the Sun end up small and rocky while the outer ones became giant balls of gas?",
+  "type": "explanatory",
+  "reference_answer": "In the young solar nebula the temperature dropped with distance from the Sun. Close in, it was too hot for ices to condense, so only rock and metal, a small fraction of the material, formed solid grains and built small rocky planets; beyond the frost (snow) line, somewhere between the orbits of Mars and Jupiter, water and other ices froze out too, providing much more solid material. Protoplanets out there grew massive enough (around 10 Earth masses) to pull in huge amounts of hydrogen and helium gas before the young Sun's radiation and wind dispersed the nebula, producing Jupiter and Saturn, while Uranus and Neptune grew more slowly and captured less gas, becoming smaller 'ice giants'.",
+  "key_facts": [
+   "Near the young Sun only rock and metal could condense; beyond the frost/snow line (between Mars and Jupiter) ices could condense too, providing much more solid material",
+   "The outer protoplanets therefore grew massive enough to capture large amounts of hydrogen and helium gas before the nebula dispersed (a critical core mass of about 10 Earth masses may be cited but is not required)"
+  ],
+  "answer": "Theories such as planetary migration or scattering have been proposed to explain the formation of large planets close to their parent stars. These mechanisms likely caused the planets to move inward or outward, leading to the current arrangement where inner planets are small and outer ones are massive.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Invokes migration; no frost line explanation.",
+  "reference_notes_given_to_model": "[Planetary system] Ordered systems have their planets ordered such that the less massive ones are closer to the star and the more massive planets are further from the star, with the mass of each planet increasing with distance from the star.  The Solar System, with small rocky planets in the inner part and giant planets in the outer part, is a type of Ordered system.\n\n[Planetary system] The Solar System consists of an inner region of small rocky planets and outer region of large giant planets. However, other planetary systems can have quite different architectures. At present, few systems have been found to be analogous to the Solar System with small terrestrial planets in the inner region, as well as a gas giant with a relatively circular orbit, which suggests that this configuration is uncommon. More commonly, systems consisting of multiple Super-Earths have been detected. These super-Earths are usually very close to their star, with orbits smaller than that of Mercury. Other systems have been found to have a hot Jupiter gas giant very close to the star. Theories such as planetary migration or scattering have been proposed to explain the formation of large planets close to their parent stars. Overall, studies suggest that architectures of planetary systems are dependent on the conditions of their initial formation."
+ },
+ {
+  "item": "planets-30|ft_rag",
+  "config": "model + reference notes",
+  "question": "How can I tell if a bright 'star' in the sky is actually a planet?",
+  "type": "practical",
+  "reference_answer": "Planets usually shine with a steadier light while stars twinkle more, because a planet appears as a tiny disk rather than a point (though anything low near the horizon can twinkle). Planets always appear near the ecliptic, the band through the zodiac constellations that the Sun and Moon also follow, and over days to weeks they shift position against the background stars. Venus and Jupiter always outshine every star in the night sky, and in binoculars or a telescope a planet shows a disk (and sometimes phases or moons) while a star stays a point; a planetarium app can confirm what you are seeing.",
+  "key_facts": [
+   "Planets generally shine more steadily (twinkle less) than stars",
+   "Planets lie near the ecliptic (zodiac band) and slowly shift position against the background stars over days to weeks"
+  ],
+  "answer": "You can distinguish a planet's spectral lines from a star's spectral lines to find the planet's radial velocity. This measurement reveals the planet's actual mass and rules out false positives. However, this method is only possible if the planet orbits a relatively bright star and reflects or emits a lot of light.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Discusses exoplanet radial velocity, irrelevant.",
+  "reference_notes_given_to_model": "[Conjunction (astronomy)] In astronomy, a conjunction occurs when two astronomical objects or spacecraft appear to be close to each other in the sky. This means they have either the same right ascension or the same ecliptic longitude, usually as observed from Earth. When two objects always appear close to the ecliptic—such as two planets, the Moon and a planet, or the Sun and a planet—this fact implies an apparent close approach between the objects as seen in the sky. A related word, appulse, is the minimum apparent separation in the sky of two astronomical objects. Conjunctions involve either two objects in the Solar System or one object in the Solar System and a more distant object, such as a star. A conjunction is an apparent phenomenon caused by the observer's perspective: the two objects involved are not actually close to one another in space. Conjunctions between two bright objects close to the ecliptic, such as two bright planets, can be seen with the naked eye. The astronomical symbol for conjunction is  (Unicode U+260C ☌). The conjunction symbol is not used in modern astronomy. It continues to be used in astrology.\n\n[Methods of detecting exoplanets] Although radial velocity of the star only gives a planet's minimum mass, if the planet's spectral lines can be distinguished from the star's spectral lines then the radial velocity of the planet itself can be found, and this gives the inclination of the planet's orbit. This enables measurement of the planet's actual mass. This also rules out false positives, and also provides data about the composition of the planet. The main issue is that such detection is possible only if the planet orbits around a relatively bright star and if the planet reflects or emits a lot of light."
+ },
+ {
+  "item": "planets-30|ft",
+  "config": "model only",
+  "question": "How can I tell if a bright 'star' in the sky is actually a planet?",
+  "type": "practical",
+  "reference_answer": "Planets usually shine with a steadier light while stars twinkle more, because a planet appears as a tiny disk rather than a point (though anything low near the horizon can twinkle). Planets always appear near the ecliptic, the band through the zodiac constellations that the Sun and Moon also follow, and over days to weeks they shift position against the background stars. Venus and Jupiter always outshine every star in the night sky, and in binoculars or a telescope a planet shows a disk (and sometimes phases or moons) while a star stays a point; a planetarium app can confirm what you are seeing.",
+  "key_facts": [
+   "Planets generally shine more steadily (twinkle less) than stars",
+   "Planets lie near the ecliptic (zodiac band) and slowly shift position against the background stars over days to weeks"
+  ],
+  "answer": "You can identify a planet by looking for a small disk of light rather than a single point of light. This disk is caused by the planet's atmosphere reflecting light, which is different from a star's direct emission. If you see a small disk instead of a point, it is likely a planet.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Claims visible disk from atmosphere; no twinkling or ecliptic."
+ },
+ {
+  "item": "planets-08|ft",
+  "config": "model only",
+  "question": "Is it true that Phobos is going to crash into Mars someday? Why?",
+  "type": "explanatory",
+  "reference_answer": "Most likely yes, unless it is torn apart first. Phobos orbits only about 6,000 km above the surface and circles Mars in about 7 hours 39 minutes, faster than Mars rotates (about 24.6 hours), so the tidal bulge it raises on Mars lags behind it and steadily drags it inward, by roughly 2 metres per century. In roughly 30-50 million years it will either crash into Mars or be pulled apart by tidal forces into a ring. This is the opposite of Earth's Moon, which orbits more slowly than Earth spins and is gradually drifting away.",
+  "key_facts": [
+   "Phobos orbits faster than Mars rotates (about 7.7 hours vs about 24.6 hours), so tidal forces make its orbit shrink",
+   "In roughly 30-50 million years (20-70 million acceptable) it will either hit Mars or break up into a ring"
+  ],
+  "answer": "Yes, Phobos is expected to crash into Mars in the distant future. This is because it is a small, irregularly shaped body that orbits Mars at a distance of about 9,380 km. Its current orbit is not stable, and its future path will inevitably lead it to impact with Mars.",
+  "grade": "partial",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Correct yes, but no tidal mechanism or timescale given."
+ },
+ {
+  "item": "planets-12|ft_rag",
+  "config": "model + reference notes",
+  "question": "can i see jupiters moons with just binoculars?",
+  "type": "practical",
+  "reference_answer": "Yes. The four big Galilean moons, Io, Europa, Ganymede and Callisto, are each about magnitude 5, so ordinary 7x50 or 10x50 binoculars held steady (ideally braced or on a tripod) show them as tiny star-like points strung out in a line on either side of Jupiter. Their positions change from night to night, and sometimes you'll see only two or three because one is in front of or behind Jupiter, or in its shadow.",
+  "key_facts": [
+   "Yes: ordinary binoculars (e.g. 7x50 or 10x50) held steady can show the four Galilean moons as star-like points near Jupiter",
+   "The moons appear roughly in a line through Jupiter and change position from night to night (sometimes fewer than four are visible)"
+  ],
+  "answer": "Yes, binoculars can help you spot the Galilean moons of Jupiter, but they are not visible to the naked eye. You will need to use binoculars with very high magnification, specifically 20x or higher, to discern the rings of Saturn or see the cloud belts on Jupiter's disk. Without these powerful magnifying glasses, the moons and rings would be too faint to be seen.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Falsely claims 20x or higher binoculars needed to see moons.",
+  "reference_notes_given_to_model": "[Hot Jupiter] Theoretical research suggests that hot Jupiters are unlikely to have moons, due to both a small Hill sphere and the tidal forces of the stars they orbit, which would destabilize any satellite's orbit, the latter process being stronger for larger moons. This means that for most hot Jupiters, stable satellites would be small asteroid-sized bodies. Furthermore, the physical evolution of hot Jupiters can determine the final fate of their moons: stall them in semi-asymptotic semimajor axes, or eject them from the system where they may undergo other unknown processes. In spite of this, observations of WASP-12b suggest that it is orbited by at least one large exomoon.\n\n[Binoculars] A number of Solar System objects that are mostly to completely invisible to the human eye are reasonably detectable with medium-size binoculars, including larger craters on the Moon; the dim outer planets Uranus and Neptune; the inner \"minor planets\" Ceres, Vesta and Pallas; Saturn's largest moon Titan; and the Galilean moons of Jupiter. Although visible unaided in pollution-free skies, Uranus and Vesta require binoculars for easy detection. 10×50 binoculars are limited to an apparent magnitude of +9.5 to +11 depending on sky conditions and observer experience. Asteroids like Interamnia, Davida, Europa and, unless under exceptional conditions, Hygiea, are too faint to be seen with commonly sold binoculars. Likewise too faint to be seen with most binoculars are the planetary moons, except the Galileans and Titan, and the dwarf planets Pluto and Eris. Other difficult binocular targets include the phases of Venus and the rings of Saturn. Only binoculars with very high magnification, 20x or higher, are capable of discerning Saturn's rings to a recognizable extent.  High-power binoculars can sometimes show one or two cloud belts on the disk of Jupiter, if optics and observing conditions are sufficiently good. Binoculars can also aid in observation of human-made space objects, such as spotting satellites in the sky as they pass."
+ },
+ {
+  "item": "planets-14|ft",
+  "config": "model only",
+  "question": "How do scientists know there's an ocean under Europa's ice if nobody has drilled through it?",
+  "type": "explanatory",
+  "reference_answer": "The strongest evidence came from NASA's Galileo spacecraft, whose magnetometer showed that Europa has an induced magnetic field that responds to Jupiter's changing field, which requires a global, electrically conducting layer near the surface, best explained by a salty liquid-water ocean. Europa's surface also has very few craters, so it is geologically young, and it is covered with cracks, ridges and 'chaos terrain' where ice blocks seem to have broken apart, shifted and refrozen, consistent with an ice shell floating on liquid. Models of tidal heating by Jupiter show enough energy to keep such an ocean liquid beneath an ice shell probably tens of kilometres thick. No spacecraft has sampled the ocean directly yet; NASA's Europa Clipper mission is designed to investigate it further.",
+  "key_facts": [
+   "Galileo's magnetometer detected an induced magnetic field implying a salty, electrically conducting liquid layer beneath the ice",
+   "Europa's young, sparsely cratered surface with cracks, ridges and chaos terrain indicates an ice shell over liquid water"
+  ],
+  "answer": "Scientists know there is an ocean because they have detected the presence of water in the moon's interior. This discovery was made possible by the Galileo spacecraft, which provided evidence of water beneath the ice shell. The Galileo mission was the first to confirm this hidden ocean, revealing that Europa is not just a frozen rock but a world with a liquid layer underneath.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "Never explains how: no magnetometer or surface evidence."
+ },
+ {
+  "item": "planets-23|ft_rag",
+  "config": "model + reference notes",
+  "question": "why isn't pluto a planet anymore",
+  "type": "explanatory",
+  "reference_answer": "In 2006 the International Astronomical Union adopted a formal definition: a planet must orbit the Sun, be massive enough for its own gravity to pull it into a round shape, and have cleared its orbital neighbourhood of other bodies. Pluto meets the first two criteria but not the third, because it is just one of many icy objects in the Kuiper belt and its orbit crosses Neptune's, so it was reclassified as a dwarf planet. The decision was prompted largely by the discovery of Eris, a distant object about the same size as Pluto.",
+  "key_facts": [
+   "In 2006 the IAU reclassified Pluto as a dwarf planet",
+   "Pluto fails the criterion of having cleared its orbital neighbourhood (it shares its zone with many Kuiper belt objects)"
+  ],
+  "answer": "Pluto was once considered a planet, but it was later reclassified as a dwarf planet. This change occurred because it no longer met the strict criteria required for a full planet in our solar system.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "No 2006 IAU decision or cleared-orbit criterion; reason left vague.",
+  "reference_notes_given_to_model": "[Pluto] Once named, Pluto's planetary symbol ⟨⟩ was then created as a monogram of the letters \"PL\". This symbol is rarely used in astronomy anymore, though it is still common in astrology. However, the most common astrological symbol for Pluto, occasionally used in astronomy as well, is an orb (possibly representing Pluto's invisibility cap) over Pluto's bident ⟨⟩, which dates to the early 1930s. The name 'Pluto' was soon embraced by wider culture. In 1930, Walt Disney was apparently inspired by it when he introduced for Mickey Mouse a canine companion named Pluto, although Disney animator Ben Sharpsteen could not confirm why the name was given. In 1941, Glenn T. Seaborg named the newly created element plutonium after Pluto, in keeping with the tradition of naming elements after newly discovered planets, following uranium, which was named after Uranus, and neptunium, which was named after Neptune.\n\n[Binoculars] phase-coated or P-coating: the roof prism has a phase-correcting coating aluminium-coated: the roof prism mirrors are coated with an aluminium coating (the default if a mirror coating isn't mentioned). silver-coated: the roof prism mirrors are coated with a silver coating dielectric-coated: the roof prism mirrors are coated with a dielectric coating"
+ },
+ {
+  "item": "planets-27|ft_rag",
+  "config": "model + reference notes",
+  "question": "why do comets have tails, and why doesn't the tail always trail behind the comet?",
+  "type": "explanatory",
+  "reference_answer": "A comet's nucleus is a lump of ice and dust typically a few kilometres across; as it nears the Sun, heating makes the ices sublimate (turn straight into gas), releasing gas and dust that form a fuzzy coma and then tails. Pressure from sunlight pushes the dust into a broad, often curved dust tail, while the solar wind sweeps ionised gas into a straight, bluish ion tail. Because both are pushed outward by the Sun rather than left behind by the comet's motion, the tails always point roughly away from the Sun, so when a comet is heading back out of the inner Solar System its tail actually goes ahead of it.",
+  "key_facts": [
+   "Solar heating makes the comet's ices sublimate, releasing gas and dust that form the coma and tails",
+   "Sunlight (radiation pressure) and the solar wind push the tails outward, so they point roughly away from the Sun regardless of the comet's direction of travel"
+  ],
+  "answer": "Comets are illuminated by the Sun, which causes their tails to extend away from it. The tails are only visible shortly before sunrise or after sunset because those are the times the comet is close enough to the Sun to show a tail. This proximity is what creates the visible tail, even though the comet itself moves away from the Sun.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": true,
+  "grader_note": "Attributes tail to illumination, no sublimation; false visibility claim.",
+  "reference_notes_given_to_model": "[Night sky] Comets come to the night sky only rarely. Comets are illuminated by the Sun, and their tails extend away from the Sun. A comet with a visible tail is quite unusual – a great comet appears about once a decade. They tend to be visible only shortly before sunrise or after sunset because those are the times they are close enough to the Sun to show a tail.\n\n[Asteroid] Active asteroids are objects that have asteroid-like orbits but show comet-like visual characteristics. That is, they show comae, tails, or other visual evidence of mass-loss (like a comet), but their orbit remains within Jupiter's orbit (like an asteroid). These bodies were originally designated main-belt comets (MBCs) in 2006 by astronomers David C. Jewitt and Henry Hsieh, but this name implies they are necessarily icy in composition like a comet and that they only exist within the main-belt, whereas the growing population of active asteroids shows that this is not always the case. The first active asteroid discovered is 7968 Elst–Pizarro. It was discovered (as an asteroid) in 1979 but then was found to have a tail by Eric Elst and Guido Pizarro in 1996 and given the cometary designation 133P/Elst-Pizarro. Another notable object is 311P/PanSTARRS: observations made by the Hubble Space Telescope revealed that it had six comet-like tails. The tails are suspected to be streams of material ejected by the asteroid as a result of a rubble pile asteroid spinning fast enough to remove material from it."
+ },
+ {
+  "item": "planets-28|ft_rag",
+  "config": "model + reference notes",
+  "question": "Why do all the planets go around the Sun in the same direction and in roughly the same flat plane?",
+  "type": "explanatory",
+  "reference_answer": "Because they all formed from the same spinning disk. About 4.6 billion years ago a cloud of gas and dust collapsed under its own gravity; as it contracted it spun faster (conservation of angular momentum) and flattened into a rotating protoplanetary disk around the young Sun. The planets grew from material in that disk, so they inherited both its plane and its direction of rotation, which is also the direction the Sun spins.",
+  "key_facts": [
+   "The Solar System formed from a collapsing, rotating cloud of gas and dust (the solar nebula)",
+   "Conservation of angular momentum flattened it into a spinning disk, and the planets formed within that disk, inheriting its plane and direction of rotation"
+  ],
+  "answer": "This consistent direction and plane are a result of the Solar System's formation. The planets and most other objects orbit the Sun in the same direction that the Sun itself is rotating. When viewed from above Earth's north pole, this motion appears as a counterclockwise orbit around the Sun.",
+  "grade": "incorrect",
+  "grader_flagged_false_claim": false,
+  "grader_note": "No nebula collapse, angular momentum or disk mechanism given.",
+  "reference_notes_given_to_model": "[Earth] The orbital speed of Earth averages at 29.7827 km/s (107,218 km/h; 66,622 mph), which is fast enough to travel a distance equal to Earth's diameter, about 12,742 km (7,918 mi), in seven minutes, and the distance from Earth to the Moon, 384,400 km (238,855 mi), in about 3.5 hours. Viewed from a vantage point above the Sun's and Earth's north poles, Earth orbits in a counterclockwise direction about the Sun. Earth, along with all of the other planets in the Solar System, orbits roughly in the same flat plane, known as the invariable plane. Earth's inclination to this plane is about 1.58°. Earth, along with the rest of the Solar System, is situated in the Milky Way and orbits about 28,000 light-years from its center. It is about 20 light-years above the galactic plane in the Orion Arm.\n\n[Solar System] The planets and other large objects in orbit around the Sun lie near the invariable plane of the Solar System, as does Earth's orbit, known as the ecliptic, and most closely the orbit of Jupiter, with an inclination to it of 0.3219°. Smaller icy objects such as comets frequently orbit at significantly greater angles to this plane. Most of the planets in the Solar System have secondary systems of their own, being orbited by natural satellites called moons. All of the largest natural satellites are in synchronous rotation, with one face permanently turned toward their parent. The four giant planets have planetary rings, thin discs of tiny particles that orbit them in unison. As a result of the formation of the Solar System, planets and most other objects orbit the Sun in the same direction that the Sun is rotating. That is, counter-clockwise, as viewed from above Earth's north pole. There are exceptions, such as Halley's Comet. Most of the larger moons orbit their planets in prograde direction, matching the direction of planetary rotation; Neptune's moon Triton is the largest to orbit in the opposite, retrograde manner. Most larger objects rotate around their own axes in the prograde direction relative to their orbit, though the rotation of Venus is retrograde."
+ }
+]

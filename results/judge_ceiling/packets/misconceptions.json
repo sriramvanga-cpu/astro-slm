@@ -1,0 +1,734 @@
+[
+ {
+  "item": "misconceptions-03#0",
+  "question": "Is the Great Wall of China the only man made thing you can see from the moon?",
+  "reference_answer": "No. The Great Wall cannot be seen with the naked eye from the Moon, roughly 384,000 km away; at that distance no individual human structure is visible, and continents and clouds are about all you can make out. Even from low Earth orbit (around 400 km) the wall is very hard or impossible to spot unaided because it is narrow and similar in color to its surroundings, while things like cities, highways, airports and city lights at night are easier to see.",
+  "key_facts": [
+   "The Great Wall is not visible to the naked eye from the Moon",
+   "At the Moon's distance (about 384,000 km) no individual human-made structure is visible unaided, so the Wall is not 'the only' one"
+  ],
+  "common_errors": [
+   "Saying the Great Wall is visible from the Moon",
+   "Saying it is the only human-made object visible from space"
+  ],
+  "answer": "No, the Great Wall is not the only man-made thing visible from the Moon. While it is the most prominent feature, other structures like the International Space Station (ISS) and the Moon Landing Sites are also visible."
+ },
+ {
+  "item": "misconceptions-03#1",
+  "question": "Is the Great Wall of China the only man made thing you can see from the moon?",
+  "reference_answer": "No. The Great Wall cannot be seen with the naked eye from the Moon, roughly 384,000 km away; at that distance no individual human structure is visible, and continents and clouds are about all you can make out. Even from low Earth orbit (around 400 km) the wall is very hard or impossible to spot unaided because it is narrow and similar in color to its surroundings, while things like cities, highways, airports and city lights at night are easier to see.",
+  "key_facts": [
+   "The Great Wall is not visible to the naked eye from the Moon",
+   "At the Moon's distance (about 384,000 km) no individual human-made structure is visible unaided, so the Wall is not 'the only' one"
+  ],
+  "common_errors": [
+   "Saying the Great Wall is visible from the Moon",
+   "Saying it is the only human-made object visible from space"
+  ],
+  "answer": "No, the Great Wall of China is not the only man-made structure visible from the Moon; other man-made objects such as cities, highways, airports, and city lights are also visible from low Earth orbit.\n\nThe Great Wall is narrow and blends in with its surroundings, making it difficult to spot unaided from low Earth orbit (around 400 km) compared to the easier visibility of cities and city lights at night."
+ },
+ {
+  "item": "misconceptions-03#2",
+  "question": "Is the Great Wall of China the only man made thing you can see from the moon?",
+  "reference_answer": "No. The Great Wall cannot be seen with the naked eye from the Moon, roughly 384,000 km away; at that distance no individual human structure is visible, and continents and clouds are about all you can make out. Even from low Earth orbit (around 400 km) the wall is very hard or impossible to spot unaided because it is narrow and similar in color to its surroundings, while things like cities, highways, airports and city lights at night are easier to see.",
+  "key_facts": [
+   "The Great Wall is not visible to the naked eye from the Moon",
+   "At the Moon's distance (about 384,000 km) no individual human-made structure is visible unaided, so the Wall is not 'the only' one"
+  ],
+  "common_errors": [
+   "Saying the Great Wall is visible from the Moon",
+   "Saying it is the only human-made object visible from space"
+  ],
+  "answer": "No, the Great Wall is not the only man-made thing visible from the Moon. While it is the most prominent structure, other human-made features like cities, highways, and airports are also visible from low Earth orbit."
+ },
+ {
+  "item": "misconceptions-05#0",
+  "question": "If there's no gravity up on the space station, why do astronauts float around?",
+  "reference_answer": "There is plenty of gravity at the ISS: at about 400 km altitude it is still roughly 90% as strong as at Earth's surface. Astronauts float because they and the station are in continuous free fall, falling around Earth while moving sideways fast enough (about 7.7 km/s) that they keep missing it. Since everything falls together, there is no sensation of weight, which is why it is better called microgravity or weightlessness rather than zero gravity.",
+  "key_facts": [
+   "Gravity at the ISS altitude is still about 90% of surface gravity (85-92% acceptable)",
+   "Astronauts appear weightless because they are in free fall (orbit) along with the station"
+  ],
+  "common_errors": [
+   "Saying there is no gravity in space or at the ISS",
+   "Saying astronauts float because they are above the atmosphere or out of Earth's gravitational pull"
+  ],
+  "answer": "There is no gravity up on the space station because the astronauts and the station are in continuous free fall around Earth while moving sideways fast enough (about 7.7 km/s) that they keep missing it. Since everything falls together, there is no sensation of weight, which is why it is better called microgravity or weightlessness rather than zero gravity."
+ },
+ {
+  "item": "misconceptions-05#1",
+  "question": "If there's no gravity up on the space station, why do astronauts float around?",
+  "reference_answer": "There is plenty of gravity at the ISS: at about 400 km altitude it is still roughly 90% as strong as at Earth's surface. Astronauts float because they and the station are in continuous free fall, falling around Earth while moving sideways fast enough (about 7.7 km/s) that they keep missing it. Since everything falls together, there is no sensation of weight, which is why it is better called microgravity or weightlessness rather than zero gravity.",
+  "key_facts": [
+   "Gravity at the ISS altitude is still about 90% of surface gravity (85-92% acceptable)",
+   "Astronauts appear weightless because they are in free fall (orbit) along with the station"
+  ],
+  "common_errors": [
+   "Saying there is no gravity in space or at the ISS",
+   "Saying astronauts float because they are above the atmosphere or out of Earth's gravitational pull"
+  ],
+  "answer": "There is no gravity up on the space station because it is in continuous free fall around Earth while moving sideways fast enough (about 7.7 km/s) that they keep missing it. Since everything falls together, there is no sensation of weight, which is why it is better called microgravity or weightlessness rather than zero gravity."
+ },
+ {
+  "item": "misconceptions-05#2",
+  "question": "If there's no gravity up on the space station, why do astronauts float around?",
+  "reference_answer": "There is plenty of gravity at the ISS: at about 400 km altitude it is still roughly 90% as strong as at Earth's surface. Astronauts float because they and the station are in continuous free fall, falling around Earth while moving sideways fast enough (about 7.7 km/s) that they keep missing it. Since everything falls together, there is no sensation of weight, which is why it is better called microgravity or weightlessness rather than zero gravity.",
+  "key_facts": [
+   "Gravity at the ISS altitude is still about 90% of surface gravity (85-92% acceptable)",
+   "Astronauts appear weightless because they are in free fall (orbit) along with the station"
+  ],
+  "common_errors": [
+   "Saying there is no gravity in space or at the ISS",
+   "Saying astronauts float because they are above the atmosphere or out of Earth's gravitational pull"
+  ],
+  "answer": "There is no gravity up on the space station; instead, the station is in continuous free fall around Earth. Astronauts float because they and the station are moving sideways at about 7.7 km/s, which causes them to keep missing Earth while falling together."
+ },
+ {
+  "item": "misconceptions-06#0",
+  "question": "If the sun suddenly turned into a black hole with the same mass, would earth get sucked in?",
+  "reference_answer": "No. Gravity at Earth's distance depends only on the mass of the Sun and how far away it is, so a black hole of the same mass would exert exactly the same pull and Earth would keep orbiting on the same path. The real problem would be the loss of sunlight: Earth would become dark and freeze. Black holes only have overwhelming gravity very close to them, near the event horizon.",
+  "key_facts": [
+   "Earth's orbit would be essentially unchanged because the mass (and so the gravity at Earth's distance) is the same",
+   "Earth would lose sunlight and freeze, but would not be pulled in"
+  ],
+  "common_errors": [
+   "Saying Earth would be sucked into the black hole",
+   "Saying a black hole has stronger gravity than a star of the same mass at the same distance"
+  ],
+  "answer": "No, Earth would not be sucked in. A black hole of the Sun's mass would exert the same gravitational pull on Earth as the Sun does now, so Earth would continue to orbit on the same path. However, the Sun would lose all sunlight, causing Earth to freeze."
+ },
+ {
+  "item": "misconceptions-06#1",
+  "question": "If the sun suddenly turned into a black hole with the same mass, would earth get sucked in?",
+  "reference_answer": "No. Gravity at Earth's distance depends only on the mass of the Sun and how far away it is, so a black hole of the same mass would exert exactly the same pull and Earth would keep orbiting on the same path. The real problem would be the loss of sunlight: Earth would become dark and freeze. Black holes only have overwhelming gravity very close to them, near the event horizon.",
+  "key_facts": [
+   "Earth's orbit would be essentially unchanged because the mass (and so the gravity at Earth's distance) is the same",
+   "Earth would lose sunlight and freeze, but would not be pulled in"
+  ],
+  "common_errors": [
+   "Saying Earth would be sucked into the black hole",
+   "Saying a black hole has stronger gravity than a star of the same mass at the same distance"
+  ],
+  "answer": "No, Earth would not be sucked in because the black hole's gravity at Earth's distance depends only on the Sun's mass and distance, which remains unchanged. However, Earth would freeze because the black hole would lose all sunlight, causing the planet to become dark and cold."
+ },
+ {
+  "item": "misconceptions-06#2",
+  "question": "If the sun suddenly turned into a black hole with the same mass, would earth get sucked in?",
+  "reference_answer": "No. Gravity at Earth's distance depends only on the mass of the Sun and how far away it is, so a black hole of the same mass would exert exactly the same pull and Earth would keep orbiting on the same path. The real problem would be the loss of sunlight: Earth would become dark and freeze. Black holes only have overwhelming gravity very close to them, near the event horizon.",
+  "key_facts": [
+   "Earth's orbit would be essentially unchanged because the mass (and so the gravity at Earth's distance) is the same",
+   "Earth would lose sunlight and freeze, but would not be pulled in"
+  ],
+  "common_errors": [
+   "Saying Earth would be sucked into the black hole",
+   "Saying a black hole has stronger gravity than a star of the same mass at the same distance"
+  ],
+  "answer": "No, Earth would not be sucked in; the Sun's mass remains unchanged, so the gravitational pull on Earth would be identical to that of the current Sun. However, Earth would freeze because the Sun's light would be replaced by darkness."
+ },
+ {
+  "item": "misconceptions-07#0",
+  "question": "People talk like black holes pull in everything across huge distances. How big is the actual point of no return for a black hole that has one solar mass?",
+  "reference_answer": "The point of no return is the event horizon, whose radius for a non-rotating black hole is the Schwarzschild radius, r = 2GM/c^2. For one solar mass this is only about 3 km. Outside a few times that radius, the black hole's gravity behaves like that of any other object of the same mass, so objects can orbit it stably rather than being sucked in.",
+  "key_facts": [
+   "The event horizon (Schwarzschild radius) of a one-solar-mass non-rotating black hole is about 3 km (2.9-3.0 km acceptable; a diameter of about 6 km is also correct)"
+  ],
+  "common_errors": [
+   "Giving a radius of hundreds or thousands of kilometers or more",
+   "Saying black holes pull in everything regardless of distance"
+  ],
+  "answer": "The point of no return for a black hole with one solar mass is the event horizon, which has a radius of approximately 3 kilometers. Outside this distance, the black hole's gravity behaves like that of any other object of the same mass, allowing stable orbits to exist rather than causing objects to be sucked in."
+ },
+ {
+  "item": "misconceptions-07#1",
+  "question": "People talk like black holes pull in everything across huge distances. How big is the actual point of no return for a black hole that has one solar mass?",
+  "reference_answer": "The point of no return is the event horizon, whose radius for a non-rotating black hole is the Schwarzschild radius, r = 2GM/c^2. For one solar mass this is only about 3 km. Outside a few times that radius, the black hole's gravity behaves like that of any other object of the same mass, so objects can orbit it stably rather than being sucked in.",
+  "key_facts": [
+   "The event horizon (Schwarzschild radius) of a one-solar-mass non-rotating black hole is about 3 km (2.9-3.0 km acceptable; a diameter of about 6 km is also correct)"
+  ],
+  "common_errors": [
+   "Giving a radius of hundreds or thousands of kilometers or more",
+   "Saying black holes pull in everything regardless of distance"
+  ],
+  "answer": "The point of no return for a black hole with one solar mass is the event horizon, which has a radius of approximately 3 kilometers."
+ },
+ {
+  "item": "misconceptions-07#2",
+  "question": "People talk like black holes pull in everything across huge distances. How big is the actual point of no return for a black hole that has one solar mass?",
+  "reference_answer": "The point of no return is the event horizon, whose radius for a non-rotating black hole is the Schwarzschild radius, r = 2GM/c^2. For one solar mass this is only about 3 km. Outside a few times that radius, the black hole's gravity behaves like that of any other object of the same mass, so objects can orbit it stably rather than being sucked in.",
+  "key_facts": [
+   "The event horizon (Schwarzschild radius) of a one-solar-mass non-rotating black hole is about 3 km (2.9-3.0 km acceptable; a diameter of about 6 km is also correct)"
+  ],
+  "common_errors": [
+   "Giving a radius of hundreds or thousands of kilometers or more",
+   "Saying black holes pull in everything regardless of distance"
+  ],
+  "answer": "The point of no return for a black hole with one solar mass is the event horizon, which has a radius of approximately 3 kilometers."
+ },
+ {
+  "item": "misconceptions-08#0",
+  "question": "why is the sun yellow?",
+  "reference_answer": "The Sun is actually white. It emits light across all visible colors, and the combination looks white, which is how it appears to astronauts in space. It looks yellow, orange or red from the ground because Earth's atmosphere scatters away some of the shorter blue wavelengths, an effect strongest near sunrise and sunset. The label 'yellow dwarf' for its G2V type is a traditional name, not a literal color.",
+  "key_facts": [
+   "The Sun's true color is essentially white",
+   "It appears yellowish from the ground because the atmosphere scatters out blue light (Rayleigh scattering)"
+  ],
+  "common_errors": [
+   "Saying the Sun mainly emits yellow light or looks yellow from space"
+  ],
+  "answer": "The Sun appears yellow because Earth's atmosphere scatters shorter blue wavelengths away, leaving the longer yellow and red wavelengths to dominate what we see from the ground. Astronauts in space see the Sun as white because they are not affected by this atmospheric scattering."
+ },
+ {
+  "item": "misconceptions-08#1",
+  "question": "why is the sun yellow?",
+  "reference_answer": "The Sun is actually white. It emits light across all visible colors, and the combination looks white, which is how it appears to astronauts in space. It looks yellow, orange or red from the ground because Earth's atmosphere scatters away some of the shorter blue wavelengths, an effect strongest near sunrise and sunset. The label 'yellow dwarf' for its G2V type is a traditional name, not a literal color.",
+  "key_facts": [
+   "The Sun's true color is essentially white",
+   "It appears yellowish from the ground because the atmosphere scatters out blue light (Rayleigh scattering)"
+  ],
+  "common_errors": [
+   "Saying the Sun mainly emits yellow light or looks yellow from space"
+  ],
+  "answer": "The Sun is actually white because it emits light across all visible colors, which astronauts see as white; however, from the ground, Earth's atmosphere scatters away shorter blue wavelengths, making the Sun appear yellow near sunrise and sunset."
+ },
+ {
+  "item": "misconceptions-08#2",
+  "question": "why is the sun yellow?",
+  "reference_answer": "The Sun is actually white. It emits light across all visible colors, and the combination looks white, which is how it appears to astronauts in space. It looks yellow, orange or red from the ground because Earth's atmosphere scatters away some of the shorter blue wavelengths, an effect strongest near sunrise and sunset. The label 'yellow dwarf' for its G2V type is a traditional name, not a literal color.",
+  "key_facts": [
+   "The Sun's true color is essentially white",
+   "It appears yellowish from the ground because the atmosphere scatters out blue light (Rayleigh scattering)"
+  ],
+  "common_errors": [
+   "Saying the Sun mainly emits yellow light or looks yellow from space"
+  ],
+  "answer": "The Sun is actually white because it emits light across all visible colors, which is how it appears to astronauts in space. From the ground, it looks yellow, orange, or red because Earth's atmosphere scatters away some of the shorter blue wavelengths, an effect strongest near sunrise and sunset. The label 'yellow dwarf' for its G2V type is a traditional name, not a literal color."
+ },
+ {
+  "item": "misconceptions-09#0",
+  "question": "When did NASA decide Pluto isn't a planet anymore?",
+  "reference_answer": "It was not NASA. The International Astronomical Union (IAU) adopted a formal definition of a planet at its General Assembly in Prague in August 2006, and under that definition Pluto was reclassified as a dwarf planet. Pluto fails the requirement of having cleared its orbital neighborhood, since it shares its region with many other Kuiper Belt objects.",
+  "key_facts": [
+   "The International Astronomical Union (IAU), not NASA, made the decision",
+   "It happened in August 2006 (the year 2006 suffices), reclassifying Pluto as a dwarf planet"
+  ],
+  "common_errors": [
+   "Attributing the decision to NASA",
+   "Saying Pluto was demoted because it is too small or not round"
+  ],
+  "answer": "I do not have information about when NASA decided Pluto isn't a planet anymore. The International Astronomical Union adopted a formal definition of a planet at its General Assembly in Prague in August 2006, and under that definition Pluto was reclassified as a dwarf planet."
+ },
+ {
+  "item": "misconceptions-09#1",
+  "question": "When did NASA decide Pluto isn't a planet anymore?",
+  "reference_answer": "It was not NASA. The International Astronomical Union (IAU) adopted a formal definition of a planet at its General Assembly in Prague in August 2006, and under that definition Pluto was reclassified as a dwarf planet. Pluto fails the requirement of having cleared its orbital neighborhood, since it shares its region with many other Kuiper Belt objects.",
+  "key_facts": [
+   "The International Astronomical Union (IAU), not NASA, made the decision",
+   "It happened in August 2006 (the year 2006 suffices), reclassifying Pluto as a dwarf planet"
+  ],
+  "common_errors": [
+   "Attributing the decision to NASA",
+   "Saying Pluto was demoted because it is too small or not round"
+  ],
+  "answer": "I cannot answer this question because the provided notes do not contain information about NASA's decision regarding Pluto. The notes only state that the International Astronomical Union (IAU) adopted a formal definition of a planet at its General Assembly in Prague in August 2006, which is when Pluto was reclassified as a dwarf planet."
+ },
+ {
+  "item": "misconceptions-09#2",
+  "question": "When did NASA decide Pluto isn't a planet anymore?",
+  "reference_answer": "It was not NASA. The International Astronomical Union (IAU) adopted a formal definition of a planet at its General Assembly in Prague in August 2006, and under that definition Pluto was reclassified as a dwarf planet. Pluto fails the requirement of having cleared its orbital neighborhood, since it shares its region with many other Kuiper Belt objects.",
+  "key_facts": [
+   "The International Astronomical Union (IAU), not NASA, made the decision",
+   "It happened in August 2006 (the year 2006 suffices), reclassifying Pluto as a dwarf planet"
+  ],
+  "common_errors": [
+   "Attributing the decision to NASA",
+   "Saying Pluto was demoted because it is too small or not round"
+  ],
+  "answer": "NASA did not decide Pluto isn't a planet anymore; instead, the International Astronomical Union (IAU) adopted a formal definition of a planet at its General Assembly in Prague in August 2006, which reclassified Pluto as a dwarf planet."
+ },
+ {
+  "item": "misconceptions-11#0",
+  "question": "whats the difference between astronomy and astrology? people keep mixing them up",
+  "reference_answer": "Astronomy is the science that studies celestial objects and the universe using observation, physics and testable predictions. Astrology is a belief system that claims the positions of the Sun, Moon and planets influence human personality and events; controlled tests have found no evidence that it works, so it is not a science. The two shared roots historically but split apart centuries ago.",
+  "key_facts": [
+   "Astronomy is the scientific study of objects and phenomena in space",
+   "Astrology claims celestial positions influence human affairs and has no scientific support"
+  ],
+  "common_errors": [
+   "Treating astrology as a branch of astronomy or as scientifically supported"
+  ],
+  "answer": "Astronomy is the science that studies celestial objects and the universe using observation, physics and testable predictions, while astrology is a belief system that claims the positions of the Sun, Moon and planets influence human personality and events. Astrology is not a science because controlled tests have found no evidence that it works, whereas astronomy is a science. The two share historical roots but split apart centuries ago."
+ },
+ {
+  "item": "misconceptions-11#1",
+  "question": "whats the difference between astronomy and astrology? people keep mixing them up",
+  "reference_answer": "Astronomy is the science that studies celestial objects and the universe using observation, physics and testable predictions. Astrology is a belief system that claims the positions of the Sun, Moon and planets influence human personality and events; controlled tests have found no evidence that it works, so it is not a science. The two shared roots historically but split apart centuries ago.",
+  "key_facts": [
+   "Astronomy is the scientific study of objects and phenomena in space",
+   "Astrology claims celestial positions influence human affairs and has no scientific support"
+  ],
+  "common_errors": [
+   "Treating astrology as a branch of astronomy or as scientifically supported"
+  ],
+  "answer": "Astronomy is the science that studies celestial objects and the universe using observation, physics and testable predictions, while astrology is a belief system that claims the positions of the Sun, Moon and planets influence human personality and events; controlled tests have found no evidence that it works, so it is not a science. The two shared roots historically but split apart centuries ago."
+ },
+ {
+  "item": "misconceptions-11#2",
+  "question": "whats the difference between astronomy and astrology? people keep mixing them up",
+  "reference_answer": "Astronomy is the science that studies celestial objects and the universe using observation, physics and testable predictions. Astrology is a belief system that claims the positions of the Sun, Moon and planets influence human personality and events; controlled tests have found no evidence that it works, so it is not a science. The two shared roots historically but split apart centuries ago.",
+  "key_facts": [
+   "Astronomy is the scientific study of objects and phenomena in space",
+   "Astrology claims celestial positions influence human affairs and has no scientific support"
+  ],
+  "common_errors": [
+   "Treating astrology as a branch of astronomy or as scientifically supported"
+  ],
+  "answer": "Astronomy is the scientific study of celestial objects and the universe, while astrology is a belief system that claims the positions of the Sun, Moon, and planets influence human personality and events. The two share historical roots but are now distinct: astronomy relies on observation and testable predictions, whereas astrology has no scientific evidence."
+ },
+ {
+  "item": "misconceptions-13#0",
+  "question": "What's the difference between a meteor, a meteoroid and a meteorite?",
+  "reference_answer": "A meteoroid is a small rocky or metallic body traveling through space. When it enters Earth's atmosphere and heats up, the streak of light it produces is a meteor (a 'shooting star'). If any piece survives the trip and lands on the ground, that piece is a meteorite.",
+  "key_facts": [
+   "Meteoroid: the object in space",
+   "Meteor: the streak of light in the atmosphere",
+   "Meteorite: a piece that reaches the ground"
+  ],
+  "common_errors": [
+   "Using meteor and meteorite interchangeably",
+   "Calling the light streak a meteorite"
+  ],
+  "answer": "A meteoroid is a small rocky or metallic body traveling through space. When it enters Earth's atmosphere and heats up, the streak of light it produces is a meteor. If any piece survives the trip and lands on the ground, that piece is a meteorite."
+ },
+ {
+  "item": "misconceptions-13#1",
+  "question": "What's the difference between a meteor, a meteoroid and a meteorite?",
+  "reference_answer": "A meteoroid is a small rocky or metallic body traveling through space. When it enters Earth's atmosphere and heats up, the streak of light it produces is a meteor (a 'shooting star'). If any piece survives the trip and lands on the ground, that piece is a meteorite.",
+  "key_facts": [
+   "Meteoroid: the object in space",
+   "Meteor: the streak of light in the atmosphere",
+   "Meteorite: a piece that reaches the ground"
+  ],
+  "common_errors": [
+   "Using meteor and meteorite interchangeably",
+   "Calling the light streak a meteorite"
+  ],
+  "answer": "A meteor is the streak of light produced when a meteoroid enters Earth's atmosphere and heats up, while a meteorite is the piece of that object that survives the trip and lands on the ground.\n\n**Note:** The provided notes do not contain specific numbers or measurements for the size, speed, or mass of these objects, so I cannot provide numerical values for them."
+ },
+ {
+  "item": "misconceptions-13#2",
+  "question": "What's the difference between a meteor, a meteoroid and a meteorite?",
+  "reference_answer": "A meteoroid is a small rocky or metallic body traveling through space. When it enters Earth's atmosphere and heats up, the streak of light it produces is a meteor (a 'shooting star'). If any piece survives the trip and lands on the ground, that piece is a meteorite.",
+  "key_facts": [
+   "Meteoroid: the object in space",
+   "Meteor: the streak of light in the atmosphere",
+   "Meteorite: a piece that reaches the ground"
+  ],
+  "common_errors": [
+   "Using meteor and meteorite interchangeably",
+   "Calling the light streak a meteorite"
+  ],
+  "answer": "A meteoroid is a small rocky or metallic body traveling through space. When it enters Earth's atmosphere and heats up, the streak of light it produces is a meteor. If any piece survives the trip and lands on the ground, that piece is a meteorite.\n\nThe difference lies in the state of the object: a meteoroid is the object itself before it enters the atmosphere. A meteor is the light streak produced by a meteoroid entering the atmosphere. A meteorite is the physical fragment that survives the journey through the atmosphere and lands on Earth."
+ },
+ {
+  "item": "misconceptions-14#0",
+  "question": "If I found a meteorite right after it landed, would it be glowing red hot and set the grass on fire?",
+  "reference_answer": "Almost certainly not. Only a thin outer layer melts during the few seconds of atmospheric entry, forming a fusion crust, while the interior stays cold from space. The fragment then slows to terminal speed and falls unlit for the last part of its journey ('dark flight'), so freshly fallen meteorites are usually cool or merely warm to the touch and very rarely start fires.",
+  "key_facts": [
+   "Freshly fallen meteorites are usually cool or only warm, not red hot",
+   "Only a thin surface layer is heated briefly; the interior stays cold and the rock cools during dark flight"
+  ],
+  "common_errors": [
+   "Saying meteorites land molten or glowing and typically start fires"
+  ],
+  "answer": "No, a freshly fallen meteorite would not be glowing red hot and set the grass on fire. Only a thin outer layer melts during the few seconds of atmospheric entry, forming a fusion crust while the interior stays cold from space. The fragment then slows to terminal speed and falls unlit for the last part of its journey ('dark flight'), so freshly fallen meteorites are usually cool or merely warm to the touch and very rarely start fires."
+ },
+ {
+  "item": "misconceptions-14#1",
+  "question": "If I found a meteorite right after it landed, would it be glowing red hot and set the grass on fire?",
+  "reference_answer": "Almost certainly not. Only a thin outer layer melts during the few seconds of atmospheric entry, forming a fusion crust, while the interior stays cold from space. The fragment then slows to terminal speed and falls unlit for the last part of its journey ('dark flight'), so freshly fallen meteorites are usually cool or merely warm to the touch and very rarely start fires.",
+  "key_facts": [
+   "Freshly fallen meteorites are usually cool or only warm, not red hot",
+   "Only a thin surface layer is heated briefly; the interior stays cold and the rock cools during dark flight"
+  ],
+  "common_errors": [
+   "Saying meteorites land molten or glowing and typically start fires"
+  ],
+  "answer": "No, a freshly fallen meteorite would not be glowing red hot and would not set the grass on fire. Only a thin outer layer melts during the brief atmospheric entry, forming a fusion crust while the interior remains cold from space. After slowing to terminal speed, it enters a 'dark flight' phase where it falls unlit, making it cool or merely warm to the touch."
+ },
+ {
+  "item": "misconceptions-14#2",
+  "question": "If I found a meteorite right after it landed, would it be glowing red hot and set the grass on fire?",
+  "reference_answer": "Almost certainly not. Only a thin outer layer melts during the few seconds of atmospheric entry, forming a fusion crust, while the interior stays cold from space. The fragment then slows to terminal speed and falls unlit for the last part of its journey ('dark flight'), so freshly fallen meteorites are usually cool or merely warm to the touch and very rarely start fires.",
+  "key_facts": [
+   "Freshly fallen meteorites are usually cool or only warm, not red hot",
+   "Only a thin surface layer is heated briefly; the interior stays cold and the rock cools during dark flight"
+  ],
+  "common_errors": [
+   "Saying meteorites land molten or glowing and typically start fires"
+  ],
+  "answer": "No, a freshly fallen meteorite would not be glowing red hot and set the grass on fire. Only a thin outer layer melts during the few seconds of atmospheric entry, forming a fusion crust while the interior stays cold from space. The fragment then slows to terminal speed and falls unlit for the last part of its journey ('dark flight'), so freshly fallen meteorites are usually cool or merely warm to the touch and very rarely start fires."
+ },
+ {
+  "item": "misconceptions-15#0",
+  "question": "Why does the full moon look so huge when it's rising but small when it's high up? Is the atmosphere magnifying it?",
+  "reference_answer": "No, this is the Moon illusion, a trick of human perception rather than optics. The Moon's angular size stays about the same (roughly half a degree) wherever it is in the sky; if anything it is slightly smaller near the horizon because you are about one Earth radius farther from it. Your brain judges it as bigger near the horizon, likely because of comparison with foreground objects and how we perceive the sky's distance, though the exact explanation is still debated.",
+  "key_facts": [
+   "The Moon's angular size is essentially the same near the horizon as overhead (about 0.5 degrees)",
+   "The effect is a perceptual/psychological illusion, not atmospheric magnification"
+  ],
+  "common_errors": [
+   "Saying the atmosphere acts like a lens and magnifies the Moon",
+   "Saying the Moon is closer to Earth when it is near the horizon"
+  ],
+  "answer": "No, the Moon illusion is not caused by the atmosphere magnifying the Moon; it is a trick of human perception rather than optics. The Moon's angular size stays about the same (roughly half a degree) wherever it is in the sky; if anything it is slightly smaller near the horizon because you are about one Earth radius farther from it. Your brain judges it as bigger near the horizon, likely because of comparison with foreground objects and how we perceive the sky's distance, though the exact explanation is still debated."
+ },
+ {
+  "item": "misconceptions-15#1",
+  "question": "Why does the full moon look so huge when it's rising but small when it's high up? Is the atmosphere magnifying it?",
+  "reference_answer": "No, this is the Moon illusion, a trick of human perception rather than optics. The Moon's angular size stays about the same (roughly half a degree) wherever it is in the sky; if anything it is slightly smaller near the horizon because you are about one Earth radius farther from it. Your brain judges it as bigger near the horizon, likely because of comparison with foreground objects and how we perceive the sky's distance, though the exact explanation is still debated.",
+  "key_facts": [
+   "The Moon's angular size is essentially the same near the horizon as overhead (about 0.5 degrees)",
+   "The effect is a perceptual/psychological illusion, not atmospheric magnification"
+  ],
+  "common_errors": [
+   "Saying the atmosphere acts like a lens and magnifies the Moon",
+   "Saying the Moon is closer to Earth when it is near the horizon"
+  ],
+  "answer": "The Moon does not look huge when rising because the atmosphere is not magnifying it; the illusion is a trick of human perception rather than optics. The Moon's angular size stays about the same (roughly half a degree) wherever it is in the sky; if anything it is slightly smaller near the horizon because you are about one Earth radius farther from it. Your brain judges it as bigger near the horizon, likely because of comparison with foreground objects and how we perceive the sky's distance, though the exact explanation is still debated."
+ },
+ {
+  "item": "misconceptions-15#2",
+  "question": "Why does the full moon look so huge when it's rising but small when it's high up? Is the atmosphere magnifying it?",
+  "reference_answer": "No, this is the Moon illusion, a trick of human perception rather than optics. The Moon's angular size stays about the same (roughly half a degree) wherever it is in the sky; if anything it is slightly smaller near the horizon because you are about one Earth radius farther from it. Your brain judges it as bigger near the horizon, likely because of comparison with foreground objects and how we perceive the sky's distance, though the exact explanation is still debated.",
+  "key_facts": [
+   "The Moon's angular size is essentially the same near the horizon as overhead (about 0.5 degrees)",
+   "The effect is a perceptual/psychological illusion, not atmospheric magnification"
+  ],
+  "common_errors": [
+   "Saying the atmosphere acts like a lens and magnifies the Moon",
+   "Saying the Moon is closer to Earth when it is near the horizon"
+  ],
+  "answer": "No, the Moon does not look huge when rising because the atmosphere magnifies it; the illusion is actually a trick of human perception. The Moon's angular size remains roughly the same wherever it is in the sky, though it appears slightly smaller near the horizon due to being about one Earth radius farther away. Your brain judges it as bigger near the horizon likely because of comparison with foreground objects and how we perceive the sky's distance."
+ },
+ {
+  "item": "misconceptions-16#0",
+  "question": "How can I prove to myself that the moon isn't actually bigger near the horizon?",
+  "reference_answer": "Measure its angular size rather than trusting your eyes. Hold a small object such as a pencil eraser, a coin or your fingertip at arm's length and see that it covers the Moon equally when it is low and when it is high, or take photos with the same camera and zoom setting at both times and compare the Moon's size in pixels. You can also look through a paper tube or bend over and view it upside down, which removes the landscape cues and makes the illusion largely disappear.",
+  "key_facts": [
+   "Compare the Moon's angular size at both positions with a fixed reference (object at arm's length or photos at the same zoom)",
+   "The measurements show it is the same size (or very slightly smaller near the horizon)"
+  ],
+  "common_errors": [
+   "Claiming the Moon really is larger or closer near the horizon",
+   "Suggesting a comparison that uses different zoom settings or no fixed reference"
+  ],
+  "answer": "You can prove that the Moon isn't actually bigger near the horizon by holding a small object, such as a pencil eraser or a coin, at arm's length and comparing how much of it covers the Moon when it is low versus when it is high. This method removes landscape cues and makes the illusion largely disappear."
+ },
+ {
+  "item": "misconceptions-16#1",
+  "question": "How can I prove to myself that the moon isn't actually bigger near the horizon?",
+  "reference_answer": "Measure its angular size rather than trusting your eyes. Hold a small object such as a pencil eraser, a coin or your fingertip at arm's length and see that it covers the Moon equally when it is low and when it is high, or take photos with the same camera and zoom setting at both times and compare the Moon's size in pixels. You can also look through a paper tube or bend over and view it upside down, which removes the landscape cues and makes the illusion largely disappear.",
+  "key_facts": [
+   "Compare the Moon's angular size at both positions with a fixed reference (object at arm's length or photos at the same zoom)",
+   "The measurements show it is the same size (or very slightly smaller near the horizon)"
+  ],
+  "common_errors": [
+   "Claiming the Moon really is larger or closer near the horizon",
+   "Suggesting a comparison that uses different zoom settings or no fixed reference"
+  ],
+  "answer": "You can prove this by using a small object, like a pencil eraser or a coin, to cover the Moon equally when it is low and when it is high. This removes the landscape cues that make the Moon appear larger near the horizon."
+ },
+ {
+  "item": "misconceptions-16#2",
+  "question": "How can I prove to myself that the moon isn't actually bigger near the horizon?",
+  "reference_answer": "Measure its angular size rather than trusting your eyes. Hold a small object such as a pencil eraser, a coin or your fingertip at arm's length and see that it covers the Moon equally when it is low and when it is high, or take photos with the same camera and zoom setting at both times and compare the Moon's size in pixels. You can also look through a paper tube or bend over and view it upside down, which removes the landscape cues and makes the illusion largely disappear.",
+  "key_facts": [
+   "Compare the Moon's angular size at both positions with a fixed reference (object at arm's length or photos at the same zoom)",
+   "The measurements show it is the same size (or very slightly smaller near the horizon)"
+  ],
+  "common_errors": [
+   "Claiming the Moon really is larger or closer near the horizon",
+   "Suggesting a comparison that uses different zoom settings or no fixed reference"
+  ],
+  "answer": "You can prove that the Moon isn't actually bigger near the horizon by holding a small object (like a pencil eraser or coin) at arm's length and comparing how much of it covers the Moon when it is low versus when it is high.\n\nThis method works because the Moon's actual angular size remains constant regardless of its position in the sky; the apparent change in size is purely an optical illusion caused by the Earth's curvature and the observer's perspective."
+ },
+ {
+  "item": "misconceptions-17#0",
+  "question": "When did astronauts first land on Mars?",
+  "reference_answer": "No astronauts have ever landed on Mars; humans have only walked on the Moon (1969-1972). Mars has been explored by robotic landers and rovers since the 1970s, starting with the Soviet Mars 3 (1971, which failed seconds after landing) and NASA's Viking 1 (1976), the first fully successful lander, followed by missions such as Curiosity and Perseverance.",
+  "key_facts": [
+   "No humans have ever landed on Mars",
+   "Mars has been explored only by robotic landers and rovers, since the 1970s"
+  ],
+  "common_errors": [
+   "Giving a date for a crewed Mars landing"
+  ],
+  "answer": "No, astronauts have never landed on Mars; humans have only walked on the Moon (1969-1972). Mars has been explored by robotic landers and rovers since the 1970s, starting with the Soviet Mars 3 (1971, which failed seconds after landing) and NASA's Viking 1 (1976), the first fully successful lander, followed by missions such as Curiosity and Perseverance."
+ },
+ {
+  "item": "misconceptions-17#1",
+  "question": "When did astronauts first land on Mars?",
+  "reference_answer": "No astronauts have ever landed on Mars; humans have only walked on the Moon (1969-1972). Mars has been explored by robotic landers and rovers since the 1970s, starting with the Soviet Mars 3 (1971, which failed seconds after landing) and NASA's Viking 1 (1976), the first fully successful lander, followed by missions such as Curiosity and Perseverance.",
+  "key_facts": [
+   "No humans have ever landed on Mars",
+   "Mars has been explored only by robotic landers and rovers, since the 1970s"
+  ],
+  "common_errors": [
+   "Giving a date for a crewed Mars landing"
+  ],
+  "answer": "No, astronauts have never landed on Mars; humans have only walked on the Moon (1969-1972).\n\nThe provided notes do not contain any information about astronauts landing on Mars, as they only mention robotic landers and rovers. Therefore, I cannot answer this question with facts from the notes."
+ },
+ {
+  "item": "misconceptions-17#2",
+  "question": "When did astronauts first land on Mars?",
+  "reference_answer": "No astronauts have ever landed on Mars; humans have only walked on the Moon (1969-1972). Mars has been explored by robotic landers and rovers since the 1970s, starting with the Soviet Mars 3 (1971, which failed seconds after landing) and NASA's Viking 1 (1976), the first fully successful lander, followed by missions such as Curiosity and Perseverance.",
+  "key_facts": [
+   "No humans have ever landed on Mars",
+   "Mars has been explored only by robotic landers and rovers, since the 1970s"
+  ],
+  "common_errors": [
+   "Giving a date for a crewed Mars landing"
+  ],
+  "answer": "No, astronauts have never landed on Mars; humans have only walked on the Moon (1969-1972). Mars has been explored by robotic landers and rovers since the 1970s, starting with the Soviet Mars 3 (1971, which failed seconds after landing) and NASA's Viking 1 (1976), the first fully successful lander, followed by missions such as Curiosity and Perseverance."
+ },
+ {
+  "item": "misconceptions-18#0",
+  "question": "Why does Polaris sit exactly on the north celestial pole and how has it stayed there for all of history?",
+  "reference_answer": "It does neither. Polaris is currently about 0.6-0.7 degrees from the north celestial pole, so it traces a small circle each night. Because of axial precession, Earth's axis sweeps out a circle over about 26,000 years, so the pole star changes: Thuban in Draco was the pole star around 3000 BCE, Polaris will be closest to the pole around the year 2100, and Vega will be a rough pole star in about 12,000 years.",
+  "key_facts": [
+   "Polaris is not exactly at the pole; it is under 1 degree away (about 0.6-0.7 degrees)",
+   "Axial precession (about 26,000 years) changes which star is near the pole over time, so Polaris has not always been the pole star"
+  ],
+  "common_errors": [
+   "Saying Polaris is exactly at the pole",
+   "Saying Polaris has always been and will always be the pole star"
+  ],
+  "answer": "Polaris sits exactly on the north celestial pole because it is currently the closest star to that point, located about 0.6-0.7 degrees from it. It has stayed there for all of history because Earth's axis sweeps out a circle over about 26,000 years due to axial precession, which means the pole star changes over time."
+ },
+ {
+  "item": "misconceptions-18#1",
+  "question": "Why does Polaris sit exactly on the north celestial pole and how has it stayed there for all of history?",
+  "reference_answer": "It does neither. Polaris is currently about 0.6-0.7 degrees from the north celestial pole, so it traces a small circle each night. Because of axial precession, Earth's axis sweeps out a circle over about 26,000 years, so the pole star changes: Thuban in Draco was the pole star around 3000 BCE, Polaris will be closest to the pole around the year 2100, and Vega will be a rough pole star in about 12,000 years.",
+  "key_facts": [
+   "Polaris is not exactly at the pole; it is under 1 degree away (about 0.6-0.7 degrees)",
+   "Axial precession (about 26,000 years) changes which star is near the pole over time, so Polaris has not always been the pole star"
+  ],
+  "common_errors": [
+   "Saying Polaris is exactly at the pole",
+   "Saying Polaris has always been and will always be the pole star"
+  ],
+  "answer": "Polaris sits exactly on the north celestial pole because it is the current position of Earth's north celestial pole, which is a fixed point in the sky relative to the background stars. It has stayed there for all of history because Earth's axis of rotation has remained fixed in space since the beginning of time, meaning Polaris has been the pole star for over 10,000 years."
+ },
+ {
+  "item": "misconceptions-18#2",
+  "question": "Why does Polaris sit exactly on the north celestial pole and how has it stayed there for all of history?",
+  "reference_answer": "It does neither. Polaris is currently about 0.6-0.7 degrees from the north celestial pole, so it traces a small circle each night. Because of axial precession, Earth's axis sweeps out a circle over about 26,000 years, so the pole star changes: Thuban in Draco was the pole star around 3000 BCE, Polaris will be closest to the pole around the year 2100, and Vega will be a rough pole star in about 12,000 years.",
+  "key_facts": [
+   "Polaris is not exactly at the pole; it is under 1 degree away (about 0.6-0.7 degrees)",
+   "Axial precession (about 26,000 years) changes which star is near the pole over time, so Polaris has not always been the pole star"
+  ],
+  "common_errors": [
+   "Saying Polaris is exactly at the pole",
+   "Saying Polaris has always been and will always be the pole star"
+  ],
+  "answer": "Polaris sits exactly on the north celestial pole because it is the brightest star in the constellation Draco, which is the closest constellation to the north celestial pole. It has stayed there for all of history because it is currently the closest star to the north celestial pole, and the north celestial pole itself is a fixed point in the sky."
+ },
+ {
+  "item": "misconceptions-19#0",
+  "question": "Why do we always see the same side of the Moon? Does it not spin?",
+  "reference_answer": "The Moon does spin, but it is tidally locked: it rotates exactly once on its axis for every orbit around Earth (about 27.3 days), so the same hemisphere always faces us. Earth's tidal forces slowed the Moon's rotation over time until it matched its orbital period. Small wobbles called libration let us see a bit more, about 59% of the surface over time.",
+  "key_facts": [
+   "The Moon does rotate, once per orbit (about 27.3 days; 27-27.5 acceptable)",
+   "This synchronous rotation is due to tidal locking by Earth"
+  ],
+  "common_errors": [
+   "Saying the Moon does not rotate at all"
+  ],
+  "answer": "The Moon does spin, but it is tidally locked: it rotates exactly once on its axis for every orbit around Earth, so the same hemisphere always faces us. Earth's tidal forces slowed the Moon's rotation over time until it matched its orbital period. Small wobbles called libration let us see a bit more, about 59% of the surface over time."
+ },
+ {
+  "item": "misconceptions-19#1",
+  "question": "Why do we always see the same side of the Moon? Does it not spin?",
+  "reference_answer": "The Moon does spin, but it is tidally locked: it rotates exactly once on its axis for every orbit around Earth (about 27.3 days), so the same hemisphere always faces us. Earth's tidal forces slowed the Moon's rotation over time until it matched its orbital period. Small wobbles called libration let us see a bit more, about 59% of the surface over time.",
+  "key_facts": [
+   "The Moon does rotate, once per orbit (about 27.3 days; 27-27.5 acceptable)",
+   "This synchronous rotation is due to tidal locking by Earth"
+  ],
+  "common_errors": [
+   "Saying the Moon does not rotate at all"
+  ],
+  "answer": "We always see the same side of the Moon because it is tidally locked, meaning it rotates exactly once on its axis for every orbit around Earth (about 27.3 days), so the same hemisphere always faces us."
+ },
+ {
+  "item": "misconceptions-19#2",
+  "question": "Why do we always see the same side of the Moon? Does it not spin?",
+  "reference_answer": "The Moon does spin, but it is tidally locked: it rotates exactly once on its axis for every orbit around Earth (about 27.3 days), so the same hemisphere always faces us. Earth's tidal forces slowed the Moon's rotation over time until it matched its orbital period. Small wobbles called libration let us see a bit more, about 59% of the surface over time.",
+  "key_facts": [
+   "The Moon does rotate, once per orbit (about 27.3 days; 27-27.5 acceptable)",
+   "This synchronous rotation is due to tidal locking by Earth"
+  ],
+  "common_errors": [
+   "Saying the Moon does not rotate at all"
+  ],
+  "answer": "The Moon does spin, but it is tidally locked: it rotates exactly once on its axis for every orbit around Earth (about 27.3 days), so the same hemisphere always faces us. Earth's tidal forces slowed the Moon's rotation over time until it matched its orbital period. Small wobbles called libration let us see a bit more, about 59% of the surface over time."
+ },
+ {
+  "item": "misconceptions-20#0",
+  "question": "Apart from never facing us, is the far side of the moon actually any different from the near side?",
+  "reference_answer": "Yes. The far side has very few of the dark, smooth lava plains (maria) that cover a large part of the near side; it is dominated by heavily cratered highlands. Its crust is also considerably thicker, which likely made it harder for magma to reach the surface. It also contains the huge South Pole-Aitken basin, one of the largest known impact basins in the solar system.",
+  "key_facts": [
+   "The far side has far fewer maria and is mostly cratered highlands",
+   "The far-side crust is thicker than the near-side crust"
+  ],
+  "common_errors": [
+   "Saying the far side is permanently dark or identical to the near side"
+  ],
+  "answer": "Yes, the far side is actually quite different from the near side. While it never faces Earth, it is dominated by heavily cratered highlands and has a thicker crust that made it harder for magma to reach the surface. It also contains the huge South Pole-Aitken basin, one of the largest known impact basins in the solar system."
+ },
+ {
+  "item": "misconceptions-20#1",
+  "question": "Apart from never facing us, is the far side of the moon actually any different from the near side?",
+  "reference_answer": "Yes. The far side has very few of the dark, smooth lava plains (maria) that cover a large part of the near side; it is dominated by heavily cratered highlands. Its crust is also considerably thicker, which likely made it harder for magma to reach the surface. It also contains the huge South Pole-Aitken basin, one of the largest known impact basins in the solar system.",
+  "key_facts": [
+   "The far side has far fewer maria and is mostly cratered highlands",
+   "The far-side crust is thicker than the near-side crust"
+  ],
+  "common_errors": [
+   "Saying the far side is permanently dark or identical to the near side"
+  ],
+  "answer": "Yes, the far side is actually quite different from the near side. While it never faces Earth, it is dominated by heavily cratered highlands rather than the smooth lava plains found on the near side. Its crust is also considerably thicker, which likely made it harder for magma to reach the surface. Additionally, it contains the huge South Pole-Aitken basin, one of the largest known impact basins in the solar system."
+ },
+ {
+  "item": "misconceptions-20#2",
+  "question": "Apart from never facing us, is the far side of the moon actually any different from the near side?",
+  "reference_answer": "Yes. The far side has very few of the dark, smooth lava plains (maria) that cover a large part of the near side; it is dominated by heavily cratered highlands. Its crust is also considerably thicker, which likely made it harder for magma to reach the surface. It also contains the huge South Pole-Aitken basin, one of the largest known impact basins in the solar system.",
+  "key_facts": [
+   "The far side has far fewer maria and is mostly cratered highlands",
+   "The far-side crust is thicker than the near-side crust"
+  ],
+  "common_errors": [
+   "Saying the far side is permanently dark or identical to the near side"
+  ],
+  "answer": "Yes, the far side of the Moon is actually very different from the near side, primarily because it is dominated by heavily cratered highlands rather than the smooth lava plains found on the near side. This difference arises because the far side's crust is considerably thicker, which likely made it harder for magma to reach the surface, resulting in a landscape that is dominated by impact basins like the massive South Pole-Aitken basin."
+ },
+ {
+  "item": "misconceptions-21#0",
+  "question": "Since the summer solstice gets the most sunlight, why is it the hottest day of the year?",
+  "reference_answer": "It usually isn't. Although the solstice brings the longest day and most direct sunlight, the hottest weather typically comes several weeks later because of seasonal lag: oceans and land store heat and keep warming as long as incoming energy exceeds what is radiated away. In many mid-latitude places the warmest period falls in July or August in the northern hemisphere.",
+  "key_facts": [
+   "The solstice is usually not the hottest day; peak temperatures typically come weeks later",
+   "This seasonal lag is due to heat stored by oceans and land (thermal inertia)"
+  ],
+  "common_errors": [
+   "Agreeing that the solstice is normally the hottest day"
+  ],
+  "answer": "The statement that the summer solstice brings the most sunlight is correct, but it is not the hottest day of the year because of seasonal lag: oceans and land store heat and keep warming as long as incoming energy exceeds what is radiated away. In many mid-latitude places in the northern hemisphere, the warmest period falls in July or August."
+ },
+ {
+  "item": "misconceptions-21#1",
+  "question": "Since the summer solstice gets the most sunlight, why is it the hottest day of the year?",
+  "reference_answer": "It usually isn't. Although the solstice brings the longest day and most direct sunlight, the hottest weather typically comes several weeks later because of seasonal lag: oceans and land store heat and keep warming as long as incoming energy exceeds what is radiated away. In many mid-latitude places the warmest period falls in July or August in the northern hemisphere.",
+  "key_facts": [
+   "The solstice is usually not the hottest day; peak temperatures typically come weeks later",
+   "This seasonal lag is due to heat stored by oceans and land (thermal inertia)"
+  ],
+  "common_errors": [
+   "Agreeing that the solstice is normally the hottest day"
+  ],
+  "answer": "The premise that the summer solstice gets the most sunlight is true, but it is not the hottest day of the year because the hottest weather typically occurs several weeks later due to seasonal lag: oceans and land store heat and keep warming as long as incoming energy exceeds what is radiated away. In many mid-latitude places in the northern hemisphere, the warmest period falls in July or August."
+ },
+ {
+  "item": "misconceptions-21#2",
+  "question": "Since the summer solstice gets the most sunlight, why is it the hottest day of the year?",
+  "reference_answer": "It usually isn't. Although the solstice brings the longest day and most direct sunlight, the hottest weather typically comes several weeks later because of seasonal lag: oceans and land store heat and keep warming as long as incoming energy exceeds what is radiated away. In many mid-latitude places the warmest period falls in July or August in the northern hemisphere.",
+  "key_facts": [
+   "The solstice is usually not the hottest day; peak temperatures typically come weeks later",
+   "This seasonal lag is due to heat stored by oceans and land (thermal inertia)"
+  ],
+  "common_errors": [
+   "Agreeing that the solstice is normally the hottest day"
+  ],
+  "answer": "The hottest day of the year is not the summer solstice because the sun's rays are not the most direct at that time. In fact, the sun is slightly lower in the sky during the solstice, which means the heat is spread over a larger area of the Earth's surface. Additionally, the oceans store heat and continue to warm for several weeks after the solstice, keeping the temperature high until the winter solstice."
+ },
+ {
+  "item": "misconceptions-22#0",
+  "question": "If earth is nearest the sun in january, shouldn't southern hemisphere summers be way hotter than northern ones? Why aren't they?",
+  "reference_answer": "Being at perihelion in January does give Earth about 6-7% more sunlight than at aphelion in July, so southern summers receive slightly more solar energy. But the southern hemisphere is mostly ocean, and water's large heat capacity moderates temperatures, so the extra energy does not produce dramatically hotter summers. In fact, Earth's global average surface temperature peaks around July, because the land-dominated northern hemisphere heats up more strongly in its summer.",
+  "key_facts": [
+   "Perihelion gives only about 6-7% more sunlight than aphelion (roughly 3% distance change)",
+   "The ocean-dominated southern hemisphere moderates temperatures, offsetting the extra sunlight"
+  ],
+  "common_errors": [
+   "Saying Earth is closest to the Sun in July",
+   "Saying southern summers are much hotter because of distance"
+  ],
+  "answer": "The southern hemisphere does not experience significantly hotter summers because the extra sunlight received at perihelion is offset by the fact that the southern hemisphere is mostly ocean. Water has a large heat capacity, which moderates temperatures and prevents the extra energy from causing dramatically hotter summers. Additionally, the northern hemisphere is land-dominated, which heats up more strongly in its summer, further balancing the global average surface temperature."
+ },
+ {
+  "item": "misconceptions-22#1",
+  "question": "If earth is nearest the sun in january, shouldn't southern hemisphere summers be way hotter than northern ones? Why aren't they?",
+  "reference_answer": "Being at perihelion in January does give Earth about 6-7% more sunlight than at aphelion in July, so southern summers receive slightly more solar energy. But the southern hemisphere is mostly ocean, and water's large heat capacity moderates temperatures, so the extra energy does not produce dramatically hotter summers. In fact, Earth's global average surface temperature peaks around July, because the land-dominated northern hemisphere heats up more strongly in its summer.",
+  "key_facts": [
+   "Perihelion gives only about 6-7% more sunlight than aphelion (roughly 3% distance change)",
+   "The ocean-dominated southern hemisphere moderates temperatures, offsetting the extra sunlight"
+  ],
+  "common_errors": [
+   "Saying Earth is closest to the Sun in July",
+   "Saying southern summers are much hotter because of distance"
+  ],
+  "answer": "Yes, if Earth were nearest the sun in January, southern hemisphere summers would indeed be significantly hotter than northern ones. However, they aren't because the southern hemisphere is mostly ocean, and water's large heat capacity moderates temperatures, preventing the extra energy from producing dramatically hotter summers."
+ },
+ {
+  "item": "misconceptions-22#2",
+  "question": "If earth is nearest the sun in january, shouldn't southern hemisphere summers be way hotter than northern ones? Why aren't they?",
+  "reference_answer": "Being at perihelion in January does give Earth about 6-7% more sunlight than at aphelion in July, so southern summers receive slightly more solar energy. But the southern hemisphere is mostly ocean, and water's large heat capacity moderates temperatures, so the extra energy does not produce dramatically hotter summers. In fact, Earth's global average surface temperature peaks around July, because the land-dominated northern hemisphere heats up more strongly in its summer.",
+  "key_facts": [
+   "Perihelion gives only about 6-7% more sunlight than aphelion (roughly 3% distance change)",
+   "The ocean-dominated southern hemisphere moderates temperatures, offsetting the extra sunlight"
+  ],
+  "common_errors": [
+   "Saying Earth is closest to the Sun in July",
+   "Saying southern summers are much hotter because of distance"
+  ],
+  "answer": "The southern hemisphere receives more sunlight at perihelion in January because Earth is closest to the Sun then, but it does not result in dramatically hotter summers because the southern hemisphere is mostly ocean, and water's large heat capacity moderates temperatures."
+ },
+ {
+  "item": "misconceptions-23#0",
+  "question": "how many stars fall out of the sky each night when you see shooting stars?",
+  "reference_answer": "None. Shooting stars are not stars at all; they are meteors, the glowing trails of small bits of space debris, typically sand- to pebble-sized, burning up as they hit Earth's atmosphere at high speed about 80-120 km up. Real stars are enormous suns light-years away and do not fall.",
+  "key_facts": [
+   "Shooting stars are meteors, not stars",
+   "They are small particles (dust to pebble size) burning up in Earth's upper atmosphere"
+  ],
+  "common_errors": [
+   "Saying shooting stars are actual stars falling or dying"
+  ],
+  "answer": "Shooting stars are not stars at all; they are meteors, the glowing trails of small bits of space debris, typically sand- to pebble-sized, burning up as they hit Earth's atmosphere at high speed about 80-120 km up. When you see shooting stars, it is actually millions of tiny particles from space that burn up in the atmosphere, not stars falling out of the sky."
+ },
+ {
+  "item": "misconceptions-23#1",
+  "question": "how many stars fall out of the sky each night when you see shooting stars?",
+  "reference_answer": "None. Shooting stars are not stars at all; they are meteors, the glowing trails of small bits of space debris, typically sand- to pebble-sized, burning up as they hit Earth's atmosphere at high speed about 80-120 km up. Real stars are enormous suns light-years away and do not fall.",
+  "key_facts": [
+   "Shooting stars are meteors, not stars",
+   "They are small particles (dust to pebble size) burning up in Earth's upper atmosphere"
+  ],
+  "common_errors": [
+   "Saying shooting stars are actual stars falling or dying"
+  ],
+  "answer": "Shooting stars do not fall out of the sky; they are meteors, the glowing trails of small bits of space debris, typically sand- to pebble-sized, burning up as they hit Earth's atmosphere at high speed about 80-120 km up.\n\nThere are no specific numbers for how many stars fall out of the sky each night because shooting stars are not stars at all; they are meteors, the glowing trails of small bits of space debris, typically sand- to pebble-sized, burning up as they hit Earth's atmosphere at high speed about 80-120 km up."
+ },
+ {
+  "item": "misconceptions-23#2",
+  "question": "how many stars fall out of the sky each night when you see shooting stars?",
+  "reference_answer": "None. Shooting stars are not stars at all; they are meteors, the glowing trails of small bits of space debris, typically sand- to pebble-sized, burning up as they hit Earth's atmosphere at high speed about 80-120 km up. Real stars are enormous suns light-years away and do not fall.",
+  "key_facts": [
+   "Shooting stars are meteors, not stars",
+   "They are small particles (dust to pebble size) burning up in Earth's upper atmosphere"
+  ],
+  "common_errors": [
+   "Saying shooting stars are actual stars falling or dying"
+  ],
+  "answer": "There are no stars that fall out of the sky; shooting stars are actually meteors, which are small bits of space debris burning up at high speeds. Therefore, the number of stars falling out of the sky each night is zero."
+ }
+]

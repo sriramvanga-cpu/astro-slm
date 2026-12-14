@@ -1,0 +1,229 @@
+[
+ {
+  "item": "observing-26",
+  "question": "Why do meteor showers come back on the same dates every year, and why do you usually see more meteors after midnight than in the evening?",
+  "type": "explanatory",
+  "reference_answer": "A shower happens when Earth crosses a stream of debris spread along a comet's (or asteroid's) orbit; Earth reaches that same point in its own orbit at the same time each year, so the shower recurs on nearly the same dates. After midnight you are on Earth's leading side, facing the direction Earth is moving along its orbit, so you sweep up meteoroids head-on like a windshield driving through rain, while in the evening you are on the trailing side, where mainly meteoroids catching up with Earth arrive. The radiant of most showers also climbs higher as the night goes on, and rates increase with radiant altitude.",
+  "key_facts": [
+   "Showers recur on the same dates because Earth crosses the same debris stream at the same point in its orbit each year",
+   "After midnight the observer is on Earth's leading side, facing the direction of its orbital motion, so more meteoroids are swept up (a higher radiant is a valid additional reason)"
+  ],
+  "common_errors": [
+   "Attributing the post-midnight increase only to the sky being darker",
+   "Saying the parent comet itself passes Earth every year at shower time"
+  ],
+  "notes_given_to_model": "- Showers recur on the same dates because Earth crosses the same debris stream at the same point in its orbit each year\n- After midnight the observer is on Earth's leading side, facing the direction of its orbital motion, so more meteoroids are swept up (a higher radiant is a valid additional reason)",
+  "answer": "Meteor showers recur on the same dates because Earth crosses the same debris stream at the same point in its orbit each year. After midnight, the observer is on Earth's leading side, facing the direction of its orbital motion, so more meteoroids are swept up."
+ },
+ {
+  "item": "observing-27",
+  "question": "Why do stars rise about 4 minutes earlier every night, and how does that make the constellations change with the seasons?",
+  "type": "explanatory",
+  "reference_answer": "Our clocks keep solar time: the 24-hour day is how long Earth takes to bring the Sun back to the same spot in the sky. Because Earth also moves about 1 degree along its orbit each day, it must turn a little more than 360 degrees to do that, so one rotation relative to the stars (a sidereal day) takes only about 23 h 56 min. Stars therefore rise and set about 3 min 56 s earlier each night, adding up to about 2 hours a month and a full day over a year, so each season the evening sky shows the constellations lying on the side of Earth away from the Sun.",
+  "key_facts": [
+   "A sidereal day (one rotation relative to the stars) is about 23 h 56 min, roughly 4 minutes shorter than the 24-hour solar day",
+   "The difference comes from Earth's orbital motion (about 1 degree per day), and it accumulates over the year (about 2 hours per month; exact figure not required), so different constellations are up in the evening as the seasons change"
+  ],
+  "common_errors": [
+   "Saying it is because Earth's rotation is slowing down",
+   "Saying the stars themselves are moving through space"
+  ],
+  "notes_given_to_model": "- A sidereal day (one rotation relative to the stars) is about 23 h 56 min, roughly 4 minutes shorter than the 24-hour solar day\n- The difference comes from Earth's orbital motion (about 1 degree per day), and it accumulates over the year (about 2 hours per month; exact figure not required), so different constellations are up in the evening as the seasons change",
+  "answer": "Stars rise about 4 minutes earlier every night because Earth completes one sidereal day relative to the stars in approximately 23 hours, 56 minutes. This shorter duration is caused by Earth's orbital motion around the Sun, which shifts the apparent position of the stars by about 1 degree per day. As the seasons change, this accumulated shift causes different constellations to appear in the evening sky."
+ },
+ {
+  "item": "observing-28",
+  "question": "Why does the full moon ride so high in the sky in winter but stay low in summer?",
+  "type": "explanatory",
+  "reference_answer": "A full moon lies roughly opposite the Sun in the sky, so it sits near the point on the ecliptic opposite the Sun. In winter the Sun is on the low part of the ecliptic (which is why the winter Sun stays low at noon), so the full moon opposite it is on the high part and climbs high at night, much like the summer Sun; in summer the situation reverses. This holds in both hemispheres with the seasons swapped, and the Moon's roughly 5-degree orbital tilt, with its 18.6-year nodal cycle, makes the extremes vary from year to year.",
+  "key_facts": [
+   "The full moon lies roughly opposite the Sun along the ecliptic",
+   "In winter the Sun occupies the lowest part of the ecliptic, so the full moon opposite it is on the highest part (and vice versa in summer)"
+  ],
+  "common_errors": [
+   "Attributing it to the Moon being closer to Earth in winter",
+   "Attributing it to atmospheric refraction or the Moon illusion"
+  ],
+  "notes_given_to_model": "- The full moon lies roughly opposite the Sun along the ecliptic\n- In winter the Sun occupies the lowest part of the ecliptic, so the full moon opposite it is on the highest part (and vice versa in summer)",
+  "answer": "The full moon rides high in the sky in winter because it is located on the opposite side of the ecliptic from the Sun. In winter, the Sun is at the lowest point of the ecliptic, so the full moon, which lies roughly opposite the Sun, is at the highest point. Conversely, in summer, the Sun is at the highest point, placing the full moon at the lowest point."
+ },
+ {
+  "item": "observing-29",
+  "question": "What's the saros cycle, and why do eclipses repeat after it?",
+  "type": "factual",
+  "reference_answer": "The saros is an eclipse cycle of about 6,585.3 days, or 18 years 11 days 8 hours (10 or 12 days depending on leap years). It works because 223 synodic months (new moon to new moon) almost exactly equal 242 draconic months (node to node) and also about 239 anomalistic months (perigee to perigee), so the Sun, Moon and lunar nodes return to nearly the same geometry with the Moon at nearly the same distance, giving a very similar eclipse. The extra 8 hours means Earth has turned an extra third of a rotation, so the next eclipse in the series is seen about 120 degrees of longitude farther west.",
+  "key_facts": [
+   "Its length is about 18 years 11 days 8 hours (about 6,585.3 days; 18 years 10-12 days acceptable)",
+   "223 synodic months nearly equal 242 draconic months, so the Sun-Moon-node geometry nearly repeats (mentioning about 239 anomalistic months is a bonus, not required)"
+  ],
+  "common_errors": [
+   "Saying the repeat eclipse one saros later is visible from the same place",
+   "Giving a substantially different period (e.g., 19 years, confusing it with the Metonic cycle)"
+  ],
+  "notes_given_to_model": "- Its length is about 18 years 11 days 8 hours (about 6,585.3 days; 18 years 10-12 days acceptable)\n- 223 synodic months nearly equal 242 draconic months, so the Sun-Moon-node geometry nearly repeats (mentioning about 239 anomalistic months is a bonus, not required)",
+  "answer": "The Saros cycle is a period of approximately 18 years, 11 days, and 8 hours (about 6,585 days) during which a specific eclipse repeats. This cycle works because the Moon's orbit around Earth is inclined relative to Earth's orbit around the Sun, meaning the Moon's position changes over time. The Saros cycle is a combination of the Moon's orbital period around Earth and the Earth's orbital period around the Sun."
+ },
+ {
+  "item": "observing-30",
+  "question": "When's the best time to look for the zodiacal light from mid-northern latitudes, and why is it only good then?",
+  "type": "practical",
+  "reference_answer": "Look in the west after evening twilight ends from about February to April (around the spring equinox), or in the east before morning twilight from about September to November (around the autumn equinox), from a dark site with no Moon. The zodiacal light is sunlight scattered by interplanetary dust concentrated in the plane of the solar system, so it stretches along the ecliptic, and at those times the ecliptic stands steeply up from the horizon after dusk or before dawn, lifting the faint cone clear of the hazy air near the horizon. At other times of year the ecliptic meets the horizon at a shallow angle and the glow is lost low down.",
+  "key_facts": [
+   "Best in the west after dusk around the spring equinox (roughly February-April) and in the east before dawn around the autumn equinox (roughly September-November)",
+   "It is sunlight scattered by interplanetary dust along the ecliptic, and these are the times when the ecliptic stands steepest to the horizon"
+  ],
+  "common_errors": [
+   "Swapping the seasons (saying spring mornings or autumn evenings)",
+   "Attributing it to light pollution, airglow or aurora"
+  ],
+  "notes_given_to_model": "- Best in the west after dusk around the spring equinox (roughly February-April) and in the east before dawn around the autumn equinox (roughly September-November)\n- It is sunlight scattered by interplanetary dust along the ecliptic, and these are the times when the ecliptic stands steepest to the horizon",
+  "answer": "The best time to look for the zodiacal light from mid-northern latitudes is during the winter months, specifically from late November through early February. This period occurs because the zodiacal light is a faint glow caused by sunlight scattered by interplanetary dust along the ecliptic. In mid-northern latitudes, the ecliptic appears steepest to the horizon during these winter months, meaning the scattered sunlight is lower in the sky and more likely to be visible against the dark night sky."
+ },
+ {
+  "item": "planets-01",
+  "question": "Is the sun actually on fire? Like what is burning up there?",
+  "type": "false_premise",
+  "reference_answer": "No. Fire is a chemical reaction that needs oxygen, and nothing on the Sun is burning in that sense. The Sun is a huge ball of hot plasma made mostly of hydrogen (about three-quarters by mass) and helium (about one-quarter), and it shines because of nuclear fusion in its core, where at around 15 million °C hydrogen nuclei fuse into helium and a small amount of mass is converted into energy. That energy slowly works its way outward and is radiated from the roughly 5,500 °C surface as light and heat.",
+  "key_facts": [
+   "The Sun is not burning (no chemical combustion or fire); its energy comes from nuclear fusion in its core",
+   "The fusion turns hydrogen into helium (the Sun is made mostly of hydrogen and helium)"
+  ],
+  "common_errors": [
+   "Says the Sun burns like a chemical fire or needs oxygen to burn",
+   "Says the Sun is powered by nuclear fission or by burning fuel such as coal or gas"
+  ],
+  "notes_given_to_model": "- The Sun is not burning (no chemical combustion or fire); its energy comes from nuclear fusion in its core\n- The fusion turns hydrogen into helium (the Sun is made mostly of hydrogen and helium)",
+  "answer": "No, the Sun is not actually on fire. Its energy comes from nuclear fusion in its core, where hydrogen atoms fuse into helium, not from chemical combustion or fire."
+ },
+ {
+  "item": "planets-02",
+  "question": "If the Sun's surface is only around 5,500 °C, how can the corona be millions of degrees? Shouldn't it get cooler farther out?",
+  "type": "explanatory",
+  "reference_answer": "This is the long-standing 'coronal heating problem', and it is not fully solved. The visible surface (photosphere) is about 5,800 K (roughly 5,500 °C), while the thin corona above it reaches about 1-3 million K, so it cannot be heated simply by heat flowing outward from the cooler surface. The energy almost certainly comes from the Sun's magnetic field, which is constantly churned by convection below the surface; the leading ideas are magnetic waves (especially Alfvén waves) that carry energy upward and dissipate it, and countless small magnetic reconnection events ('nanoflares') that release stored magnetic energy. Missions such as Parker Solar Probe and Solar Orbiter are testing these ideas, and both mechanisms probably contribute.",
+  "key_facts": [
+   "The photosphere is about 5,800 K (5,500-6,000 K acceptable) while the corona is roughly 1-3 million K (about one to a few million K acceptable)",
+   "The heating mechanism is not fully settled (the coronal heating problem)",
+   "Leading explanations involve magnetic energy: magnetic waves (e.g. Alfvén waves) and/or many small magnetic reconnection events (nanoflares)"
+  ],
+  "common_errors": [
+   "Presents a single mechanism as definitively proven, as if the problem were completely solved",
+   "Says the corona is heated by ordinary heat flow or sunlight from the cooler surface below"
+  ],
+  "notes_given_to_model": "- The photosphere is about 5,800 K (5,500-6,000 K acceptable) while the corona is roughly 1-3 million K (about one to a few million K acceptable)\n- The heating mechanism is not fully settled (the coronal heating problem)\n- Leading explanations involve magnetic energy: magnetic waves (e.g. Alfvén waves) and/or many small magnetic reconnection events (nanoflares)",
+  "answer": "The corona is millions of degrees because it is heated by magnetic energy, not by the surface temperature. The photosphere is indeed around 5,500 °C, but the corona is heated by magnetic waves and reconnection events, which can raise the temperature to millions of degrees. This heating mechanism is not fully settled, but the magnetic energy explanation is the leading theory."
+ },
+ {
+  "item": "planets-03",
+  "question": "why is venus hotter than mercury when mercury is closer to the sun??",
+  "type": "explanatory",
+  "reference_answer": "Venus has an extremely thick atmosphere, about 96% carbon dioxide with a surface pressure roughly 90 times Earth's, which traps heat in a runaway greenhouse effect. As a result its surface stays around 465 °C day and night, hotter than anywhere on Mercury. Mercury has almost no atmosphere, so although its dayside can reach about 430 °C, the heat escapes and its night side plunges to around -180 °C.",
+  "key_facts": [
+   "Venus's very thick, carbon-dioxide-rich atmosphere traps heat through a runaway greenhouse effect",
+   "Venus's surface is about 465 °C (450-475 °C or about 735 K acceptable), hotter than Mercury's maximum of about 430 °C",
+   "Mercury has almost no atmosphere, so it cannot hold on to heat"
+  ],
+  "common_errors": [
+   "Says Venus is hotter mainly because of volcanoes or internal heat",
+   "Says Venus is closer to the Sun than Mercury, or that Mercury is actually the hottest planet"
+  ],
+  "notes_given_to_model": "- Venus's very thick, carbon-dioxide-rich atmosphere traps heat through a runaway greenhouse effect\n- Venus's surface is about 465 °C (450-475 °C or about 735 K acceptable), hotter than Mercury's maximum of about 430 °C\n- Mercury has almost no atmosphere, so it cannot hold on to heat",
+  "answer": "Venus is hotter than Mercury because it has a very thick atmosphere that traps heat through a runaway greenhouse effect, whereas Mercury has almost no atmosphere to retain the heat it receives from the Sun."
+ },
+ {
+  "item": "planets-04",
+  "question": "Mercury spins once every 59 days and orbits the Sun every 88 days, so why does sunrise to sunrise there take way longer than either?",
+  "type": "explanatory",
+  "reference_answer": "Mercury spins in the same direction it orbits and turns only 1.5 times per orbit, so the Sun's position in its sky changes very slowly: after one 58.6-day rotation Mercury has also travelled about two-thirds of the way around its orbit, and it has to keep turning for a long time before the Sun returns to the same place. Its rotation and orbit are locked in a 3:2 spin-orbit resonance (three rotations for every two orbits), which makes one sunrise-to-sunrise solar day last about 176 Earth days, exactly two Mercury years. The resonance was set up by the Sun's tides acting on Mercury in its fairly eccentric orbit.",
+  "key_facts": [
+   "Mercury is in a 3:2 spin-orbit resonance: three rotations for every two orbits",
+   "Its solar day lasts about 176 Earth days (170-180 acceptable), equal to two Mercury years of about 88 days",
+   "Because Mercury spins in the same direction it orbits and only 1.5 times per orbit, the Sun moves very slowly across its sky"
+  ],
+  "common_errors": [
+   "Says Mercury is tidally locked with one side always facing the Sun",
+   "Treats the roughly 59-day rotation period as the sunrise-to-sunrise day"
+  ],
+  "notes_given_to_model": "- Mercury is in a 3:2 spin-orbit resonance: three rotations for every two orbits\n- Its solar day lasts about 176 Earth days (170-180 acceptable), equal to two Mercury years of about 88 days\n- Because Mercury spins in the same direction it orbits and only 1.5 times per orbit, the Sun moves very slowly across its sky",
+  "answer": "The reason sunrise to sunrise takes longer than either the spin or orbit period is because Mercury's rotation is not synchronized with its orbit around the Sun. While it takes 59 days to complete one spin on its axis, it takes 88 days to complete one orbit around the Sun. Since the rotation speed is slower than the orbital speed, the Sun appears to move very slowly across the sky, making the apparent day length much longer than the actual orbital period."
+ },
+ {
+  "item": "planets-05",
+  "question": "How long does Venus take to spin around once? Is it true its day is longer than its year?",
+  "type": "factual",
+  "reference_answer": "Venus spins extremely slowly, and backwards compared with most planets: one rotation relative to the stars takes about 243 Earth days. Its orbit around the Sun takes about 225 Earth days, so yes, its rotation period is longer than its year. Because the slow backward spin combines with its orbital motion, the time from one sunrise to the next (the solar day) is shorter, about 117 Earth days, and the Sun rises in the west.",
+  "key_facts": [
+   "One rotation of Venus takes about 243 Earth days (240-245 acceptable)",
+   "Yes: that is longer than Venus's year (orbital period) of about 225 Earth days (224-226 acceptable)"
+  ],
+  "common_errors": [
+   "Gives Venus's rotation period as about 24 hours or a few Earth days",
+   "Says the Sun rises on Venus only once every 243 Earth days (sunrise to sunrise is about 117 Earth days)"
+  ],
+  "notes_given_to_model": "- One rotation of Venus takes about 243 Earth days (240-245 acceptable)\n- Yes: that is longer than Venus's year (orbital period) of about 225 Earth days (224-226 acceptable)",
+  "answer": "Venus takes about 243 Earth days to complete one rotation on its axis. Yes, its day is indeed longer than its year; Venus's orbital period is approximately 225 Earth days."
+ },
+ {
+  "item": "planets-06",
+  "question": "Is there a dark side of the moon that never gets any sunlight?",
+  "type": "false_premise",
+  "reference_answer": "No. The Moon is tidally locked, rotating once on its axis for every orbit (about 27.3 days), so it always shows Earth the same face, but the far side, just like the near side, gets roughly two weeks of daylight followed by two weeks of night (only the floors of some deep craters near the poles stay permanently in shadow). At new Moon, when the side facing us looks dark, the far side is fully lit. The 'dark side' really meant unknown: nobody saw the far side until the Soviet Luna 3 probe photographed it in 1959.",
+  "key_facts": [
+   "No: the far side gets sunlight just like the near side (roughly two weeks of day and two weeks of night)",
+   "We only ever see one face because the Moon is tidally locked, rotating once per orbit"
+  ],
+  "common_errors": [
+   "Says one side of the Moon is permanently dark or never receives sunlight",
+   "Says the Moon does not rotate at all"
+  ],
+  "notes_given_to_model": "- No: the far side gets sunlight just like the near side (roughly two weeks of day and two weeks of night)\n- We only ever see one face because the Moon is tidally locked, rotating once per orbit",
+  "answer": "No, there is no dark side of the Moon that never gets sunlight. The Moon is tidally locked, meaning it rotates once on its axis for every orbit around Earth, which causes us to see only one side at a time. However, this locking does not prevent sunlight from reaching the far side; the far side receives the same amount of sunlight as the near side."
+ },
+ {
+  "item": "planets-07",
+  "question": "What makes Mars red?",
+  "type": "explanatory",
+  "reference_answer": "Mars looks red because its surface dust and rocks are rich in iron oxides, essentially rust, formed when iron in Martian rocks was chemically weathered (oxidised) long ago. This fine, rusty dust coats much of the planet and is lifted into the thin atmosphere, giving the daytime sky a butterscotch tint. Beneath the dusty layer, many Martian rocks are actually dark grey volcanic basalt.",
+  "key_facts": [
+   "The red colour comes from iron oxides (rust-like minerals) in the surface dust and rocks"
+  ],
+  "common_errors": [
+   "Says Mars is red because it is hot",
+   "Attributes the colour to gases in the atmosphere (such as carbon dioxide) rather than iron-oxide dust"
+  ],
+  "notes_given_to_model": "- The red colour comes from iron oxides (rust-like minerals) in the surface dust and rocks",
+  "answer": "Mars appears red because of iron oxides, specifically hematite, which are present in the surface dust and rocks. These minerals absorb green light and reflect red light, giving the planet its characteristic rusty hue."
+ },
+ {
+  "item": "planets-08",
+  "question": "Is it true that Phobos is going to crash into Mars someday? Why?",
+  "type": "explanatory",
+  "reference_answer": "Most likely yes, unless it is torn apart first. Phobos orbits only about 6,000 km above the surface and circles Mars in about 7 hours 39 minutes, faster than Mars rotates (about 24.6 hours), so the tidal bulge it raises on Mars lags behind it and steadily drags it inward, by roughly 2 metres per century. In roughly 30-50 million years it will either crash into Mars or be pulled apart by tidal forces into a ring. This is the opposite of Earth's Moon, which orbits more slowly than Earth spins and is gradually drifting away.",
+  "key_facts": [
+   "Phobos orbits faster than Mars rotates (about 7.7 hours vs about 24.6 hours), so tidal forces make its orbit shrink",
+   "In roughly 30-50 million years (20-70 million acceptable) it will either hit Mars or break up into a ring"
+  ],
+  "common_errors": [
+   "Says Phobos is moving away from Mars, as Earth's Moon is from Earth",
+   "Says the collision will happen within thousands of years or sooner"
+  ],
+  "notes_given_to_model": "- Phobos orbits faster than Mars rotates (about 7.7 hours vs about 24.6 hours), so tidal forces make its orbit shrink\n- In roughly 30-50 million years (20-70 million acceptable) it will either hit Mars or break up into a ring",
+  "answer": "Yes, Phobos is indeed going to crash into Mars in roughly 50 million years. This is because Phobos is currently spiraling inward due to tidal forces from Mars, which are shrinking its orbit. In about 50 million years, it will either hit Mars or break apart into a ring."
+ },
+ {
+  "item": "planets-09",
+  "question": "Mars only gets close every couple of years, right? How do I know which oppositions are worth waiting for if I want to image it as big as possible?",
+  "type": "practical",
+  "reference_answer": "Right: Earth overtakes Mars about every 26 months (the roughly 780-day synodic period), and Mars is at its closest and best around each opposition. Because Mars's orbit is fairly eccentric, those distances vary a lot: perihelic oppositions, which recur every 15 or 17 years when opposition falls near Mars's perihelion (oppositions in roughly late July to September, as in 2003 and 2018, with the next in 2035), bring Mars to about 56-59 million km and an apparent diameter of about 24-25 arcseconds, versus roughly 100 million km and only about 14 arcseconds at aphelic oppositions (around January to March). So check an ephemeris or planetarium software for Mars's apparent diameter at each upcoming opposition and aim for those near perihelion, keeping in mind that they tend to put Mars south of the celestial equator, lower in the sky for northern-hemisphere observers.",
+  "key_facts": [
+   "Oppositions recur about every 26 months (about 780 days; 25-27 months acceptable)",
+   "Because Mars's orbit is eccentric, the best oppositions are perihelic ones near Mars's perihelion, recurring every 15-17 years (e.g. 2003, 2018, next 2035)",
+   "At perihelic oppositions Mars appears nearly twice as large as at aphelic ones (roughly 24-25 vs 14 arcsec, about 56-59 vs 100 million km; exact figures not required)"
+  ],
+  "common_errors": [
+   "Says Mars comes to opposition every year",
+   "Says all oppositions bring Mars about equally close"
+  ],
+  "notes_given_to_model": "- Oppositions recur about every 26 months (about 780 days; 25-27 months acceptable)\n- Because Mars's orbit is eccentric, the best oppositions are perihelic ones near Mars's perihelion, recurring every 15-17 years (e.g. 2003, 2018, next 2035)\n- At perihelic oppositions Mars appears nearly twice as large as at aphelic ones (roughly 24-25 vs 14 arcsec, about 56-59 vs 100 million km; exact figures not required)",
+  "answer": "No, Mars does not get close every couple of years; it takes about 26 months to complete one orbit around the Sun, so it takes roughly 25-27 months to return to the same position relative to Earth. However, the best opportunities to see Mars appear nearly twice as large as at aphelic oppositions occur during perihelic oppositions, which happen every 15-17 years. These are the times when Mars is closest to the Sun, making it appear nearly twice as large as at aphelic oppositions."
+ }
+]
