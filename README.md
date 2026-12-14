@@ -59,6 +59,18 @@ contained a false fact. Check anything that matters. It is only tested in Englis
 - **Lookup:** word search plus meaning search (`rag.py`, `dense.py`, all-MiniLM-L6-v2).
 - **Results:** `results/V2_REPORT.md`. Current state and next steps: `STATUS.md`.
 
+## Data
+
+Downloaded and built files are not stored here:
+
+- Wikipedia text: `scripts/fetch_wikipedia.py`, then `scripts/build_chunks.py`.
+- NASA planetary fact sheet: `scripts/factsheet_qa.py`. NASA eclipse safety page: https://science.nasa.gov/eclipses/safety/
+- MMLU astronomy (only for `scripts/eval_mmlu.py`): the `astronomy` set of `cais/mmlu` on Hugging Face.
+- Training splits and job lists: built by `scripts/build_*.py`. The Mac subsets used for v2 training were made by hand, so a rebuild will not be identical.
+
+Kept, because they cannot be downloaded: the teacher model's Q&A (`data/sft/teacher_*.jsonl`), the NASA safety passages and
+`data/sun_examples.json`.
+
 ## Checks
 
 ```bash

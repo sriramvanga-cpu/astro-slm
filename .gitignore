@@ -10,3 +10,13 @@ data/raw/
 adapters/*
 !adapters/astro-v2c-s3/
 adapters/astro-v2c-s3/0*_adapters.safetensors
+# downloaded or rebuilt by scripts (see README)
+data/raw_nasa/
+data/mmlu_astronomy.json
+data/sft_v2*/
+data/sky_sft/
+data/sft/train.jsonl
+data/sft/valid.jsonl
+data/sft/factsheet_qa.jsonl
+colab/jobs_v2.jsonl
+colab/*.zip
