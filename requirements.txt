@@ -1,0 +1,9 @@
+# To run the app. Apple Silicon Mac, Python 3.12.
+mlx==0.32.5
+mlx-lm==0.32.2
+ephem==4.2.1
+numpy==2.5.5
+huggingface-hub==2.6.0
+tokenizers==0.23.3
+transformers==5.27.0
+# The scripts in colab/ (teacher data, GPU training) also need torch, peft and datasets, which Colab provides.
